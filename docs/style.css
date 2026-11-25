@@ -2014,3 +2014,271 @@ p:last-child { margin-bottom: 0; }
   .app-card-footer { flex-direction: row; gap: 8px; }
   .app-card-btn { flex: 1; width: auto; }
 }
+
+/* ── 取扱説明の前段（ポップ表示） ──
+   画面写真を主役に、短い言葉で見せる。色は --tone を変えるだけで済み、
+   地色は --surface と混ぜるのでダーク表示にもそのまま追従する */
+.pop-hero {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 44px;
+  padding: 40px 24px 0;
+  border-radius: 28px;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(168deg, #8f3230 0%, #a8423f 46%, #d0674f 76%, #eba95c 100%);
+}
+.pop-hero-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.pop-hero-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 11px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.28);
+}
+.pop-hero h1 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: left;
+}
+.pop-catch {
+  font-size: clamp(2rem, 7.6vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 14px;
+  /* 日本語・中国語は <wbr> の位置でだけ折り返す */
+  word-break: keep-all;
+}
+.pop-sub {
+  max-width: 34em;
+  margin: 0 auto 22px;
+  font-size: 1rem;
+  line-height: 1.7;
+  text-wrap: balance;
+}
+.pop-store {
+  display: inline-block;
+  padding: 10px 26px;
+  border-radius: 999px;
+  background: #fff;
+  color: #8f3230;
+  font-size: .9375rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(70,15,12,.28);
+  transition: transform .15s;
+}
+.pop-store:hover { transform: translateY(-2px); text-decoration: none; }
+.pop-store:focus-visible { outline: 3px solid #ffe0a3; outline-offset: 3px; }
+
+/* 3台の端末を並べる舞台。下端は切り落とす */
+.pop-stage {
+  position: relative;
+  max-width: 600px;
+  margin: 34px auto 0;
+  aspect-ratio: 600 / 400;
+}
+.pop-phone {
+  border: 6px solid #1d1d1f;
+  border-radius: 34px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 14px 34px rgba(50,10,8,.34);
+}
+.pop-phone img { display: block; width: 100%; height: auto; }
+.pop-stage .pop-phone { position: absolute; }
+.pop-phone-center { left: 31%; top: 0; width: 38%; z-index: 2; }
+.pop-phone-left   { left: 3%;  top: 13%; width: 33%; transform: rotate(-8deg); }
+.pop-phone-right  { right: 3%; top: 13%; width: 33%; transform: rotate(8deg); }
+
+/* アイコンの波紋を背景にゆっくり広げる */
+.pop-rings { position: absolute; left: 50%; top: 62%; }
+.pop-rings i {
+  position: absolute;
+  width: 760px;
+  height: 250px;
+  left: -380px;
+  top: -125px;
+  border: 5px solid rgba(255,224,163,.55);
+  border-radius: 50%;
+  animation: pop-ring 7.5s linear infinite;
+}
+.pop-rings i:nth-child(2) { animation-delay: -2.5s; }
+.pop-rings i:nth-child(3) { animation-delay: -5s; }
+@keyframes pop-ring {
+  from { transform: scale(.45); opacity: 1; }
+  to   { transform: scale(1.35); opacity: 0; }
+}
+
+.pop-section { margin-bottom: 44px; }
+/* 見出しは字間を詰めない（ハングルの太字が重なって見えるため） */
+.pop-section > h2 {
+  letter-spacing: 0;
+  font-size: 1.375rem;
+  font-weight: 800;
+  line-height: 1.35;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+/* タブごとの場面 */
+.pop-scenes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.pop-scene {
+  --tone: #b3403d;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--surface);
+  background: color-mix(in srgb, var(--tone) 15%, var(--surface));
+}
+.pop-scene-trends  { --tone: #7a4fc4; }
+.pop-scene-stats   { --tone: #1f6fd1; }
+.pop-scene-factors { --tone: #b85c00; }
+.pop-scene-text { padding: 24px 24px 20px; }
+.pop-tab {
+  display: inline-block;
+  padding: 3px 14px;
+  margin-bottom: 10px;
+  border-radius: 999px;
+  background: var(--tone);
+  color: #fff;
+  font-size: .8125rem;
+  font-weight: 700;
+}
+.pop-scene h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.35;
+  margin-bottom: 6px;
+  text-wrap: balance;
+}
+.pop-scene p {
+  font-size: .9375rem;
+  line-height: 1.65;
+  color: var(--text);
+  margin: 0;
+  /* 文節の途中で折り返さない（折り返してよい位置は <wbr> で示す） */
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.pop-scene-view {
+  position: relative;
+  height: 320px;
+  margin-top: auto;
+  overflow: hidden;
+}
+.pop-scene-view .pop-phone {
+  position: absolute;
+  left: 50%;
+  top: 8px;
+  width: 270px;
+  margin-left: -135px;
+  border-radius: 42px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.2);
+  transition: transform .25s;
+}
+.pop-scene:hover .pop-phone { transform: translateY(-6px); }
+/* 図表パネルの切り抜き。少し傾けて貼り付けたように見せる */
+.pop-panel {
+  position: absolute;
+  left: 50%;
+  top: 14px;
+  width: 296px;
+  margin-left: -148px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0,0,0,.2);
+  transform: rotate(-2deg);
+  transition: transform .25s;
+}
+.pop-scene-factors .pop-panel { transform: rotate(2deg); }
+.pop-panel img { display: block; width: 100%; height: auto; }
+.pop-scene:hover .pop-panel { transform: translateY(-6px); }
+
+/* そのほかの機能 */
+.pop-more {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.pop-more-item {
+  padding: 18px 14px;
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.pop-emoji { display: block; font-size: 2rem; line-height: 1.2; margin-bottom: 6px; }
+.pop-more-item strong { display: block; font-size: .9375rem; line-height: 1.4; }
+.pop-more-item small {
+  display: block;
+  margin-top: 3px;
+  font-size: .8125rem;
+  line-height: 1.5;
+  color: var(--text-2);
+  text-wrap: balance;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* 全機能の一覧は畳んでおく */
+.pop-all > summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 16px;
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--accent);
+  font-size: .9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  box-shadow: var(--shadow);
+}
+.pop-all > summary::-webkit-details-marker { display: none; }
+.pop-all > summary::after { content: "＋"; font-weight: 700; }
+.pop-all[open] > summary::after { content: "−"; }
+.pop-all[open] > summary { margin-bottom: 12px; }
+.pop-count {
+  padding: 0 9px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-size: .8125rem;
+}
+/* 前段のあとに続く注意書きとリンクの間を空ける */
+.pop-section + .callout { margin-bottom: 16px; }
+
+@media (max-width: 600px) {
+  .pop-hero { padding: 30px 16px 0; border-radius: 24px; }
+  .pop-stage { aspect-ratio: 600 / 470; margin-top: 28px; }
+  .pop-stage .pop-phone { border-width: 4px; border-radius: 22px; }
+  .pop-phone-center { left: 28%; width: 44%; }
+  .pop-phone-left   { left: -2%; width: 37%; }
+  .pop-phone-right  { right: -2%; width: 37%; }
+  .pop-scenes { grid-template-columns: 1fr; }
+  .pop-more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* 動きを減らす設定では止める */
+@media (prefers-reduced-motion: reduce) {
+  .pop-rings i { animation: none; }
+  .pop-rings i:nth-child(2) { transform: scale(.72); }
+  .pop-rings i:nth-child(3) { transform: scale(1.1); opacity: .5; }
+  .pop-store, .pop-panel, .pop-scene-view .pop-phone { transition: none; }
+  .pop-store:hover, .pop-scene:hover .pop-scene-view .pop-phone { transform: none; }
+}

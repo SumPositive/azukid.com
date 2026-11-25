@@ -16,7 +16,7 @@
   <meta property="og:title" content="体調メモ 取扱説明">
   <meta property="og:description" content="体調メモ Condition の体調記録機能と見返し方をまとめたユーザーガイドです。">
   <meta property="og:url" content="https://azukid.com/jp/sumpo/Condition/condition.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261101">
+  <link rel="stylesheet" href="../../../style.css?v=20261125">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -32,57 +32,75 @@
 
 <main class="page">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-condition.png" alt="体調メモ">
-    <div class="page-header-text">
-      <h1>体調メモ　取扱説明</h1>
-      <p class="page-tagline">体調記録アプリ</p>
+  <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は fastlane screenshots から縮小） -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-condition.png" alt="体調メモ">
+        <h1>体調メモ　取扱説明</h1>
+      </div>
+      <p class="pop-catch">測って、残して、<wbr>気づく</p>
+      <p class="pop-sub">血圧・心拍・体温・体重から、頭痛や肩こりまで<br>毎日の体調を、ひとつにまとめて見返せます</p>
+      <a class="pop-store" href="https://apps.apple.com/jp/app/id472914799">App Store で見る</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/trends.webp" width="640" height="1391" alt="血圧と脈圧の推移グラフ"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/symptoms.webp" width="640" height="1391" alt="症状の件数と発症カレンダー"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/records.webp" width="640" height="1391" alt="体調メモの記録一覧。血圧・心拍数・体重と頭痛などの症状が日付順に並ぶ"></div>
+    </div>
+  </section>
 
-  <div class="lead">
-    <p>血圧・心拍・体温・体重などの体調データを記録して見返すアプリです。</p>
-    <p>測定タイミング（起床時・就寝前など）を時刻から自動で分類します。グラフ・統計・症状の図表を「分析」の3つのタブに自由に配置して変化を確認でき、Apple ヘルスケアアプリとの同期もできます。</p>
-    <p>症状メモでは、頭痛・肩こりなどの症状を発症時の環境や直前の状況と一緒に記録し、発症の傾向を見返せます。</p>
-  </div>
-
-  <section class="content-section">
-    <h2>基本操作の流れ</h2>
-    <div class="step-flow">
-      <div class="step-card">
-        <span class="step-number">1</span>
-        <strong>記録する</strong>
-        <p>血圧・心拍・体温・体重など、必要な項目を入力します。頭痛などの症状は「症状」として記録します。</p>
+  <section class="pop-section">
+    <h2>タブごとにできること</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene pop-scene-records">
+        <div class="pop-scene-text">
+          <span class="pop-tab">記録</span>
+          <h3>さっと残せる</h3>
+          <p>「記録」を押して、<wbr>数値を入れるだけ。<wbr>頭痛などの症状も、<wbr>同じ一覧に並びます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/records.webp" width="640" height="1391" alt="体調メモの記録一覧。血圧・心拍数・体重と頭痛などの症状が日付順に並ぶ" loading="lazy"></div></div>
       </div>
-      <div class="step-card">
-        <span class="step-number">2</span>
-        <strong>分析で見る</strong>
-        <p>分析1〜3のタブで、1週間から1年まで期間を切り替えて変化を確認します。</p>
+      <div class="pop-scene pop-scene-trends">
+        <div class="pop-scene-text">
+          <span class="pop-tab">推移</span>
+          <h3>変化がひと目でわかる</h3>
+          <p>血圧や体重の動きを、<wbr>1週間から1年まで<wbr>グラフで見られます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/trends.webp" width="640" height="1391" alt="血圧と脈圧の推移グラフ" loading="lazy"></div></div>
       </div>
-      <div class="step-card">
-        <span class="step-number">3</span>
-        <strong>配置を整える</strong>
-        <p>グラフ・統計・症状の図表を、見たいタブに振り分けて並べ替えます。</p>
+      <div class="pop-scene pop-scene-stats">
+        <div class="pop-scene-text">
+          <span class="pop-tab">統計</span>
+          <h3>自分の傾向が見える</h3>
+          <p>血圧の分布や<wbr>基準との割合を、<wbr>自動で集計します</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel"><img src="images/stats.webp" width="640" height="771" alt="血圧分布と血圧区分の割合" loading="lazy"></div></div>
       </div>
-      <div class="step-card">
-        <span class="step-number">4</span>
-        <strong>出力・同期する</strong>
-        <p>必要に応じて PDF・CSV・JSON 出力や Apple ヘルスケア同期を使います。</p>
+      <div class="pop-scene pop-scene-factors">
+        <div class="pop-scene-text">
+          <span class="pop-tab">症状</span>
+          <h3>症状を振り返れる</h3>
+          <p>気温・気圧や<wbr>直前の状況と並べて、<wbr>どんなときに起きたかを<wbr>見返せます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel"><img src="images/factors.webp" width="640" height="873" alt="発症と直前の状況の件数を程度別に示す棒グラフ" loading="lazy"></div></div>
       </div>
     </div>
   </section>
 
-  <div class="callout">⚠️ データは暗号化しないので、個人情報や秘密情報を入れないでください。</div>
-
-  <div class="pill-link-row">
-    <a class="pill-link" href="https://apps.apple.com/jp/app/id472914799">App Store</a>
-    <a class="pill-link" href="https://info.engineer.co.jp/EULA.html">エンドユーザー使用許諾契約</a>
-    <a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy.html">プライバシーポリシー</a>
-    <a class="pill-link" href="../index.html">作者自己紹介: sumpo</a>
-  </div>
-
-  <section class="content-section">
-    <h2>機能</h2>
+  <section class="pop-section">
+    <h2>こんなこともできます</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">😴</span><strong>睡眠と血圧</strong><small>起床時の記録に<wbr>睡眠を添えて<wbr>見比べる</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔔</span><strong>測定時刻の通知</strong><small>いつもの時刻に、<wbr>音なしでお知らせ</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🌡️</span><strong>気温・気圧も</strong><small>測定にも症状にも、<wbr>環境を記録</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">❤️</span><strong>ヘルスケアと同期</strong><small>書き込み・読み込み・<wbr>双方向を選べる</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧩</span><strong>図表を自由に配置</strong><small>見たい図表を、<wbr>見たいタブへ</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📄</span><strong>PDF・CSV・JSON</strong><small>印刷も、表計算も、<wbr>バックアップも</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>すべての機能を見る<span class="pop-count">24</span></summary>
     <div class="feature-grid">
       <div class="feature-item">6 種類の体調データを記録できる<small>血圧・心拍・体温・体重・体脂肪率・骨格筋率</small></div>
       <div class="feature-item">測定タイミングを自動分類する<small>起床時・安静時・就寝前など、時刻帯から自動判定</small></div>
@@ -96,7 +114,7 @@
       <div class="feature-item">表示項目と順序をカスタマイズできる<small>記録フォームとグラフそれぞれに設定可能</small></div>
       <div class="feature-item">文字サイズはシステム設定に対応している<small>アプリ内に文字サイズの設定は無く、iPhone の「設定」の文字サイズに連動してアプリ全体の表示が変わる</small></div>
       <div class="feature-item">表示と操作感を調整できる<small>外観モード、ダイアルの見た目と操作感を設定可能</small></div>
-      <div class="feature-item">複数回測定して平均で保存できる<small>表形式で連続入力、平均値と標準偏差を確認しながら 1 件として登録・編集</small></div>
+      <div class="feature-item">複数回測定して平均で保存できる<small>表形式で連続入力、平均値と標準偏差を確認しながら 1 件として登録・編集。測定場所・機器やメモは1つのシートで入力</small></div>
       <div class="feature-item">血圧の測定部位を左右で記録できる<small>左右の腕・手首を「L・R」で指定、統計では左右ペアの測定値から左右差を集計</small></div>
       <div class="feature-item">起動時に開く画面を選べる<small>何もしない・測定を追加・症状を追加・記録一覧から選択</small></div>
       <div class="feature-item">グラフ／統計パネルの高さを変えられる<small>下端のハンドルを上下にドラッグして調整</small></div>
@@ -109,7 +127,16 @@
       <div class="feature-item">睡眠を記録して血圧との関係を分析できる<small>起床時の記録に入眠時刻・睡眠時間を添えられる。ヘルスケアから取得も可能</small></div>
       <div class="feature-item">測定時刻に通知を受け取れる<small>区分ごとに、いつもの測定時刻に通知（音や振動はなし）</small></div>
     </div>
+    </details>
   </section>
+
+  <div class="callout">⚠️ データは暗号化しないので、個人情報や秘密情報を入れないでください。</div>
+
+  <div class="pill-link-row">
+    <a class="pill-link" href="https://info.engineer.co.jp/EULA.html">エンドユーザー使用許諾契約</a>
+    <a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy.html">プライバシーポリシー</a>
+    <a class="pill-link" href="../index.html">作者自己紹介: sumpo</a>
+  </div>
 
   <section class="content-section">
     <h2>仕様・諸元</h2>
@@ -511,7 +538,7 @@
           <tr><td>2.8.3</td><td>2026/9/13</td><td>測定場所・機器の入力に候補一覧を追加、記録タブの再タップで新しい記録の追加シートを表示、設定の選択肢をプルダウンリストに統一、iPad の表示を改善、広告をヘッダー部のバナーのみに見直し、メモ入力中にキーボードが閉じる問題を修正</td></tr>
           <tr><td>2.9.0</td><td>2026/10/4</td><td>症状メモ（発症〜終息の日時、気温・気圧などの環境、直前の状況を記録して分析）、測定にも環境を記録（国内は自動取得）、グラフと統計を3つの分析タブにまとめ図表を自由に配置（タブ名の変更、期間の同期）、区分の初期設定を見直し、起動時に開く画面に「症状を追加」を追加、起動を高速化、バックアップにアプリの設定を追加、メモ入力で改行すると確定してしまう不具合を修正</td></tr>
           <tr><td>2.9.1</td><td>2026/10/6</td><td>和暦に設定していると日付が正しく表示されない不具合を修正、症状カレンダーと日付の入力が「週の始まりの曜日」の設定に対応、日付表示を見やすく改善</td></tr>
-          <tr><td>2.10.0</td><td>TBD</td><td>Xcode 27.1, iOS 27、睡眠の記録（区分1〈起床時〉に入眠時刻・睡眠時間、ヘルスケアから取得、血圧との関係を分析）、区分ごとの測定時刻の通知（タップで測定画面を開く）、測定を追加：複数行入力時、新しい行にそれまでの平均値を目安として表示</td></tr>
+          <tr><td>2.10.0</td><td>TBD</td><td>Xcode 27.2, iOS 27、睡眠の記録（区分1〈起床時〉に入眠時刻・睡眠時間、ヘルスケアから取得、血圧との関係を分析）、区分ごとの測定時刻の通知（タップで測定画面を開く）、測定を追加：複数行入力時、新しい行にそれまでの平均値を目安として表示、測定を追加：メモ（測定場所・機器／メモ1／メモ2／注意フラグ）の入力を1つのシートに集約</td></tr>
         </tbody>
       </table>
     </div>
