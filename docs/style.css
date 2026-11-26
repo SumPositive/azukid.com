@@ -2206,6 +2206,15 @@ p:last-child { margin-bottom: 0; }
 .pop-panel img { display: block; width: 100%; height: auto; }
 .pop-scene:hover .pop-panel { transform: translateY(-6px); }
 
+/* 横長の切り抜き（吹き出しなど）は、場面の中ほどに置く */
+.pop-scene-view .pop-panel-mid { top: 80px; }
+
+/* アプリごとのヒーローの色（既定は体調メモ）。アイコンの地色に合わせる */
+.pop-hero-packlin {
+  background: linear-gradient(168deg, #9c3f39 0%, #bb543f 46%, #dc7650 76%, #f0a85e 100%);
+}
+.pop-hero-packlin .pop-store { color: #9c3f39; }
+
 /* そのほかの機能 */
 .pop-more {
   display: grid;

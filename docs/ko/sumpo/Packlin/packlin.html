@@ -20,26 +20,82 @@
   <meta property="og:title" content="Packlin 사용 설명서">
   <meta property="og:description" content="Packlin 사용 설명서입니다. 짐 목록, 준비, 공유, 백업, 공개 팩, AI 제안을 안내합니다.">
   <meta property="og:url" content="https://azukid.com/ko/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261101">
+  <link rel="stylesheet" href="../../../style.css?v=20261126">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
 <header class="site-header"><div class="site-header-inner"><a class="header-back" href="../../index.html">홈</a><span class="header-sep">/</span><span class="site-logo">Packlin</span><button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode"></button></div></header>
 <main class="page">
-  <div class="page-header"><img class="page-header-icon" src="../../../images/icon-packlin.png" alt="Packlin"><div class="page-header-text"><h1>Packlin 사용 설명서</h1><p class="page-tagline">짐 목록 및 짐 싸기 준비 앱</p></div></div>
-  <div class="lead"><p>Packlin은 여행, 출장, 이벤트, 취미 장비를 관리합니다. 팩마다 항목을 태그로 자유롭게 나누는 <strong>태그</strong>나, 단계로 정리하는 <strong>그룹</strong> 중에서 고를 수 있습니다.</p><p>수량, 무게, 체크 상태를 확인하고 공유, 백업, 공개, Chappy(AI) 생성 기능을 사용할 수 있습니다.</p></div>
-  <section class="content-section"><h2>기본 흐름</h2><div class="step-flow">      <div class="step-card"><span class="step-number">1</span><strong>팩 만들기</strong><p>여행, 이벤트, 장비 묶음마다 팩을 만듭니다.</p></div>
-      <div class="step-card"><span class="step-number">2</span><strong>그룹과 항목 추가</strong><p>물건을 그룹으로 나누고 필요 수량, 재고, 무게를 입력합니다.</p></div>
-      <div class="step-card"><span class="step-number">3</span><strong>준비 상태 확인</strong><p>준비된 항목을 체크하고 부족 수량과 총무게를 확인합니다.</p></div>
-      <div class="step-card"><span class="step-number">4</span><strong>공유 또는 보관</strong><p>필요할 때 팩을 내보내기, 가져오기, 백업, 공개합니다.</p></div></div></section>
-  <div class="callout">⚠️ 데이터는 암호화되지 않습니다. 개인정보나 비밀 정보를 저장하지 마세요.</div>
-  <div class="pill-link-row"><a class="pill-link" href="https://apps.apple.com/kr/app/id495525984">App Store</a><a class="pill-link" href="https://info.engineer.co.jp/EULA_en.html">최종 사용자 사용권 계약</a><a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">개인정보 처리방침</a><a class="pill-link" href="../index.html">작성자 소개: sumpo</a></div>
-  <section class="content-section"><h2>Undo</h2><div class="callout">Packlin은 추가 확인창과 저장 버튼을 줄였습니다. 삭제는 즉시 반영됩니다. 실수했다면 <strong>Undo ↩︎</strong>를 사용하세요. 최대 10단계까지 되돌리고 Redo로 다시 진행할 수 있습니다.</div></section>
-  <section class="content-section"><h2>분류 방식(태그 / 그룹)</h2><div class="callout">분류 방식은 팩마다 고릅니다. 팩 목록에서 가방 아이콘을 눌러 <strong>팩 편집</strong>을 열고 <strong>분류 방식</strong>에서 바꿉니다. 새 팩은 태그로 시작합니다.</div><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>태그</strong>: 계층 없이 모든 항목을 하나의 목록에 두고, 태그를 붙여 느슨하게 분류합니다. 하나의 항목에 여러 태그를 붙일 수 있습니다. 팩을 열면 바로 항목 둘러보기가 표시됩니다.</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>그룹</strong>: 팩 › 그룹 › 항목의 3단계로 엄격하게 분류합니다. 항목은 반드시 하나의 그룹에만 속합니다.</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">언제든 바꿀 수 있으며 항목과 태그는 사라지지 않습니다. 그룹에서 태그로 바꾸면 그룹 이름이 태그로 그 그룹의 항목에 붙습니다. 태그에서 추가한 항목은 ‘태그식 그룹’에 들어갑니다.</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">태그는 항목 상세에서 눌러 붙이거나 뗄 수 있고, 새 태그는 검색 칸에서 추가합니다. 태그를 길게 누르면 이름을 바꾸거나 팩의 모든 항목에서 뗄 수 있습니다.</span></div></div></section>
-  <section class="content-section"><h2>기능</h2><div class="feature-grid">      <div class="feature-item">항목별 체크</div>
+  <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は tools/packlin_shots.py で fastlane screenshots から作る） -->
+  <section class="pop-hero pop-hero-packlin">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-packlin.png" alt="">
+        <h1>Packlin 사용 설명서</h1>
+      </div>
+      <p class="pop-catch">빠뜨림도, 과적도 없이</p>
+      <p class="pop-sub">여행·출장·캠핑 준비물을 체크하며 준비<br>필요 수량과 무게를 한눈에 확인할&nbsp;수&nbsp;있습니다</p>
+      <a class="pop-store" href="https://apps.apple.com/kr/app/id495525984">App Store에서 보기</a>
+    </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/tags.webp" width="640" height="1391" alt="필수품·전자기기·의류 태그로 걸러 보는 항목 둘러보기"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/gallery.webp" width="640" height="1391" alt="다른 사람이 공개한 팩을 인기순으로 보여 주는 공개 팩 목록"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/packs.webp" width="640" height="1391" alt="출장·등산·아기 동반 여행 팩이 무게와 함께 표시된 팩 목록"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>화면별로 할 수 있는 일</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #1f6fd1">
+        <div class="pop-scene-text">
+          <span class="pop-tab">팩</span>
+          <h3>여행마다 하나의 팩</h3>
+          <p>출장, 등산, 가족 여행. 목적지마다 팩을 만들고 무게도 함께 확인할&nbsp;수&nbsp;있습니다</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/packs.webp" width="640" height="1391" alt="출장·등산·아기 동반 여행 팩이 무게와 함께 표시된 팩 목록" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #7a4fc4">
+        <div class="pop-scene-text">
+          <span class="pop-tab">태그</span>
+          <h3>태그로 빠르게 걸러 보기</h3>
+          <p>태그를 누르면 그 항목만 표시됩니다. 한 항목에 여러 태그를 붙일&nbsp;수&nbsp;있습니다</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/tags.webp" width="640" height="1391" alt="필수품·전자기기·의류 태그로 걸러 보는 항목 둘러보기" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #b85c00">
+        <div class="pop-scene-text">
+          <span class="pop-tab">수량</span>
+          <h3>수량과 무게를 그 자리에서</h3>
+          <p>행의 숫자를 누르면 말풍선에서 무게·재고·필요수를 바로 바꿀&nbsp;수&nbsp;있습니다</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel pop-panel-mid"><img src="images/quantity.webp" width="640" height="325" alt="개별 중량·재고수·필요수를 바꾸는 수량 말풍선" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #2a8048">
+        <div class="pop-scene-text">
+          <span class="pop-tab">공개 팩</span>
+          <h3>다른 사람의 리스트 활용</h3>
+          <p>다른 사람이 공개한 팩을 내 팩으로 가져올&nbsp;수&nbsp;있습니다</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/gallery.webp" width="640" height="1391" alt="다른 사람이 공개한 팩을 인기순으로 보여 주는 공개 팩 목록" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>이런 것도 할 수 있습니다</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏷️</span><strong>태그 방식과 그룹 방식</strong><small>팩마다 고르고 언제든 전환</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">↩️</span><strong>실행 취소·다시 실행</strong><small>확인 없이 조작, 10단계까지 되돌리기</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">⚖️</span><strong>총무게 자동 집계</strong><small>1,000g부터 kg로 표시</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>스테퍼와 다이얼</strong><small>계산되는 숫자 키패드도</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">☑️</span><strong>한꺼번에 작업</strong><small>태그 붙이기·떼기, 복사, 삭제를 한 번에</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📤</span><strong>공유와 백업</strong><small>.packlin 파일을 AirDrop이나 메일로</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>모든 기능 보기<span class="pop-count">11</span></summary>
+    <div class="feature-grid">      <div class="feature-item">항목별 체크</div>
       <div class="feature-item">필요 수량, 재고, 무게 기록</div>
       <div class="feature-item">드래그 앤 드롭 정렬</div>
       <div class="feature-item">항목과 그룹 이동 또는 복제</div>
@@ -49,7 +105,16 @@
       <div class="feature-item">클라우드에 팩 공개 및 공개 팩 가져오기</div>
       <div class="feature-item">Chappy(AI)로 팩 생성 또는 수정</div>
       <div class="feature-item">태그로 항목 분류(항목당 여러 태그)</div>
-      <div class="feature-item">한꺼번에 작업: 태그 붙이기·떼기, 다른 팩으로 복사, 삭제를 한 번에</div></div></section>
+      <div class="feature-item">한꺼번에 작업: 태그 붙이기·떼기, 다른 팩으로 복사, 삭제를 한 번에</div></div>
+    </details>
+  </section>
+  <div class="callout">⚠️ 데이터는 암호화되지 않습니다. 개인정보나 비밀 정보를 저장하지 마세요.</div>
+  <div class="pill-link-row"><a class="pill-link" href="https://apps.apple.com/kr/app/id495525984">App Store</a><a class="pill-link" href="https://info.engineer.co.jp/EULA_en.html">최종 사용자 사용권 계약</a><a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">개인정보 처리방침</a><a class="pill-link" href="../index.html">작성자 소개: sumpo</a></div>
+  <section class="content-section"><h2>Undo</h2><div class="callout">Packlin은 추가 확인창과 저장 버튼을 줄였습니다. 삭제는 즉시 반영됩니다. 실수했다면 <strong>Undo ↩︎</strong>를 사용하세요. 최대 10단계까지 되돌리고 Redo로 다시 진행할 수 있습니다.</div></section>
+  <section class="content-section"><h2>분류 방식(태그 / 그룹)</h2><div class="callout">분류 방식은 팩마다 고릅니다. 팩 목록에서 가방 아이콘을 눌러 <strong>팩 편집</strong>을 열고 <strong>분류 방식</strong>에서 바꿉니다. 새 팩은 태그로 시작합니다.</div><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>태그</strong>: 계층 없이 모든 항목을 하나의 목록에 두고, 태그를 붙여 느슨하게 분류합니다. 하나의 항목에 여러 태그를 붙일 수 있습니다. 팩을 열면 바로 항목 둘러보기가 표시됩니다.</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>그룹</strong>: 팩 › 그룹 › 항목의 3단계로 엄격하게 분류합니다. 항목은 반드시 하나의 그룹에만 속합니다.</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">언제든 바꿀 수 있으며 항목과 태그는 사라지지 않습니다. 그룹에서 태그로 바꾸면 그룹 이름이 태그로 그 그룹의 항목에 붙습니다. 태그에서 추가한 항목은 ‘태그식 그룹’에 들어갑니다.</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">태그는 항목 상세에서 눌러 붙이거나 뗄 수 있고, 새 태그는 검색 칸에서 추가합니다. 태그를 길게 누르면 이름을 바꾸거나 팩의 모든 항목에서 뗄 수 있습니다.</span></div></div></section>
   <section class="content-section"><h2>항목 둘러보기</h2><div class="callout">항목 둘러보기는 팩의 모든 항목을 하나의 목록으로 보여 줍니다. 태그에서는 팩을 열면 바로 이 화면이 되고, 그룹에서는 그룹 목록 아래의 버튼으로 엽니다. 태그를 골라 걸러 보거나 태그와 항목으로 검색할 수 있습니다. 미체크, 부족 수량, 부족 무게, 재고 무게 순으로 오름차순·내림차순 정렬합니다. 행을 누르면 항목 상세가 열리고, 무게와 수량을 누르면 말풍선에서 바로 바꿀 수 있습니다. 태그에서는 목록 끝에 총무게가 표시되고, ‘한꺼번에 작업’으로 선택한 항목을 함께 다룹니다.</div></section>
   <section class="content-section"><h2>수량 입력</h2><div class="callout">개당 무게, 재고, 필요 수량은 스테퍼(기본)나 다이얼로 바꿉니다. 전환 버튼은 항목 상세의 수량 영역 오른쪽 위에 있습니다. 숫자를 누르면 계산 기능(÷ × − ＋)이 있는 숫자 키패드로 직접 입력할 수 있습니다. 다이얼의 스타일과 감도를 조정할 수 있습니다.</div></section>
   <section class="content-section"><h2>공유, 백업, 가져오기</h2><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">팩 하나를 <code>.packlin</code> 파일로 내보내 AirDrop, 메일, 다른 앱으로 공유할 수 있습니다.</span></div>

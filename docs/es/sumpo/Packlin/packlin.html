@@ -20,26 +20,82 @@
   <meta property="og:title" content="Guía de usuario de Packlin">
   <meta property="og:description" content="Guía de Packlin: listas de equipaje, preparación, compartir, copias de seguridad, packs públicos y sugerencias de IA.">
   <meta property="og:url" content="https://azukid.com/es/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261101">
+  <link rel="stylesheet" href="../../../style.css?v=20261126">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
 <header class="site-header"><div class="site-header-inner"><a class="header-back" href="../../index.html">Inicio</a><span class="header-sep">/</span><span class="site-logo">Packlin</span><button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode"></button></div></header>
 <main class="page">
-  <div class="page-header"><img class="page-header-icon" src="../../../images/icon-packlin.png" alt="Packlin"><div class="page-header-text"><h1>Guía de usuario de Packlin</h1><p class="page-tagline">App de listas y preparación de equipaje</p></div></div>
-  <div class="lead"><p>Packlin organiza pertenencias para viajes, trabajo, eventos y aficiones. En cada pack eliges <strong>Etiquetas</strong> para clasificar los ítems libremente o <strong>Grupos</strong> para organizarlos por niveles.</p><p>Puedes revisar cantidades, peso y estado de check, compartir, hacer copias, publicar packs y crearlos con Chappy (IA).</p></div>
-  <section class="content-section"><h2>Flujo básico</h2><div class="step-flow">      <div class="step-card"><span class="step-number">1</span><strong>Crear un pack</strong><p>Crea un pack para cada viaje, evento o conjunto de objetos.</p></div>
-      <div class="step-card"><span class="step-number">2</span><strong>Añadir grupos e ítems</strong><p>Divide los objetos en grupos y registra cantidad necesaria, stock y peso.</p></div>
-      <div class="step-card"><span class="step-number">3</span><strong>Comprobar preparación</strong><p>Marca lo preparado y revisa faltantes y peso total.</p></div>
-      <div class="step-card"><span class="step-number">4</span><strong>Compartir o guardar</strong><p>Exporta, importa, guarda copias o publica packs cuando lo necesites.</p></div></div></section>
-  <div class="callout">⚠️ Los datos no están cifrados. No guardes información personal o confidencial.</div>
-  <div class="pill-link-row"><a class="pill-link" href="https://apps.apple.com/es/app/id495525984">App Store</a><a class="pill-link" href="https://info.engineer.co.jp/EULA_en.html">Acuerdo de licencia de usuario final</a><a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">Política de privacidad</a><a class="pill-link" href="../index.html">Bio del autor: sumpo</a></div>
-  <section class="content-section"><h2>Undo</h2><div class="callout">Packlin evita confirmaciones y botones de guardado adicionales. Eliminar actúa inmediatamente. Si cometes un error, usa <strong>Undo ↩︎</strong>. Puedes volver hasta 10 pasos y rehacer con Redo.</div></section>
-  <section class="content-section"><h2>Organizar por (Etiquetas / Grupos)</h2><div class="callout">Elige la forma de organizar en cada pack: toca el icono de la bolsa en la lista de packs para abrir <strong>Editar pack</strong> y cambia en <strong>Organizar por</strong>. Los packs nuevos empiezan con Etiquetas.</div><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>Etiquetas</strong>: todos los ítems están en una lista plana y se clasifican de forma flexible con etiquetas. Un ítem puede tener varias etiquetas. Al abrir el pack se muestra directamente Explorar ítems.</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>Grupos</strong>: clasificación estricta en tres niveles: pack › grupo › ítem. Cada ítem pertenece siempre a un solo grupo.</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Puedes cambiar en cualquier momento sin perder ítems ni etiquetas. Al pasar de Grupos a Etiquetas, el nombre de cada grupo se pone como etiqueta a sus ítems. Los ítems añadidos con Etiquetas van al «Grupo modo etiquetas».</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Las etiquetas se ponen y quitan tocándolas en el detalle del ítem; una etiqueta nueva se añade desde el campo de búsqueda. Mantén pulsada una etiqueta para renombrarla o quitarla de todos los ítems del pack.</span></div></div></section>
-  <section class="content-section"><h2>Funciones</h2><div class="feature-grid">      <div class="feature-item">Checks por ítem</div>
+  <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は tools/packlin_shots.py で fastlane screenshots から作る） -->
+  <section class="pop-hero pop-hero-packlin">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-packlin.png" alt="">
+        <h1>Guía de usuario de Packlin</h1>
+      </div>
+      <p class="pop-catch">Sin olvidos ni exceso de carga</p>
+      <p class="pop-sub">Prepara viajes, viajes de trabajo y acampadas con una lista de control.<br>Cantidades necesarias y peso de un vistazo.</p>
+      <a class="pop-store" href="https://apps.apple.com/es/app/id495525984">Ver en App Store</a>
+    </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/tags.webp" width="640" height="1391" alt="Explorar ítems filtrado por las etiquetas Esenciales, Electrónica y Ropa"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/gallery.webp" width="640" height="1391" alt="Packs públicos de otras personas, ordenados por popularidad"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/packs.webp" width="640" height="1391" alt="Lista de packs con viaje de trabajo, senderismo y viaje con bebé y su peso"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Qué hace cada pantalla</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #1f6fd1">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Packs</span>
+          <h3>Un pack por viaje</h3>
+          <p>Viaje de trabajo, montaña, vacaciones en familia: crea un pack para cada uno y consulta también el peso.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/packs.webp" width="640" height="1391" alt="Lista de packs con viaje de trabajo, senderismo y viaje con bebé y su peso" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #7a4fc4">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Etiquetas</span>
+          <h3>Filtra por etiqueta</h3>
+          <p>Toca una etiqueta y solo verás esos ítems. Un ítem puede tener varias etiquetas.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/tags.webp" width="640" height="1391" alt="Explorar ítems filtrado por las etiquetas Esenciales, Electrónica y Ropa" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #b85c00">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Cantidad</span>
+          <h3>Cantidad y peso al momento</h3>
+          <p>Toca los números de una fila para cambiar peso, stock y cantidad necesaria en una burbuja.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel pop-panel-mid"><img src="images/quantity.webp" width="640" height="327" alt="Burbuja de cantidad para cambiar peso por ítem, stock y cantidad necesaria" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #2a8048">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Packs públicos</span>
+          <h3>Usa listas de otros</h3>
+          <p>Importa como tuyos los packs que otras personas han publicado.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/gallery.webp" width="640" height="1391" alt="Packs públicos de otras personas, ordenados por popularidad" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Y hay más</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏷️</span><strong>Etiquetas o grupos</strong><small>Elige por pack y cambia cuando quieras</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">↩️</span><strong>Deshacer y rehacer</strong><small>Sin confirmaciones; vuelve hasta 10 pasos</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">⚖️</span><strong>Peso total automático</strong><small>En kg a partir de 1.000 g</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>Botones ± o dial</strong><small>Y un teclado que también calcula</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">☑️</span><strong>Editar varios</strong><small>Añade o quita etiquetas, copia o borra a la vez</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📤</span><strong>Compartir y copia de seguridad</strong><small>Archivos .packlin por AirDrop o correo</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>Ver todas las funciones<span class="pop-count">11</span></summary>
+    <div class="feature-grid">      <div class="feature-item">Checks por ítem</div>
       <div class="feature-item">Cantidad necesaria, stock y peso</div>
       <div class="feature-item">Ordenación con arrastrar y soltar</div>
       <div class="feature-item">Mover o duplicar ítems y grupos</div>
@@ -49,7 +105,16 @@
       <div class="feature-item">Publicar packs en la nube e importar packs públicos</div>
       <div class="feature-item">Usar Chappy (IA) para crear o modificar packs</div>
       <div class="feature-item">Clasificar ítems con etiquetas (varias por ítem)</div>
-      <div class="feature-item">Editar varios: añadir o quitar etiquetas, copiar a otro pack o eliminar a la vez</div></div></section>
+      <div class="feature-item">Editar varios: añadir o quitar etiquetas, copiar a otro pack o eliminar a la vez</div></div>
+    </details>
+  </section>
+  <div class="callout">⚠️ Los datos no están cifrados. No guardes información personal o confidencial.</div>
+  <div class="pill-link-row"><a class="pill-link" href="https://apps.apple.com/es/app/id495525984">App Store</a><a class="pill-link" href="https://info.engineer.co.jp/EULA_en.html">Acuerdo de licencia de usuario final</a><a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">Política de privacidad</a><a class="pill-link" href="../index.html">Bio del autor: sumpo</a></div>
+  <section class="content-section"><h2>Undo</h2><div class="callout">Packlin evita confirmaciones y botones de guardado adicionales. Eliminar actúa inmediatamente. Si cometes un error, usa <strong>Undo ↩︎</strong>. Puedes volver hasta 10 pasos y rehacer con Redo.</div></section>
+  <section class="content-section"><h2>Organizar por (Etiquetas / Grupos)</h2><div class="callout">Elige la forma de organizar en cada pack: toca el icono de la bolsa en la lista de packs para abrir <strong>Editar pack</strong> y cambia en <strong>Organizar por</strong>. Los packs nuevos empiezan con Etiquetas.</div><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>Etiquetas</strong>: todos los ítems están en una lista plana y se clasifican de forma flexible con etiquetas. Un ítem puede tener varias etiquetas. Al abrir el pack se muestra directamente Explorar ítems.</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>Grupos</strong>: clasificación estricta en tres niveles: pack › grupo › ítem. Cada ítem pertenece siempre a un solo grupo.</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Puedes cambiar en cualquier momento sin perder ítems ni etiquetas. Al pasar de Grupos a Etiquetas, el nombre de cada grupo se pone como etiqueta a sus ítems. Los ítems añadidos con Etiquetas van al «Grupo modo etiquetas».</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Las etiquetas se ponen y quitan tocándolas en el detalle del ítem; una etiqueta nueva se añade desde el campo de búsqueda. Mantén pulsada una etiqueta para renombrarla o quitarla de todos los ítems del pack.</span></div></div></section>
   <section class="content-section"><h2>Explorar ítems</h2><div class="callout">Explorar ítems muestra todos los ítems de un pack en una sola lista. Con Etiquetas, el pack se abre directamente aquí; con Grupos, desde el botón de la parte inferior de la lista de grupos. Elige una etiqueta para filtrar o busca por etiquetas e ítems. Ordena por sin marcar, cantidad faltante, peso faltante o peso en stock, de forma ascendente o descendente. Toca una fila para abrir el detalle del ítem, o el peso y la cantidad para cambiarlos en un globo. Con Etiquetas, el final de la lista muestra el peso total y «Editar varios» actúa sobre los ítems seleccionados.</div></section>
   <section class="content-section"><h2>Entrada de cantidades</h2><div class="callout">El peso por ítem, el stock y la cantidad necesaria se ajustan con los botones ± (por defecto) o con el dial; el botón para cambiar está arriba a la derecha de la sección de cantidades del detalle del ítem. Toca un número para escribirlo con un teclado numérico con calculadora (÷ × − ＋). El estilo y la sensibilidad del dial se pueden ajustar.</div></section>
   <section class="content-section"><h2>Compartir, copia e importación</h2><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Un pack se puede exportar como archivo <code>.packlin</code> y compartir por AirDrop, correo u otras apps.</span></div>

@@ -20,26 +20,82 @@
   <meta property="og:title" content="Packlin Bedienungsanleitung">
   <meta property="og:description" content="Bedienungsanleitung für Packlin: Packlisten, Vorbereitung, Teilen, Backup, öffentliche Packs und KI-Vorschläge.">
   <meta property="og:url" content="https://azukid.com/de/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261101">
+  <link rel="stylesheet" href="../../../style.css?v=20261126">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
 <header class="site-header"><div class="site-header-inner"><a class="header-back" href="../../index.html">Startseite</a><span class="header-sep">/</span><span class="site-logo">Packlin</span><button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode"></button></div></header>
 <main class="page">
-  <div class="page-header"><img class="page-header-icon" src="../../../images/icon-packlin.png" alt="Packlin"><div class="page-header-text"><h1>Packlin Bedienungsanleitung</h1><p class="page-tagline">App für Packlisten und Reisevorbereitung</p></div></div>
-  <div class="lead"><p>Packlin verwaltet Dinge für Reisen, Geschäftsreisen, Events und Hobbys. Für jedes Pack wählst du <strong>Tags</strong>, um Objekte frei zu ordnen, oder <strong>Gruppen</strong>, um sie in Ebenen zu gliedern.</p><p>Du kannst Mengen, Gewicht und Check-Status prüfen, Packs teilen, sichern, veröffentlichen und mit Chappy (KI) erstellen lassen.</p></div>
-  <section class="content-section"><h2>Grundablauf</h2><div class="step-flow">      <div class="step-card"><span class="step-number">1</span><strong>Pack erstellen</strong><p>Erstelle ein Pack für eine Reise, ein Event oder eine Ausrüstung.</p></div>
-      <div class="step-card"><span class="step-number">2</span><strong>Gruppen und Objekte hinzufügen</strong><p>Teile Dinge in Gruppen auf und erfasse benötigte Menge, Bestand und Gewicht.</p></div>
-      <div class="step-card"><span class="step-number">3</span><strong>Vorbereitung prüfen</strong><p>Hake vorbereitete Objekte ab und kontrolliere Fehlmengen und Gesamtgewicht.</p></div>
-      <div class="step-card"><span class="step-number">4</span><strong>Teilen oder sichern</strong><p>Exportiere, importiere, sichere oder veröffentliche Packs bei Bedarf.</p></div></div></section>
-  <div class="callout">⚠️ Daten sind nicht verschlüsselt. Speichere keine persönlichen oder vertraulichen Informationen.</div>
-  <div class="pill-link-row"><a class="pill-link" href="https://apps.apple.com/de/app/id495525984">App Store</a><a class="pill-link" href="https://info.engineer.co.jp/EULA_en.html">Endnutzer-Lizenzvereinbarung</a><a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">Datenschutzerklärung</a><a class="pill-link" href="../index.html">Autor: sumpo</a></div>
-  <section class="content-section"><h2>Undo</h2><div class="callout">Packlin vermeidet zusätzliche Bestätigungen und Speichern-Buttons. Löschen wirkt sofort. Wenn du dich vertippst oder versehentlich löschst, nutze <strong>Undo ↩︎</strong>. Bis zu 10 Schritte können zurückgenommen und mit Redo wiederhergestellt werden.</div></section>
-  <section class="content-section"><h2>Ordnen nach (Tags / Gruppen)</h2><div class="callout">Die Ordnungsart wählst du pro Pack: Tippe in der Packliste auf das Taschensymbol, öffne <strong>Pack bearbeiten</strong> und wechsle unter <strong>Ordnen nach</strong>. Neue Packs beginnen mit Tags.</div><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>Tags</strong>: Alle Objekte stehen in einer flachen Liste und werden locker mit Tags geordnet. Ein Objekt kann mehrere Tags haben. Das Pack öffnet direkt „Objekte durchsuchen“.</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>Gruppen</strong>: Streng geordnet in drei Ebenen Pack › Gruppe › Objekt. Jedes Objekt gehört zu genau einer Gruppe.</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Du kannst jederzeit wechseln, ohne Objekte oder Tags zu verlieren. Beim Wechsel von Gruppen zu Tags wird jeder Gruppenname als Tag an die Objekte dieser Gruppe vergeben. Mit Tags hinzugefügte Objekte landen in der „Tag-Modus-Gruppe“.</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Tags vergibst du im Objektdetail per Tippen; ein neuer Tag lässt sich über das Suchfeld hinzufügen. Halte einen Tag gedrückt, um ihn umzubenennen oder aus allen Objekten des Packs zu entfernen.</span></div></div></section>
-  <section class="content-section"><h2>Funktionen</h2><div class="feature-grid">      <div class="feature-item">Checklisten pro Objekt</div>
+  <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は tools/packlin_shots.py で fastlane screenshots から作る） -->
+  <section class="pop-hero pop-hero-packlin">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-packlin.png" alt="">
+        <h1>Packlin Bedienungsanleitung</h1>
+      </div>
+      <p class="pop-catch">Nichts vergessen, nichts&nbsp;zu&nbsp;viel</p>
+      <p class="pop-sub">Bereite Reisen, Geschäftsreisen und Camping mit einer Checkliste vor.<br>Benötigte Menge und Gewicht auf einen Blick.</p>
+      <a class="pop-store" href="https://apps.apple.com/de/app/id495525984">Im App Store ansehen</a>
+    </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/tags.webp" width="640" height="1391" alt="Objekte durchsuchen, gefiltert nach den Tags Wichtiges, Elektronik und Kleidung"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/gallery.webp" width="640" height="1391" alt="Öffentliche Packs anderer Nutzer, nach Beliebtheit sortiert"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/packs.webp" width="640" height="1391" alt="Packliste mit Geschäftsreise, Wanderung und Reise mit Baby samt Gewicht"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Was jede Ansicht kann</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #1f6fd1">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Packs</span>
+          <h3>Ein Pack pro Reise</h3>
+          <p>Geschäftsreise, Wanderung, Familienurlaub: Erstelle für jede ein Pack und sieh auch das Gewicht.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/packs.webp" width="640" height="1391" alt="Packliste mit Geschäftsreise, Wanderung und Reise mit Baby samt Gewicht" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #7a4fc4">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Tags</span>
+          <h3>Nach Tag filtern</h3>
+          <p>Tippe auf einen Tag, und nur diese Objekte erscheinen. Ein Objekt kann mehrere Tags haben.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/tags.webp" width="640" height="1391" alt="Objekte durchsuchen, gefiltert nach den Tags Wichtiges, Elektronik und Kleidung" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #b85c00">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Menge</span>
+          <h3>Menge und Gewicht sofort</h3>
+          <p>Tippe auf die Zahlen einer Zeile und ändere Gewicht, Bestand und Bedarf in einer Sprechblase.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel pop-panel-mid"><img src="images/quantity.webp" width="640" height="327" alt="Mengen-Sprechblase für Gewicht pro Objekt, Bestand und Bedarf" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #2a8048">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Öffentliche Packs</span>
+          <h3>Listen von anderen nutzen</h3>
+          <p>Übernimm Packs, die andere veröffentlicht haben, als dein eigenes Pack.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/gallery.webp" width="640" height="1391" alt="Öffentliche Packs anderer Nutzer, nach Beliebtheit sortiert" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Und noch mehr</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏷️</span><strong>Tags oder Gruppen</strong><small>Pro Pack wählbar, jederzeit wechselbar</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">↩️</span><strong>Undo & Redo</strong><small>Ohne Rückfragen, bis zu 10 Schritte zurück</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">⚖️</span><strong>Gesamtgewicht automatisch</strong><small>Ab 1.000 g in kg</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>Stepper oder Regler</strong><small>Dazu ein Ziffernblock mit Rechenfunktion</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">☑️</span><strong>Mehrere bearbeiten</strong><small>Tags setzen oder entfernen, kopieren, löschen</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📤</span><strong>Teilen und sichern</strong><small>.packlin-Dateien per AirDrop oder Mail</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>Alle Funktionen anzeigen<span class="pop-count">11</span></summary>
+    <div class="feature-grid">      <div class="feature-item">Checklisten pro Objekt</div>
       <div class="feature-item">Benötigte Menge, Bestand und Gewicht</div>
       <div class="feature-item">Drag & Drop Sortierung</div>
       <div class="feature-item">Objekte und Gruppen verschieben oder duplizieren</div>
@@ -49,7 +105,16 @@
       <div class="feature-item">Packs in der Cloud veröffentlichen und öffentliche Packs importieren</div>
       <div class="feature-item">Chappy (KI) für neue Packs oder Änderungen nutzen</div>
       <div class="feature-item">Objekte mit Tags ordnen (mehrere Tags pro Objekt)</div>
-      <div class="feature-item">Mehrere bearbeiten: Tags hinzufügen oder entfernen, in ein anderes Pack kopieren, löschen</div></div></section>
+      <div class="feature-item">Mehrere bearbeiten: Tags hinzufügen oder entfernen, in ein anderes Pack kopieren, löschen</div></div>
+    </details>
+  </section>
+  <div class="callout">⚠️ Daten sind nicht verschlüsselt. Speichere keine persönlichen oder vertraulichen Informationen.</div>
+  <div class="pill-link-row"><a class="pill-link" href="https://apps.apple.com/de/app/id495525984">App Store</a><a class="pill-link" href="https://info.engineer.co.jp/EULA_en.html">Endnutzer-Lizenzvereinbarung</a><a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">Datenschutzerklärung</a><a class="pill-link" href="../index.html">Autor: sumpo</a></div>
+  <section class="content-section"><h2>Undo</h2><div class="callout">Packlin vermeidet zusätzliche Bestätigungen und Speichern-Buttons. Löschen wirkt sofort. Wenn du dich vertippst oder versehentlich löschst, nutze <strong>Undo ↩︎</strong>. Bis zu 10 Schritte können zurückgenommen und mit Redo wiederhergestellt werden.</div></section>
+  <section class="content-section"><h2>Ordnen nach (Tags / Gruppen)</h2><div class="callout">Die Ordnungsart wählst du pro Pack: Tippe in der Packliste auf das Taschensymbol, öffne <strong>Pack bearbeiten</strong> und wechsle unter <strong>Ordnen nach</strong>. Neue Packs beginnen mit Tags.</div><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>Tags</strong>: Alle Objekte stehen in einer flachen Liste und werden locker mit Tags geordnet. Ein Objekt kann mehrere Tags haben. Das Pack öffnet direkt „Objekte durchsuchen“.</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>Gruppen</strong>: Streng geordnet in drei Ebenen Pack › Gruppe › Objekt. Jedes Objekt gehört zu genau einer Gruppe.</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Du kannst jederzeit wechseln, ohne Objekte oder Tags zu verlieren. Beim Wechsel von Gruppen zu Tags wird jeder Gruppenname als Tag an die Objekte dieser Gruppe vergeben. Mit Tags hinzugefügte Objekte landen in der „Tag-Modus-Gruppe“.</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Tags vergibst du im Objektdetail per Tippen; ein neuer Tag lässt sich über das Suchfeld hinzufügen. Halte einen Tag gedrückt, um ihn umzubenennen oder aus allen Objekten des Packs zu entfernen.</span></div></div></section>
   <section class="content-section"><h2>Objekte durchsuchen</h2><div class="callout">„Objekte durchsuchen“ zeigt alle Objekte eines Packs in einer Liste. Mit Tags öffnet das Pack direkt diese Ansicht; mit Gruppen über die Schaltfläche unten in der Gruppenliste. Wähle einen Tag, um die Liste einzugrenzen, oder suche nach Tags und Objekten. Sortiere nach nicht abgehakt, Fehlmenge, Fehlgewicht oder Bestandsgewicht, auf- oder absteigend. Tippe auf eine Zeile, um das Objektdetail zu öffnen, oder auf Gewicht und Menge, um sie direkt in einer Sprechblase zu ändern. Mit Tags zeigt das Listenende das Gesamtgewicht, und „Mehrere bearbeiten“ wirkt auf ausgewählte Objekte.</div></section>
   <section class="content-section"><h2>Mengeneingabe</h2><div class="callout">Gewicht, Bestand und benötigte Menge änderst du mit dem Stepper (Standard) oder dem Regler; der Umschalter steht oben rechts im Mengenbereich des Objektdetails. Tippe auf eine Zahl, um sie über einen Ziffernblock mit Rechenfunktion (÷ × − ＋) einzugeben. Stil und Empfindlichkeit des Reglers lassen sich anpassen.</div></section>
   <section class="content-section"><h2>Teilen, Backup und Import</h2><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Ein einzelnes Pack kann als <code>.packlin</code>-Datei exportiert und über AirDrop, Mail oder andere Apps geteilt werden.</span></div>

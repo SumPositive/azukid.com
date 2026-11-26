@@ -20,7 +20,7 @@
   <meta property="og:title" content="Packlin User Guide">
   <meta property="og:description" content="How to use Packlin for item lists, packing preparation, sharing, backup, and AI-assisted pack suggestions.">
   <meta property="og:url" content="https://azukid.com/en/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261101">
+  <link rel="stylesheet" href="../../../style.css?v=20261126">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -36,44 +36,93 @@
 
 <main class="page">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-packlin.png" alt="Packlin">
-    <div class="page-header-text">
-      <h1>Packlin User Guide</h1>
-      <p class="page-tagline">Item list and packing preparation app</p>
+  <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は tools/packlin_shots.py で fastlane screenshots から作る） -->
+  <section class="pop-hero pop-hero-packlin">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-packlin.png" alt="">
+        <h1>Packlin User Guide</h1>
+      </div>
+      <p class="pop-catch">Nothing forgotten, nothing extra</p>
+      <p class="pop-sub">Prepare for trips, business travel and camping with a checklist.<br>See needed counts and weight at a glance.</p>
+      <a class="pop-store" href="https://apps.apple.com/us/app/id495525984">View on the App Store</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/tags.webp" width="640" height="1391" alt="Item browse filtered by the Essentials, Electronics and Clothing tags"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/gallery.webp" width="640" height="1391" alt="Public packs published by other people, sorted by popularity"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/packs.webp" width="640" height="1391" alt="Pack list with business trip, hike and baby trip packs and their weight"></div>
+    </div>
+  </section>
 
-  <div class="lead">
-    <p>List belongings for trips, business travel, events, and hobby gear, then prepare your packing while checking quantities and weight.</p>
-    <p>For each pack, choose <strong>Tags</strong> to sort items freely, or <strong>Groups</strong> to organize them in layers.</p>
-    <p>Use checklists, sharing, backup, and AI-assisted suggestions to reduce forgotten items and make preparation easier.</p>
-  </div>
-
-  <section class="content-section">
-    <h2>Basic Flow</h2>
-    <div class="step-flow">
-      <div class="step-card">
-        <span class="step-number">1</span>
-        <strong>Create a Pack</strong>
-        <p>Create a pack for each trip, event, or group of items you want to manage.</p>
+  <section class="pop-section">
+    <h2>What each screen does</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #1f6fd1">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Packs</span>
+          <h3>One pack per trip</h3>
+          <p>Business trip, hike, family vacation. Make a pack for each and see its weight too.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/packs.webp" width="640" height="1391" alt="Pack list with business trip, hike and baby trip packs and their weight" loading="lazy"></div></div>
       </div>
-      <div class="step-card">
-        <span class="step-number">2</span>
-        <strong>Add Items</strong>
-        <p>Enter required quantity, stock quantity, and weight, and sort items with tags.</p>
+      <div class="pop-scene" style="--tone: #7a4fc4">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Tags</span>
+          <h3>Filter by tag</h3>
+          <p>Tap a tag to show just those items. One item can have several tags.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/tags.webp" width="640" height="1391" alt="Item browse filtered by the Essentials, Electronics and Clothing tags" loading="lazy"></div></div>
       </div>
-      <div class="step-card">
-        <span class="step-number">3</span>
-        <strong>Check Progress</strong>
-        <p>Review what is ready, what is missing, and how much the pack weighs.</p>
+      <div class="pop-scene" style="--tone: #b85c00">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Quantity</span>
+          <h3>Counts and weight, right there</h3>
+          <p>Tap the numbers on a row to change weight, stock and needed count in a bubble.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel pop-panel-mid"><img src="images/quantity.webp" width="640" height="327" alt="Quantity bubble for changing weight per item, stock and needed count" loading="lazy"></div></div>
       </div>
-      <div class="step-card">
-        <span class="step-number">4</span>
-        <strong>Share or Save</strong>
-        <p>Export packs or create backups when you need to share or preserve data.</p>
+      <div class="pop-scene" style="--tone: #2a8048">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Public packs</span>
+          <h3>Borrow lists from others</h3>
+          <p>Import packs other people have published as your own.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/gallery.webp" width="640" height="1391" alt="Public packs published by other people, sorted by popularity" loading="lazy"></div></div>
       </div>
     </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>And there’s more</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏷️</span><strong>Tags or Groups</strong><small>Choose per pack, switch anytime</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">↩️</span><strong>Undo & Redo</strong><small>No confirmations; go back up to 10 steps</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">⚖️</span><strong>Total weight, automatically</strong><small>Shown in kg from 1,000 g</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>Stepper or dial</strong><small>Plus a keypad that can calculate</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">☑️</span><strong>Bulk edit</strong><small>Add or remove tags, copy or delete at once</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📤</span><strong>Share and back up</strong><small>Send .packlin files by AirDrop or mail</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>See all features<span class="pop-count">15</span></summary>
+    <div class="feature-grid">
+      <div class="feature-item">Check items one by one<small>See overall completion at a glance</small></div>
+      <div class="feature-item">Sort items with tags<small>Several tags per item. Choose Tags or Groups for each pack</small></div>
+      <div class="feature-item">Record required quantity and stock quantity</div>
+      <div class="feature-item">Register item weight<small>Unit: g. View total weight per pack.</small></div>
+      <div class="feature-item">Reorder via drag and drop</div>
+      <div class="feature-item">Move or duplicate items<small>To other groups or packs. Bulk "Move Multiple" is also available from the item list</small></div>
+      <div class="feature-item">Move or duplicate groups<small>To other packs</small></div>
+      <div class="feature-item">Browse and search all items in a pack<small>Filter by tag. Sort by unchecked, shortage count, shortage weight, or stock weight, ascending or descending</small></div>
+      <div class="feature-item">Bulk edit<small>With Tags: add or remove tags, copy to another pack, or delete, all at once</small></div>
+      <div class="feature-item">Undo: revert up to 10 steps</div>
+      <div class="feature-item">Redo: restore up to 10 steps</div>
+      <div class="feature-item">Export and import packs<small>Share with other devices or friends</small></div>
+      <div class="feature-item">Full backup and restore<small>For device migration or data safety</small></div>
+      <div class="feature-item">Publish packs to the cloud<small>You can also import packs published by other users</small></div>
+      <div class="feature-item">AI suggests pack contents (optional)<small>Only while you have AI tickets left</small></div>
+    </div>
+    </details>
   </section>
 
   <div class="callout">⚠️ Data is not encrypted. Do not store personal or confidential information.</div>
@@ -136,26 +185,6 @@
     </div>
   </section>
 
-  <section class="content-section">
-    <h2>Features</h2>
-    <div class="feature-grid">
-      <div class="feature-item">Check items one by one<small>See overall completion at a glance</small></div>
-      <div class="feature-item">Sort items with tags<small>Several tags per item. Choose Tags or Groups for each pack</small></div>
-      <div class="feature-item">Record required quantity and stock quantity</div>
-      <div class="feature-item">Register item weight<small>Unit: g. View total weight per pack.</small></div>
-      <div class="feature-item">Reorder via drag and drop</div>
-      <div class="feature-item">Move or duplicate items<small>To other groups or packs. Bulk "Move Multiple" is also available from the item list</small></div>
-      <div class="feature-item">Move or duplicate groups<small>To other packs</small></div>
-      <div class="feature-item">Browse and search all items in a pack<small>Filter by tag. Sort by unchecked, shortage count, shortage weight, or stock weight, ascending or descending</small></div>
-      <div class="feature-item">Bulk edit<small>With Tags: add or remove tags, copy to another pack, or delete, all at once</small></div>
-      <div class="feature-item">Undo: revert up to 10 steps</div>
-      <div class="feature-item">Redo: restore up to 10 steps</div>
-      <div class="feature-item">Export and import packs<small>Share with other devices or friends</small></div>
-      <div class="feature-item">Full backup and restore<small>For device migration or data safety</small></div>
-      <div class="feature-item">Publish packs to the cloud<small>You can also import packs published by other users</small></div>
-      <div class="feature-item">AI suggests pack contents (optional)<small>Only while you have AI tickets left</small></div>
-    </div>
-  </section>
 
   <section class="content-section">
     <h2>Item Browse</h2>

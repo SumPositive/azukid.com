@@ -20,26 +20,82 @@
   <meta property="og:title" content="Guide d’utilisation de Packlin">
   <meta property="og:description" content="Guide de Packlin : listes d’affaires, préparation, partage, sauvegarde, packs publics et suggestions IA.">
   <meta property="og:url" content="https://azukid.com/fr/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261101">
+  <link rel="stylesheet" href="../../../style.css?v=20261126">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
 <header class="site-header"><div class="site-header-inner"><a class="header-back" href="../../index.html">Accueil</a><span class="header-sep">/</span><span class="site-logo">Packlin</span><button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode"></button></div></header>
 <main class="page">
-  <div class="page-header"><img class="page-header-icon" src="../../../images/icon-packlin.png" alt="Packlin"><div class="page-header-text"><h1>Guide d’utilisation de Packlin</h1><p class="page-tagline">App de listes d’affaires et de préparation</p></div></div>
-  <div class="lead"><p>Packlin organise les affaires de voyage, travail, événements et loisirs. Pour chaque pack, choisissez <strong>Tags</strong> pour classer librement les éléments, ou <strong>Groupes</strong> pour les organiser en niveaux.</p><p>Vous pouvez vérifier quantités, poids et état de check, partager, sauvegarder, publier des packs et les créer avec Chappy (IA).</p></div>
-  <section class="content-section"><h2>Flux de base</h2><div class="step-flow">      <div class="step-card"><span class="step-number">1</span><strong>Créer un pack</strong><p>Créez un pack pour chaque voyage, événement ou ensemble d’affaires.</p></div>
-      <div class="step-card"><span class="step-number">2</span><strong>Ajouter groupes et éléments</strong><p>Classez les affaires en groupes et renseignez quantité nécessaire, stock et poids.</p></div>
-      <div class="step-card"><span class="step-number">3</span><strong>Vérifier la préparation</strong><p>Cochez ce qui est prêt et vérifiez les manques et le poids total.</p></div>
-      <div class="step-card"><span class="step-number">4</span><strong>Partager ou sauvegarder</strong><p>Exportez, importez, sauvegardez ou publiez les packs selon le besoin.</p></div></div></section>
-  <div class="callout">⚠️ Les données ne sont pas chiffrées. Ne stockez pas d’informations personnelles ou confidentielles.</div>
-  <div class="pill-link-row"><a class="pill-link" href="https://apps.apple.com/fr/app/id495525984">App Store</a><a class="pill-link" href="https://info.engineer.co.jp/EULA_en.html">Contrat de licence utilisateur final</a><a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">Politique de confidentialité</a><a class="pill-link" href="../index.html">Bio de l’auteur : sumpo</a></div>
-  <section class="content-section"><h2>Undo</h2><div class="callout">Packlin évite les confirmations et boutons de sauvegarde supplémentaires. La suppression agit immédiatement. En cas d’erreur, utilisez <strong>Undo ↩︎</strong>. Vous pouvez revenir jusqu’à 10 étapes et rétablir avec Redo.</div></section>
-  <section class="content-section"><h2>Classer par (Tags / Groupes)</h2><div class="callout">Le mode de classement se choisit pack par pack : touchez l’icône du sac dans la liste des packs pour ouvrir <strong>Modifier le pack</strong>, puis changez dans <strong>Classer par</strong>. Les nouveaux packs commencent avec Tags.</div><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>Tags</strong> : tous les éléments sont dans une liste à plat, classés de façon souple avec des tags. Un élément peut avoir plusieurs tags. Ouvrir le pack affiche directement Parcourir les éléments.</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>Groupes</strong> : classement strict en trois niveaux, pack › groupe › élément. Chaque élément appartient toujours à un seul groupe.</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Vous pouvez changer à tout moment sans perdre d’éléments ni de tags. En passant de Groupes à Tags, le nom de chaque groupe est attribué comme tag à ses éléments. Les éléments ajoutés avec Tags vont dans le « Groupe mode tags ».</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Les tags s’attribuent ou se retirent d’une touche dans le détail de l’élément ; un nouveau tag s’ajoute depuis le champ de recherche. Maintenez un tag appuyé pour le renommer ou le retirer de tous les éléments du pack.</span></div></div></section>
-  <section class="content-section"><h2>Fonctionnalités</h2><div class="feature-grid">      <div class="feature-item">Check par élément</div>
+  <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は tools/packlin_shots.py で fastlane screenshots から作る） -->
+  <section class="pop-hero pop-hero-packlin">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-packlin.png" alt="">
+        <h1>Guide d’utilisation de Packlin</h1>
+      </div>
+      <p class="pop-catch">Rien d’oublié, rien de trop</p>
+      <p class="pop-sub">Préparez voyages, déplacements et camping avec une liste à cocher.<br>Quantités nécessaires et poids d’un coup d’œil.</p>
+      <a class="pop-store" href="https://apps.apple.com/fr/app/id495525984">Voir sur l’App Store</a>
+    </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/tags.webp" width="640" height="1391" alt="Parcourir les éléments, filtrés par les tags Essentiels, Électronique et Vêtements"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/gallery.webp" width="640" height="1391" alt="Packs publics d’autres personnes, triés par popularité"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/packs.webp" width="640" height="1391" alt="Liste des packs avec voyage d’affaires, randonnée et voyage avec bébé et leur poids"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Ce que fait chaque écran</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #1f6fd1">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Packs</span>
+          <h3>Un pack par voyage</h3>
+          <p>Déplacement pro, randonnée, vacances en famille&nbsp;: créez un pack pour chacun et voyez aussi son poids.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/packs.webp" width="640" height="1391" alt="Liste des packs avec voyage d’affaires, randonnée et voyage avec bébé et leur poids" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #7a4fc4">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Tags</span>
+          <h3>Filtrez par tag</h3>
+          <p>Touchez un tag pour n’afficher que ces éléments. Un élément peut avoir plusieurs tags.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/tags.webp" width="640" height="1391" alt="Parcourir les éléments, filtrés par les tags Essentiels, Électronique et Vêtements" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #b85c00">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Quantité</span>
+          <h3>Quantités et poids sur place</h3>
+          <p>Touchez les chiffres d’une ligne pour modifier poids, stock et quantité nécessaire dans une bulle.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel pop-panel-mid"><img src="images/quantity.webp" width="640" height="327" alt="Bulle de quantité pour modifier poids par élément, stock et quantité nécessaire" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #2a8048">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Packs publics</span>
+          <h3>Profitez des listes des autres</h3>
+          <p>Importez comme les vôtres les packs publiés par d’autres personnes.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/gallery.webp" width="640" height="1391" alt="Packs publics d’autres personnes, triés par popularité" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Et ce n’est pas tout</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏷️</span><strong>Tags ou groupes</strong><small>Au choix par pack, modifiable à tout moment</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">↩️</span><strong>Annuler et rétablir</strong><small>Sans confirmation, jusqu’à 10 étapes en arrière</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">⚖️</span><strong>Poids total automatique</strong><small>En kg dès 1&nbsp;000&nbsp;g</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>Boutons ± ou molette</strong><small>Et un pavé numérique qui calcule</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">☑️</span><strong>Modifier plusieurs</strong><small>Ajouter ou retirer des tags, copier, supprimer</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📤</span><strong>Partage et sauvegarde</strong><small>Fichiers .packlin par AirDrop ou e-mail</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>Voir toutes les fonctions<span class="pop-count">11</span></summary>
+    <div class="feature-grid">      <div class="feature-item">Check par élément</div>
       <div class="feature-item">Quantité nécessaire, stock et poids</div>
       <div class="feature-item">Tri par glisser-déposer</div>
       <div class="feature-item">Déplacer ou dupliquer éléments et groupes</div>
@@ -49,7 +105,16 @@
       <div class="feature-item">Publier des packs dans le cloud et importer des packs publics</div>
       <div class="feature-item">Utiliser Chappy (IA) pour créer ou modifier des packs</div>
       <div class="feature-item">Classer les éléments avec des tags (plusieurs par élément)</div>
-      <div class="feature-item">Modifier plusieurs : ajouter ou retirer des tags, copier dans un autre pack ou supprimer d’un coup</div></div></section>
+      <div class="feature-item">Modifier plusieurs : ajouter ou retirer des tags, copier dans un autre pack ou supprimer d’un coup</div></div>
+    </details>
+  </section>
+  <div class="callout">⚠️ Les données ne sont pas chiffrées. Ne stockez pas d’informations personnelles ou confidentielles.</div>
+  <div class="pill-link-row"><a class="pill-link" href="https://apps.apple.com/fr/app/id495525984">App Store</a><a class="pill-link" href="https://info.engineer.co.jp/EULA_en.html">Contrat de licence utilisateur final</a><a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">Politique de confidentialité</a><a class="pill-link" href="../index.html">Bio de l’auteur : sumpo</a></div>
+  <section class="content-section"><h2>Undo</h2><div class="callout">Packlin évite les confirmations et boutons de sauvegarde supplémentaires. La suppression agit immédiatement. En cas d’erreur, utilisez <strong>Undo ↩︎</strong>. Vous pouvez revenir jusqu’à 10 étapes et rétablir avec Redo.</div></section>
+  <section class="content-section"><h2>Classer par (Tags / Groupes)</h2><div class="callout">Le mode de classement se choisit pack par pack : touchez l’icône du sac dans la liste des packs pour ouvrir <strong>Modifier le pack</strong>, puis changez dans <strong>Classer par</strong>. Les nouveaux packs commencent avec Tags.</div><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>Tags</strong> : tous les éléments sont dans une liste à plat, classés de façon souple avec des tags. Un élément peut avoir plusieurs tags. Ouvrir le pack affiche directement Parcourir les éléments.</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>Groupes</strong> : classement strict en trois niveaux, pack › groupe › élément. Chaque élément appartient toujours à un seul groupe.</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Vous pouvez changer à tout moment sans perdre d’éléments ni de tags. En passant de Groupes à Tags, le nom de chaque groupe est attribué comme tag à ses éléments. Les éléments ajoutés avec Tags vont dans le « Groupe mode tags ».</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Les tags s’attribuent ou se retirent d’une touche dans le détail de l’élément ; un nouveau tag s’ajoute depuis le champ de recherche. Maintenez un tag appuyé pour le renommer ou le retirer de tous les éléments du pack.</span></div></div></section>
   <section class="content-section"><h2>Parcourir les éléments</h2><div class="callout">Parcourir les éléments affiche tous les éléments d’un pack dans une seule liste. Avec Tags, le pack s’ouvre directement ici ; avec Groupes, via le bouton en bas de la liste des groupes. Choisissez un tag pour filtrer, ou cherchez par tags et éléments. Triez par non cochés, quantité manquante, poids manquant ou poids en stock, en ordre croissant ou décroissant. Touchez une ligne pour ouvrir le détail de l’élément, ou le poids et la quantité pour les modifier dans une bulle. Avec Tags, la fin de la liste affiche le poids total et « Modifier plusieurs » agit sur les éléments sélectionnés.</div></section>
   <section class="content-section"><h2>Saisie des quantités</h2><div class="callout">Le poids par élément, le stock et la quantité requise se règlent avec les boutons ± (par défaut) ou la molette ; le bouton de bascule se trouve en haut à droite de la section des quantités du détail de l’élément. Touchez un nombre pour le saisir sur un pavé numérique avec calculatrice (÷ × − ＋). Le style et la sensibilité de la molette sont réglables.</div></section>
   <section class="content-section"><h2>Partage, sauvegarde et import</h2><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Un pack peut être exporté en fichier <code>.packlin</code> et partagé via AirDrop, e-mail ou d’autres apps.</span></div>

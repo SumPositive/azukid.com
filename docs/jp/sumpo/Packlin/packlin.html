@@ -20,7 +20,7 @@
   <meta property="og:title" content="モチメモ 取扱説明">
   <meta property="og:description" content="持ち物リスト、荷造り準備、共有、バックアップ、AI 提案機能などモチメモ Packlin の使い方をまとめています。">
   <meta property="og:url" content="https://azukid.com/jp/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261101">
+  <link rel="stylesheet" href="../../../style.css?v=20261126">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -36,44 +36,93 @@
 
 <main class="page">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-packlin.png" alt="モチメモ">
-    <div class="page-header-text">
-      <h1>モチメモ　取扱説明</h1>
-      <p class="page-tagline">持ち物リスト・荷造り準備アプリ</p>
+  <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は tools/packlin_shots.py で fastlane screenshots から作る） -->
+  <section class="pop-hero pop-hero-packlin">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-packlin.png" alt="">
+        <h1>モチメモ　取扱説明</h1>
+      </div>
+      <p class="pop-catch">忘れ物も、<wbr>積み過ぎも防ぐ</p>
+      <p class="pop-sub">旅行・出張・キャンプの持ち物を、チェックしながら準備<br>必要数も重さも、ひと目でわかります</p>
+      <a class="pop-store" href="https://apps.apple.com/jp/app/id495525984">App Store で見る</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/tags.webp" width="640" height="1391" alt="アイテム縦覧。必須品・電子機器・衣類のタグで絞り込む"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/gallery.webp" width="640" height="1391" alt="公開パックの一覧。ほかの人が公開したパックが人気順に並ぶ"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/packs.webp" width="640" height="1391" alt="パック一覧。出張・登山・赤ちゃん連れ旅行のパックが重さと並ぶ"></div>
+    </div>
+  </section>
 
-  <div class="lead">
-    <p>旅行・出張・イベント・趣味用品の持ち物をリスト化し、必要数や重量を確認しながら荷造りを整えるアプリです。</p>
-    <p>パックごとに、タグで自由に分ける「タグ式」と、グループで階層に分ける「グループ式」を選べます。</p>
-    <p>チェックリスト、共有、バックアップ、AI 提案機能を使って、忘れ物を減らし、準備の負担を軽くできます。</p>
-  </div>
-
-  <section class="content-section">
-    <h2>基本操作の流れ</h2>
-    <div class="step-flow">
-      <div class="step-card">
-        <span class="step-number">1</span>
-        <strong>パックを作る</strong>
-        <p>旅行やイベントごとに、持ち物をまとめるパックを作成します。</p>
+  <section class="pop-section">
+    <h2>画面ごとにできること</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #1f6fd1">
+        <div class="pop-scene-text">
+          <span class="pop-tab">パック</span>
+          <h3>行き先ごとにまとめる</h3>
+          <p>出張・登山・家族旅行。<wbr>行き先ごとにパックを作り、<wbr>重さも一緒に確かめられます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/packs.webp" width="640" height="1391" alt="パック一覧。出張・登山・赤ちゃん連れ旅行のパックが重さと並ぶ" loading="lazy"></div></div>
       </div>
-      <div class="step-card">
-        <span class="step-number">2</span>
-        <strong>アイテムを登録する</strong>
-        <p>必要数、在庫数、重量などを入力し、タグを付けて分類します。</p>
+      <div class="pop-scene" style="--tone: #7a4fc4">
+        <div class="pop-scene-text">
+          <span class="pop-tab">タグ</span>
+          <h3>タグでさっと絞る</h3>
+          <p>タグを押せば、<wbr>そのアイテムだけが並びます。<wbr>1つに複数のタグも付けられます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/tags.webp" width="640" height="1391" alt="アイテム縦覧。必須品・電子機器・衣類のタグで絞り込む" loading="lazy"></div></div>
       </div>
-      <div class="step-card">
-        <span class="step-number">3</span>
-        <strong>チェックする</strong>
-        <p>準備状況を確認し、不足数や重量を見ながら荷造りします。</p>
+      <div class="pop-scene" style="--tone: #b85c00">
+        <div class="pop-scene-text">
+          <span class="pop-tab">数量</span>
+          <h3>数と重さをその場で</h3>
+          <p>行の数字を押すと<wbr>吹き出しが開き、<wbr>重さ・在庫・必要数を<wbr>すぐ変えられます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel pop-panel-mid"><img src="images/quantity.webp" width="640" height="325" alt="数量の吹き出し。個重量・在庫数・必要数を増減できる" loading="lazy"></div></div>
       </div>
-      <div class="step-card">
-        <span class="step-number">4</span>
-        <strong>共有・保管する</strong>
-        <p>必要に応じて、パックの書き出しやバックアップを行います。</p>
+      <div class="pop-scene" style="--tone: #2a8048">
+        <div class="pop-scene-text">
+          <span class="pop-tab">公開パック</span>
+          <h3>みんなのリストを使える</h3>
+          <p>ほかの人が公開したパックを、<wbr>自分のパックとして<wbr>取り込めます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/gallery.webp" width="640" height="1391" alt="公開パックの一覧。ほかの人が公開したパックが人気順に並ぶ" loading="lazy"></div></div>
       </div>
     </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>こんなこともできます</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏷️</span><strong>タグ式とグループ式</strong><small>パックごとに<wbr>選べて、<wbr>いつでも切り替え</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">↩️</span><strong>Undo・Redo</strong><small>確認なしで操作、<wbr>10回前まで戻せる</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">⚖️</span><strong>総重量を自動集計</strong><small>1,000gから<wbr>kg表示にも</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>ステッパとダイアル</strong><small>計算できる<wbr>テンキーも</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">☑️</span><strong>まとめて操作</strong><small>タグの付け外し・<wbr>コピー・削除を<wbr>一度に</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📤</span><strong>共有とバックアップ</strong><small>.packlin ファイルで<wbr>AirDrop やメールへ</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>すべての機能を見る<span class="pop-count">15</span></summary>
+    <div class="feature-grid">
+      <div class="feature-item">アイテムごとにチェックできる<small>全体の完了状況もひと目で確認</small></div>
+      <div class="feature-item">タグで分類できる<small>1 つのアイテムに複数のタグ。タグ式とグループ式をパックごとに選べる</small></div>
+      <div class="feature-item">必要数と在庫数を記録できる</div>
+      <div class="feature-item">アイテムの重量を登録できる<small>単位：g。パック全体の総重量を表示</small></div>
+      <div class="feature-item">ドラッグ＆ドロップで並べ替えできる</div>
+      <div class="feature-item">アイテムを移動・複製できる<small>他のグループやパックへ。アイテム一覧から「まとめて移動」も可能</small></div>
+      <div class="feature-item">グループを移動・複製できる<small>他のパックへ</small></div>
+      <div class="feature-item">パック内の全アイテムを縦覧・検索できる<small>タグで絞り込み。未✔︎順・不足個数・不足重量・在庫重量で並べ替え（昇順・降順）</small></div>
+      <div class="feature-item">まとめて操作できる<small>タグ式で、タグの付け外し・他のパックへコピー・削除をまとめて</small></div>
+      <div class="feature-item">Undo：最大 10 回前の状態に戻せる</div>
+      <div class="feature-item">Redo：最大 10 回 Undo 前の状態に進める</div>
+      <div class="feature-item">パックを書き出し・読み込みできる<small>他の端末や友人と共有</small></div>
+      <div class="feature-item">全パックを一括バックアップ・復元できる<small>機種変更やデータ保全に</small></div>
+      <div class="feature-item">パックをクラウドに公開できる<small>他の利用者が公開したパックを取り込むことも可能</small></div>
+      <div class="feature-item">AI がパックを提案してくれる（オプション）<small>AI 利用券が残っている方のみ</small></div>
+    </div>
+    </details>
   </section>
 
   <div class="callout">⚠️ データは暗号化しないので、個人情報や秘密情報を入れないでください。</div>
@@ -136,26 +185,6 @@
     </div>
   </section>
 
-  <section class="content-section">
-    <h2>機能</h2>
-    <div class="feature-grid">
-      <div class="feature-item">アイテムごとにチェックできる<small>全体の完了状況もひと目で確認</small></div>
-      <div class="feature-item">タグで分類できる<small>1 つのアイテムに複数のタグ。タグ式とグループ式をパックごとに選べる</small></div>
-      <div class="feature-item">必要数と在庫数を記録できる</div>
-      <div class="feature-item">アイテムの重量を登録できる<small>単位：g。パック全体の総重量を表示</small></div>
-      <div class="feature-item">ドラッグ＆ドロップで並べ替えできる</div>
-      <div class="feature-item">アイテムを移動・複製できる<small>他のグループやパックへ。アイテム一覧から「まとめて移動」も可能</small></div>
-      <div class="feature-item">グループを移動・複製できる<small>他のパックへ</small></div>
-      <div class="feature-item">パック内の全アイテムを縦覧・検索できる<small>タグで絞り込み。未✔︎順・不足個数・不足重量・在庫重量で並べ替え（昇順・降順）</small></div>
-      <div class="feature-item">まとめて操作できる<small>タグ式で、タグの付け外し・他のパックへコピー・削除をまとめて</small></div>
-      <div class="feature-item">Undo：最大 10 回前の状態に戻せる</div>
-      <div class="feature-item">Redo：最大 10 回 Undo 前の状態に進める</div>
-      <div class="feature-item">パックを書き出し・読み込みできる<small>他の端末や友人と共有</small></div>
-      <div class="feature-item">全パックを一括バックアップ・復元できる<small>機種変更やデータ保全に</small></div>
-      <div class="feature-item">パックをクラウドに公開できる<small>他の利用者が公開したパックを取り込むことも可能</small></div>
-      <div class="feature-item">AI がパックを提案してくれる（オプション）<small>AI 利用券が残っている方のみ</small></div>
-    </div>
-  </section>
 
   <section class="content-section">
     <h2>アイテム縦覧</h2>
