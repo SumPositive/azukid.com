@@ -17,7 +17,7 @@
   <meta property="og:title" content="クレメモ 取扱説明">
   <meta property="og:description" content="後日口座から引き落とされる決済を記録し管理するアプリの使い方をまとめています。">
   <meta property="og:url" content="https://azukid.com/jp/sumpo/CreditMemo/creditmemo.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261126">
+  <link rel="stylesheet" href="../../../style.css?v=20261130">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -31,15 +31,93 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page pop-receipt">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-credit.png" alt="クレメモ">
-    <div class="page-header-text">
-      <h1>クレメモ　取扱説明</h1>
-      <p class="page-tagline">後日引き落とし確認アプリ</p>
+  <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は tools/creditmemo_shots.py で fastlane screenshots から作る） -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-credit.png" alt="">
+        <h1>クレメモ　取扱説明</h1>
+      </div>
+      <p class="pop-catch">あらゆる<wbr>後日引き落としを<wbr>1つに</p>
+      <p class="pop-sub">クレジットの支払いや電子マネーのチャージを記録して<br>引き落とし前後を1画面で確かめられます</p>
+      <a class="pop-store" href="https://apps.apple.com/jp/app/id432458298">App Store で見る</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/new.webp" width="640" height="1391" alt="新しい決済。よくある決済のラベルとタグ・繰り返し・メモの欄"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/methods.webp" width="640" height="1391" alt="決済手段の一覧。カードごとの締日・支払日が並ぶ"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/status.webp" width="640" height="1391" alt="引き落とし状況。直近15日と次の15日の合計、引き落とし確認待ちが並ぶ"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>画面ごとにできること</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #b3403d">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.01</span><span class="pop-tab">引き落とし状況</span></div>
+          <h3>引き落とし前後を<wbr>1画面で</h3>
+          <p>直近15日・次の15日・確認待ち・済み。<wbr>口座から落ちる前に<wbr>合計を確かめられます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/status.webp" width="640" height="1391" alt="引き落とし状況。直近15日と次の15日の合計、引き落とし確認待ちが並ぶ" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #1f6fd1">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.02</span><span class="pop-tab">新しい決済</span></div>
+          <h3>金額だけでも<wbr>保存できる</h3>
+          <p>よくあるラベルを押せば、<wbr>決済手段とタグも入ります</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/new.webp" width="640" height="1391" alt="新しい決済。よくある決済のラベルとタグ・繰り返し・メモの欄" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #7a4fc4">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.03</span><span class="pop-tab">メニュー</span></div>
+          <h3>声でも<wbr>入力できる</h3>
+          <p>金額とラベルを<wbr>話すだけで<wbr>明細ができます。<wbr>直近15日の合計も<wbr>メニューで見えます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/menu.webp" width="640" height="1391" alt="メニュー。音声で新しい決済と、直近15日合計つきの引き落とし状況" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #2a8048">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.04</span><span class="pop-tab">決済手段</span></div>
+          <h3>カードごとに<wbr>締日と支払日</h3>
+          <p>締日/支払日型と<wbr>N日後型に対応。<wbr>カードごとに<wbr>引き落とし日を<wbr>割り出します</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/methods.webp" width="640" height="1391" alt="決済手段の一覧。カードごとの締日・支払日が並ぶ" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>こんなこともできます</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎙️</span><strong>音声で新しい決済</strong><small>金額とラベルを<wbr>話すだけ</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🗣️</span><strong>Siri から起動</strong><small>「Hey Siri クレメモで<wbr>音声入力」</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">✏️</span><strong>あとから修正</strong><small>ラベル・タグ・<wbr>決済手段を更新</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏦</span><strong>口座別に集計</strong><small>同じ日でも<wbr>口座ごとに分ける</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎨</span><strong>配色プリセット12種</strong><small>アプリアイコンにも<wbr>反映</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💾</span><strong>JSON でバックアップ</strong><small>ほかの端末への<wbr>移行にも</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>すべての機能を見る<span class="pop-count">12</span></summary>
+    <div class="feature-grid">
+      <div class="feature-item">音声で新しい決済<small>金額とラベルを話すだけで明細を作成。続けて決済手段も発話で指定できます。</small></div>
+      <div class="feature-item">Siri で音声入力<small>「Hey Siri クレメモで音声入力」と話すだけで、アプリを開いて音声入力を開始できます。</small></div>
+      <div class="feature-item">配色プリセット 12 種<small>引き落とし状況とメニューアイコンの配色を 12 種類から選べます。アプリアイコンにも反映されます。</small></div>
+      <div class="feature-item">新しい決済をすばやく入力<small>金額を先に入れて保存し、細かい情報はあとから補えます。</small></div>
+      <div class="feature-item">よくある決済でまとめて入力<small>よく使うラベルを選ぶと決済手段とタグが入ります。同じ金額で3回以上使ったラベルは金額も入ります。</small></div>
+      <div class="feature-item">履歴をあとから修正<small>保存後の明細を開いて、ラベル・タグ・決済手段・口座などを更新できます。</small></div>
+      <div class="feature-item">引き落とし予定をまとめて確認<small>直近の引き落とし合計と、未払・済みの状態を一覧できます。</small></div>
+      <div class="feature-item">口座別に集計<small>同じ引き落とし日でも、口座ごとに分けて把握できます。</small></div>
+      <div class="feature-item">決済手段ごとに支払日を管理<small>締日/支払日型と N日後型に対応します。</small></div>
+      <div class="feature-item">タグを複数付与<small>達人モードではタグ別の整理や再編集ができます。</small></div>
+      <div class="feature-item">JSON でエクスポート/インポート<small>バックアップや他端末への移行に使えます。</small></div>
+      <div class="feature-item">表示や保存後動作を調整<small>文字サイズ、起動時画面、保存後の戻り先などを設定できます。</small></div>
+    </div>
+    </details>
+  </section>
 
   <div class="lead">
     <p>クレメモは、あとで口座から引き落とされる決済を記録して管理するためのアプリです。クレジットカード利用、クレジット連携の電子マネーチャージ、N日後引き落とし、指定日引き落とし などを管理できます。デビット払いや現金チャージのように、即時に引き落とされる決済は対象外です。</p>
@@ -79,24 +157,6 @@
     <a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy.html">プライバシーポリシー</a>
     <a class="pill-link" href="../index.html">作者自己紹介: sumpo</a>
   </div>
-
-  <section class="content-section">
-    <h2>できること</h2>
-    <div class="feature-grid">
-      <div class="feature-item">音声で新しい決済<small>金額とラベルを話すだけで明細を作成。続けて決済手段も発話で指定できます。</small></div>
-      <div class="feature-item">Siri で音声入力<small>「Hey Siri クレメモで音声入力」と話すだけで、アプリを開いて音声入力を開始できます。</small></div>
-      <div class="feature-item">配色プリセット 12 種<small>引き落とし状況とメニューアイコンの配色を 12 種類から選べます。アプリアイコンにも反映されます。</small></div>
-      <div class="feature-item">新しい決済をすばやく入力<small>金額を先に入れて保存し、細かい情報はあとから補えます。</small></div>
-      <div class="feature-item">よくある決済でまとめて入力<small>よく使うラベルを選ぶと決済手段とタグが入ります。同じ金額で3回以上使ったラベルは金額も入ります。</small></div>
-      <div class="feature-item">履歴をあとから修正<small>保存後の明細を開いて、ラベル・タグ・決済手段・口座などを更新できます。</small></div>
-      <div class="feature-item">引き落とし予定をまとめて確認<small>直近の引き落とし合計と、未払・済みの状態を一覧できます。</small></div>
-      <div class="feature-item">口座別に集計<small>同じ引き落とし日でも、口座ごとに分けて把握できます。</small></div>
-      <div class="feature-item">決済手段ごとに支払日を管理<small>締日/支払日型と N日後型に対応します。</small></div>
-      <div class="feature-item">タグを複数付与<small>達人モードではタグ別の整理や再編集ができます。</small></div>
-      <div class="feature-item">JSON でエクスポート/インポート<small>バックアップや他端末への移行に使えます。</small></div>
-      <div class="feature-item">表示や保存後動作を調整<small>文字サイズ、起動時画面、保存後の戻り先などを設定できます。</small></div>
-    </div>
-  </section>
 
   <section class="content-section">
     <h2>画面構成</h2>

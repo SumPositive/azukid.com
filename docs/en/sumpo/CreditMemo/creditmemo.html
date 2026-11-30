@@ -17,7 +17,7 @@
   <meta property="og:title" content="Deferin User Guide">
   <meta property="og:description" content="How to track later-debited payments, review debit status, manage payment methods, and back up data in Deferin.">
   <meta property="og:url" content="https://azukid.com/en/sumpo/CreditMemo/creditmemo.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261126">
+  <link rel="stylesheet" href="../../../style.css?v=20261130">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -31,15 +31,93 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page pop-receipt">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-credit.png" alt="Deferin">
-    <div class="page-header-text">
-      <h1>Deferin User Guide</h1>
-      <p class="page-tagline">Deferred Payment Checker</p>
+  <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は tools/creditmemo_shots.py で fastlane screenshots から作る） -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-credit.png" alt="">
+        <h1>Deferin User Guide</h1>
+      </div>
+      <p class="pop-catch">Every later debit in one place</p>
+      <p class="pop-sub">Log card payments and e-money top-ups,<br>and check before and after debit on one screen.</p>
+      <a class="pop-store" href="https://apps.apple.com/us/app/id432458298">View on the App Store</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/new.webp" width="640" height="1391" alt="New Payment with frequent labels, tags, repeat and memo fields"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/methods.webp" width="640" height="1391" alt="Pay Methods listing each card’s closing and payment days"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/status.webp" width="640" height="1391" alt="Debit Status with totals for the next 15 days and the 15 after, plus past-due debits"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>What each screen does</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #b3403d">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.01</span><span class="pop-tab">Debit Status</span></div>
+          <h3>Before and after debit, on one screen</h3>
+          <p>Next 15 days, the 15 after, past due and paid. Check the total before it leaves your account.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/status.webp" width="640" height="1391" alt="Debit Status with totals for the next 15 days and the 15 after, plus past-due debits" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #1f6fd1">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.02</span><span class="pop-tab">New Payment</span></div>
+          <h3>Save with just the amount</h3>
+          <p>Tap a frequent label to fill in the method and tags. Add the details later.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/new.webp" width="640" height="1391" alt="New Payment with frequent labels, tags, repeat and memo fields" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #7a4fc4">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.03</span><span class="pop-tab">Menu</span></div>
+          <h3>Enter it by voice</h3>
+          <p>Say the amount and label to create an entry. The recent total shows right on the menu.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/menu.webp" width="640" height="1391" alt="Menu with New Payment by Voice and Debit Status showing the recent total" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #2a8048">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.04</span><span class="pop-tab">Pay Methods</span></div>
+          <h3>Closing and payment day per card</h3>
+          <p>Supports closing/payment-day and N-day billing, so each card knows its debit date.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/methods.webp" width="640" height="1391" alt="Pay Methods listing each card’s closing and payment days" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>And there’s more</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎙️</span><strong>New Payment by Voice</strong><small>Just say the amount and label</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🗣️</span><strong>Start from Siri</strong><small>“Hey Siri, voice input in Deferin”</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">✏️</span><strong>Edit later</strong><small>Update labels, tags and methods</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏦</span><strong>Totals by account</strong><small>Same day, split by account</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎨</span><strong>12 color presets</strong><small>The app icon follows too</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💾</span><strong>JSON backup</strong><small>Also for moving to a new device</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>See all features<span class="pop-count">12</span></summary>
+    <div class="feature-grid">
+      <div class="feature-item">New payment by voice<small>Speak the amount and label to create a record. Optionally dictate the payment method too.</small></div>
+      <div class="feature-item">Siri voice input<small>Say "Hey Siri, voice input in Deferin" to launch the app and start voice input.</small></div>
+      <div class="feature-item">12 color presets<small>Pick a palette for Debit Status and menu icons from 12 presets. The app icon updates to match.</small></div>
+      <div class="feature-item">Quick payment entry<small>Enter the amount first, save, and fill in the rest later if needed.</small></div>
+      <div class="feature-item">Fill in with Frequent Payments<small>Pick a frequently used label to fill in the payment method and tags. Labels used with the same amount three or more times fill in the amount too.</small></div>
+      <div class="feature-item">Edit saved history<small>Open any saved record and update its label, tags, payment method, or account.</small></div>
+      <div class="feature-item">Review upcoming debits<small>See your recent debit total and switch payments between unpaid and paid.</small></div>
+      <div class="feature-item">Group by account<small>Debits on the same date are separated by bank account.</small></div>
+      <div class="feature-item">Manage payment schedules<small>Supports both closing-day/payment-day rules and N-days-later rules.</small></div>
+      <div class="feature-item">Use multiple tags<small>Expert mode adds multi-tag classification and tag-based review.</small></div>
+      <div class="feature-item">Back up with JSON<small>Export or import your data for backup and migration.</small></div>
+      <div class="feature-item">Tune display behavior<small>Adjust text size, resume behavior, and what happens after saving.</small></div>
+    </div>
+    </details>
+  </section>
 
   <div class="lead">
     <p>Deferin helps you track payments that will be debited from your bank account later. It covers credit-card spending, credit-linked wallet top-ups, N-days-later debits, fixed-date debits, and similar deferred payment methods. Immediate debit-card payments, cash top-ups, and other payments that settle right away are outside the scope.</p>
@@ -79,24 +157,6 @@
     <a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">Privacy Policy</a>
     <a class="pill-link" href="../index.html">Author Bio: sumpo</a>
   </div>
-
-  <section class="content-section">
-    <h2>What It Does</h2>
-    <div class="feature-grid">
-      <div class="feature-item">New payment by voice<small>Speak the amount and label to create a record. Optionally dictate the payment method too.</small></div>
-      <div class="feature-item">Siri voice input<small>Say "Hey Siri, voice input in Deferin" to launch the app and start voice input.</small></div>
-      <div class="feature-item">12 color presets<small>Pick a palette for Debit Status and menu icons from 12 presets. The app icon updates to match.</small></div>
-      <div class="feature-item">Quick payment entry<small>Enter the amount first, save, and fill in the rest later if needed.</small></div>
-      <div class="feature-item">Fill in with Frequent Payments<small>Pick a frequently used label to fill in the payment method and tags. Labels used with the same amount three or more times fill in the amount too.</small></div>
-      <div class="feature-item">Edit saved history<small>Open any saved record and update its label, tags, payment method, or account.</small></div>
-      <div class="feature-item">Review upcoming debits<small>See your recent debit total and switch payments between unpaid and paid.</small></div>
-      <div class="feature-item">Group by account<small>Debits on the same date are separated by bank account.</small></div>
-      <div class="feature-item">Manage payment schedules<small>Supports both closing-day/payment-day rules and N-days-later rules.</small></div>
-      <div class="feature-item">Use multiple tags<small>Expert mode adds multi-tag classification and tag-based review.</small></div>
-      <div class="feature-item">Back up with JSON<small>Export or import your data for backup and migration.</small></div>
-      <div class="feature-item">Tune display behavior<small>Adjust text size, resume behavior, and what happens after saving.</small></div>
-    </div>
-  </section>
 
   <section class="content-section">
     <h2>Main Screens</h2>

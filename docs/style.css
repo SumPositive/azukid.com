@@ -2283,6 +2283,103 @@ p:last-child { margin-bottom: 0; }
   .pop-more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+/* ── 明細書風（クレメモ）。<main class="page pop-receipt"> のページだけ見た目を変える ──
+   クリーム色の紙に、ちぎった明細を重ねる。App Store の合成画像（compose.swift）と同じ作り */
+.pop-receipt {
+  --paper: #f4ecde;
+  --slip:  #fffdf8;
+  --ink:   #2a211c;
+  --ink-2: #6b5c50;
+  --rule:  rgba(70,45,20,.3);
+  --dots:  rgba(70,45,20,.07);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .pop-receipt {
+    --paper: #26221f; --slip: #322d29; --ink: #f5efe8; --ink-2: #c6b9ad;
+    --rule: rgba(255,235,210,.25); --dots: rgba(255,235,210,.05);
+  }
+}
+[data-theme="dark"] .pop-receipt {
+  --paper: #26221f; --slip: #322d29; --ink: #f5efe8; --ink-2: #c6b9ad;
+  --rule: rgba(255,235,210,.25); --dots: rgba(255,235,210,.05);
+}
+.pop-receipt .pop-hero {
+  --tone: #b3403d;
+  padding-bottom: 14px;
+  border-radius: 0;
+  border-top: 8px solid var(--tone);
+  color: var(--ink);
+  background:
+    radial-gradient(var(--dots) 1.5px, transparent 2px) 0 0 / 18px 18px,
+    linear-gradient(180deg, var(--slip) 0%, color-mix(in srgb, var(--tone) 10%, var(--paper)) 100%);
+  /* 下端をギザギザに切る */
+  -webkit-mask:
+    conic-gradient(from -45deg at 50% 100%, #000 90deg, transparent 0) 0 100% / 24px 12px repeat-x,
+    linear-gradient(#000 0 0) top / 100% calc(100% - 12px) no-repeat;
+  mask:
+    conic-gradient(from -45deg at 50% 100%, #000 90deg, transparent 0) 0 100% / 24px 12px repeat-x,
+    linear-gradient(#000 0 0) top / 100% calc(100% - 12px) no-repeat;
+}
+.pop-receipt .pop-hero h1 { color: var(--ink); }
+.pop-receipt .pop-sub { color: var(--ink-2); }
+.pop-receipt .pop-store {
+  background: var(--tone);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(70,45,20,.25);
+}
+.pop-receipt .pop-store:focus-visible { outline-color: var(--tone); }
+.pop-receipt .pop-rings i { border: 3px dashed color-mix(in srgb, var(--tone) 45%, transparent); }
+.pop-receipt .pop-stage .pop-phone { box-shadow: 0 14px 30px rgba(70,45,20,.3); }
+
+/* 場面は1枚ずつの明細。番号と画面名を点線の上に並べる */
+.pop-receipt .pop-scene {
+  border-radius: 4px;
+  border-top: 6px solid var(--tone);
+  background: var(--slip);
+  box-shadow: 0 6px 18px rgba(70,45,20,.14);
+}
+.pop-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+  border-bottom: 2px dashed var(--rule);
+  color: var(--tone);
+  font-size: .8125rem;
+  font-weight: 700;
+}
+.pop-no { font-family: "SF Mono", Menlo, Consolas, monospace; letter-spacing: .06em; }
+.pop-receipt .pop-tab {
+  margin: 0;
+  padding: 0;
+  background: none;
+  color: var(--tone);
+}
+.pop-receipt .pop-scene h3 { color: var(--ink); }
+.pop-receipt .pop-scene p { color: var(--ink-2); }
+.pop-receipt .pop-scene-view {
+  background:
+    radial-gradient(var(--dots) 1.5px, transparent 2px) 0 0 / 18px 18px,
+    color-mix(in srgb, var(--tone) 12%, var(--paper));
+  border-top: 2px dashed var(--rule);
+}
+.pop-receipt .pop-scene-view .pop-phone {
+  top: 18px;
+  box-shadow: 0 10px 24px rgba(70,45,20,.25);
+  transform: rotate(3deg);
+}
+.pop-receipt .pop-scene:hover .pop-phone { transform: rotate(3deg) translateY(-6px); }
+.pop-receipt .pop-more-item {
+  border: 2px dashed var(--rule);
+  border-radius: 6px;
+  background: var(--slip);
+  box-shadow: none;
+}
+.pop-receipt .pop-more-item strong { color: var(--ink); }
+.pop-receipt .pop-all > summary { border-radius: 6px; background: var(--slip); }
+
 /* 動きを減らす設定では止める */
 @media (prefers-reduced-motion: reduce) {
   .pop-rings i { animation: none; }
@@ -2290,4 +2387,5 @@ p:last-child { margin-bottom: 0; }
   .pop-rings i:nth-child(3) { transform: scale(1.1); opacity: .5; }
   .pop-store, .pop-panel, .pop-scene-view .pop-phone { transition: none; }
   .pop-store:hover, .pop-scene:hover .pop-scene-view .pop-phone { transform: none; }
+  .pop-receipt .pop-scene:hover .pop-phone { transform: rotate(3deg); }
 }

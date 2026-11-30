@@ -17,7 +17,7 @@
   <meta property="og:title" content="Deferin Bedienungsanleitung">
   <meta property="og:description" content="So erfasst du später abgebuchte Zahlungen, prüfst den Abbuchungsstatus, verwaltest Zahlungsmittel und sicherst Daten in Deferin.">
   <meta property="og:url" content="https://azukid.com/de/sumpo/CreditMemo/creditmemo.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261126">
+  <link rel="stylesheet" href="../../../style.css?v=20261130">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -31,15 +31,93 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page pop-receipt">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-credit.png" alt="Deferin">
-    <div class="page-header-text">
-      <h1>Deferin Bedienungsanleitung</h1>
-      <p class="page-tagline">Prüfung späterer Abbuchungen</p>
+  <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は tools/creditmemo_shots.py で fastlane screenshots から作る） -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-credit.png" alt="">
+        <h1>Deferin Bedienungsanleitung</h1>
+      </div>
+      <p class="pop-catch">Alle späteren Abbuchungen an einem Ort</p>
+      <p class="pop-sub">Kartenzahlungen und E-Geld-Aufladungen erfassen<br>und vor und nach der Abbuchung im Blick behalten.</p>
+      <a class="pop-store" href="https://apps.apple.com/de/app/id432458298">Im App Store ansehen</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/new.webp" width="640" height="1391" alt="Neue Zahlung mit häufigen Labels sowie Feldern für Tags, Wiederholung und Notiz"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/methods.webp" width="640" height="1391" alt="Liste der Methoden mit Abrechnungs- und Zahltag jeder Karte"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/status.webp" width="640" height="1391" alt="Abbuchungsstatus mit den Summen der nächsten 15 Tage und der 15 danach sowie überfälligen Abbuchungen"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Was jede Ansicht kann</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #b3403d">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.01</span><span class="pop-tab">Abbuchungsstatus</span></div>
+          <h3>Vor und nach der Abbuchung im Blick</h3>
+          <p>Nächste 15 Tage, die 15 danach, überfällig und bezahlt. Prüfe die Summe, bevor sie abgebucht wird.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/status.webp" width="640" height="1391" alt="Abbuchungsstatus mit den Summen der nächsten 15 Tage und der 15 danach sowie überfälligen Abbuchungen" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #1f6fd1">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.02</span><span class="pop-tab">Neue Zahlung</span></div>
+          <h3>Schon mit dem Betrag speichern</h3>
+          <p>Tippe auf ein häufiges Label, und Methode und Tags werden ergänzt. Details später nachtragen.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/new.webp" width="640" height="1391" alt="Neue Zahlung mit häufigen Labels sowie Feldern für Tags, Wiederholung und Notiz" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #7a4fc4">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.03</span><span class="pop-tab">Menü</span></div>
+          <h3>Auch per Sprache erfassen</h3>
+          <p>Sag Betrag und Label, schon ist der Eintrag da. Die aktuelle Summe steht direkt im Menü.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/menu.webp" width="640" height="1391" alt="Menü mit „Neue Zahlung per Sprache“ und Abbuchungsstatus samt aktueller Summe" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #2a8048">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.04</span><span class="pop-tab">Methoden</span></div>
+          <h3>Abrechnungs- und Zahltag je Karte</h3>
+          <p>Abrechnungs-/Zahltag oder N Tage: So kennt jede Karte ihren Abbuchungstag.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/methods.webp" width="640" height="1391" alt="Liste der Methoden mit Abrechnungs- und Zahltag jeder Karte" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Und noch mehr</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎙️</span><strong>Neue Zahlung per Sprache</strong><small>Einfach Betrag und Label sagen</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🗣️</span><strong>Start mit Siri</strong><small>„Hey Siri, Spracheingabe in Deferin“</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">✏️</span><strong>Später bearbeiten</strong><small>Label, Tags und Methode ändern</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏦</span><strong>Summen je Konto</strong><small>Gleicher Tag, nach Konto getrennt</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎨</span><strong>12 Farbvorlagen</strong><small>Auch das App-Symbol passt sich an</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💾</span><strong>Sicherung per JSON</strong><small>Auch für den Gerätewechsel</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>Alle Funktionen anzeigen<span class="pop-count">12</span></summary>
+    <div class="feature-grid">
+      <div class="feature-item">Neue Zahlung per Sprache<small>Sprich Betrag und Bezeichnung, um einen Eintrag zu erstellen. Optional kannst du auch das Zahlungsmittel diktieren.</small></div>
+      <div class="feature-item">Spracheingabe mit Siri<small>Sage „Hey Siri, Spracheingabe in Deferin“, um die App zu öffnen und die Spracheingabe zu starten.</small></div>
+      <div class="feature-item">12 Farbvorlagen<small>Wähle die Farbgebung für Abbuchungsstatus und Menüsymbole aus 12 Vorlagen. Das App-Symbol passt sich an.</small></div>
+      <div class="feature-item">Zahlung schnell erfassen<small>Gib zuerst den Betrag ein und speichere; die übrigen Angaben kannst du später ergänzen.</small></div>
+      <div class="feature-item">Ausfüllen über häufige Zahlungen<small>Wähle eine häufig genutzte Bezeichnung, um Zahlungsmittel und Tags zu übernehmen. Bei Bezeichnungen, die dreimal oder öfter mit dem gleichen Betrag verwendet wurden, wird auch der Betrag übernommen.</small></div>
+      <div class="feature-item">Verlauf nachträglich bearbeiten<small>Öffne einen gespeicherten Eintrag und aktualisiere Bezeichnung, Tags, Zahlungsmittel oder Konto.</small></div>
+      <div class="feature-item">Anstehende Abbuchungen prüfen<small>Sieh die Summe der nächsten Abbuchungen und wechsle Zahlungen zwischen offen und bezahlt.</small></div>
+      <div class="feature-item">Nach Konto gruppieren<small>Abbuchungen am selben Datum werden nach Bankkonto getrennt.</small></div>
+      <div class="feature-item">Zahlungstermine verwalten<small>Unterstützt Stichtag/Zahltag-Regeln und Regeln vom Typ „N Tage später“.</small></div>
+      <div class="feature-item">Mehrere Tags nutzen<small>Im Profi-Modus sind Mehrfach-Tags und die Auswertung nach Tags verfügbar.</small></div>
+      <div class="feature-item">Sicherung per JSON<small>Exportiere oder importiere deine Daten für Backup und Umzug.</small></div>
+      <div class="feature-item">Anzeige anpassen<small>Passe Schriftgröße, Verhalten beim Öffnen und Verhalten nach dem Speichern an.</small></div>
+    </div>
+    </details>
+  </section>
 
   <div class="lead">
     <p>Deferin hilft dir, Zahlungen zu verfolgen, die erst später von deinem Konto abgebucht werden. Dazu gehören Kreditkartenausgaben, kreditgebundene Wallet-Aufladungen, Abbuchungen N Tage später, Abbuchungen zu festen Terminen und ähnliche aufgeschobene Zahlungsmittel. Sofort belastete Debitkartenzahlungen, Bargeldaufladungen und andere unmittelbar abgeschlossene Zahlungen fallen nicht in den Anwendungsbereich.</p>
@@ -79,24 +157,6 @@
     <a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">Datenschutzerklärung</a>
     <a class="pill-link" href="../index.html">Autor: sumpo</a>
   </div>
-
-  <section class="content-section">
-    <h2>Funktionen</h2>
-    <div class="feature-grid">
-      <div class="feature-item">Neue Zahlung per Sprache<small>Sprich Betrag und Bezeichnung, um einen Eintrag zu erstellen. Optional kannst du auch das Zahlungsmittel diktieren.</small></div>
-      <div class="feature-item">Spracheingabe mit Siri<small>Sage „Hey Siri, Spracheingabe in Deferin“, um die App zu öffnen und die Spracheingabe zu starten.</small></div>
-      <div class="feature-item">12 Farbvorlagen<small>Wähle die Farbgebung für Abbuchungsstatus und Menüsymbole aus 12 Vorlagen. Das App-Symbol passt sich an.</small></div>
-      <div class="feature-item">Zahlung schnell erfassen<small>Gib zuerst den Betrag ein und speichere; die übrigen Angaben kannst du später ergänzen.</small></div>
-      <div class="feature-item">Ausfüllen über häufige Zahlungen<small>Wähle eine häufig genutzte Bezeichnung, um Zahlungsmittel und Tags zu übernehmen. Bei Bezeichnungen, die dreimal oder öfter mit dem gleichen Betrag verwendet wurden, wird auch der Betrag übernommen.</small></div>
-      <div class="feature-item">Verlauf nachträglich bearbeiten<small>Öffne einen gespeicherten Eintrag und aktualisiere Bezeichnung, Tags, Zahlungsmittel oder Konto.</small></div>
-      <div class="feature-item">Anstehende Abbuchungen prüfen<small>Sieh die Summe der nächsten Abbuchungen und wechsle Zahlungen zwischen offen und bezahlt.</small></div>
-      <div class="feature-item">Nach Konto gruppieren<small>Abbuchungen am selben Datum werden nach Bankkonto getrennt.</small></div>
-      <div class="feature-item">Zahlungstermine verwalten<small>Unterstützt Stichtag/Zahltag-Regeln und Regeln vom Typ „N Tage später“.</small></div>
-      <div class="feature-item">Mehrere Tags nutzen<small>Im Profi-Modus sind Mehrfach-Tags und die Auswertung nach Tags verfügbar.</small></div>
-      <div class="feature-item">Sicherung per JSON<small>Exportiere oder importiere deine Daten für Backup und Umzug.</small></div>
-      <div class="feature-item">Anzeige anpassen<small>Passe Schriftgröße, Verhalten beim Öffnen und Verhalten nach dem Speichern an.</small></div>
-    </div>
-  </section>
 
   <section class="content-section">
     <h2>Bildschirme</h2>
