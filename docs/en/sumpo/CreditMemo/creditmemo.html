@@ -254,7 +254,7 @@
       <p class="spec-group-title">Similar Records</p>
       <div class="spec-row">
         <span class="spec-key">Copy from existing</span>
-        <span class="spec-val">In Records, swipe a record cell left and tap Copy to add a copied draft directly below the source record. You can also pick a matching-amount or recently edited record, copy from Pay Methods, or copy the debit date + method from Debit Status. Copying carries over the amount as well. Tap the draft to edit and save it; if you don't save, it disappears automatically. After you save a copy, that record is centered in the list with a blue outline.</span>
+        <span class="spec-val">In Records, swipe a record cell left and tap Copy to add a copied draft directly below the source record. You can also pick a matching-amount or recently edited record, copy from Pay Methods, or copy the debit date + method from Debit Status. Copying carries over the amount as well. Tap the draft to edit and save it; if you don't save, it disappears automatically. After you save a copy, that record is centered in the list with a blue outline. The date is set to today or copied from the original, depending on the Date When Copying setting.</span>
       </div>
     </div>
 
@@ -303,7 +303,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">Editing</span>
-        <span class="spec-val">Open any row to edit or delete it. Once a record is already fully paid, some core fields such as amount, date, and payment method are locked. For unpaid records, you can see and toggle the lock with the lock icon in the list. When a record has no payee, the first line of its notes is shown instead.</span>
+        <span class="spec-val">Open any row to edit or delete it. Once a record is already fully paid, some core fields such as amount, date, and payment method are locked. For unpaid records, you can see and toggle the lock with the lock icon in the list. The first line of the notes is shown after the payee, wrapping to up to two lines. When a record has no payee, the first line of its notes is shown instead.</span>
       </div>
     </div>
   </section>
@@ -337,7 +337,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">Item-level adjustment</span>
-        <span class="spec-val">In Debit Details, you can move a single item between unpaid and paid. Use this when only one near-cutoff item is debited next time. Debit Details shows that day's unpaid and paid items together. Marking an item as paid no longer removes it from the list; only its status changes.</span>
+        <span class="spec-val">In Debit Details, you can move a single item between unpaid and paid. Use this when only one near-cutoff item is debited next time. Debit Details shows that day's unpaid and paid items together. Marking an item as paid no longer removes it from the list; only its status changes. When opened from an unpaid row, items that were already paid are folded into one “Paid” row at the end; tap it to expand.</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Lock Toggle</span>
@@ -345,7 +345,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">Reconcile Mode</span>
-        <span class="spec-val">Available in Debit Details filtered to a single pay method. Enter the bill total from your card company's statement to see the difference from the items total. Items with the same debit date are reconciled together even if some are unpaid and some are paid, and each item's lock state is shown. Move items with “Next” or “Current”, or add the missing amount as a difference adjustment item, until the difference reaches zero. Then tap “Mark as Reconciled” to lock this time's items together. Reconciling does not mark them as paid. If no bill total has been entered but every item this time is already locked, you can tap “Mark as Reconciled” right away.</span>
+        <span class="spec-val">Available in Debit Details filtered to a single pay method. Enter the bill total from your card company's statement to see the difference from the items total. Items with the same debit date are reconciled together even if some are unpaid and some are paid, and you can lock or unlock each item right there. Move items with “Next” or “Current”, or add the missing amount as a difference adjustment item, until the difference reaches zero. Then tap “Mark as Reconciled” to lock this time's items together. Reconciling does not mark them as paid. If no bill total has been entered but every item this time is already locked, you can tap “Mark as Reconciled” right away.</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Reconciling / Matched</span>
@@ -444,6 +444,10 @@
       <div class="spec-row">
         <span class="spec-key">After Save</span>
         <span class="spec-val">Choose whether saving goes back, clears for another entry, keeps the same date and method, or shows History.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Date When Copying</span>
+        <span class="spec-val">Choose whether a copied payment uses today’s date (Today, the default) or the original’s date (Copy original).</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Guide and Support</span>
@@ -574,6 +578,7 @@
           <tr><td>2.8.0</td><td>2026/10/6</td><td>Added Reconcile mode for checking debits (move or add items while watching the difference from the bill total; saving partway shows “Reconciling”), add a tag on the spot from the tag list if it is not found, redesigned the tag list with a tag-style layout, cancel while entering now asks for confirmation, made help text easier to read, fixed dates not displaying correctly when the Japanese calendar is selected, the calendar now follows the “First Day of Week” setting</td></tr>
           <tr><td>2.9.0</td><td>2026/10/20</td><td>Xcode 27.1, iOS 27, Repeat now creates the next record once the use date has passed, improved record copying, Frequent Payments and labels are available on every label entry screen, filter the payment list by label, show and toggle the lock of unpaid records in the payment list, filter (search) the payment list by amount, full-text (fuzzy) search in the payment list, show lock state in Reconcile mode, reconcile unpaid and paid items with the same debit date together, “Mark as Reconciled” no longer marks items as paid, merge tags with the same name, added “Label &amp; Tag Spacing” to Settings, new unpaid/paid icons, fixed items showing as matched while a difference remained</td></tr>
           <tr><td>2.9.1</td><td>2026/11/4</td><td>New Payment asks for confirmation before saving when a record with the same use date and amount exists, added a confirm button to the amount keypad, payment methods with records are kept as "Closed" instead of being deleted (deleting a closed method also deletes its records), Debit Details shows unpaid and paid items together, tag selection can be set to "Select &amp; Done" or "One Tap", records with no label show the first line of their notes, fixed paid items sometimes appearing as unpaid in Debit Status</td></tr>
+          <tr><td>2.9.2</td><td>TBD</td><td>“Label” renamed to “Payee”, payments show the first line of the notes after the payee (up to two lines), choose whether a copied payment uses today’s date or the original’s, lock and unlock items in Reconcile mode, Debit Statement folds items that were already paid into one row, “Method (Reconcile)” fits on one line in Debit Status, fixed other items being mixed in when opening an unselected row or a method row while filtering by account, and fixed the previous amount being shown when the total is zero</td></tr>
         </tbody>
       </table>
     </div>

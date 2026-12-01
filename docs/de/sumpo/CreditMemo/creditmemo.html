@@ -254,7 +254,7 @@
       <p class="spec-group-title">Ähnliche Einträge</p>
       <div class="spec-row">
         <span class="spec-key">Aus vorhandenem kopieren</span>
-        <span class="spec-val">Wische im Verlauf einen Eintrag nach links und tippe auf „Kopieren“, um direkt darunter einen kopierten Entwurf anzulegen. Du kannst auch einen Eintrag mit gleichem Betrag oder einen kürzlich bearbeiteten Eintrag wählen, aus den Zahlungsmitteln kopieren oder Abbuchungstermin + Zahlungsmittel aus dem Abbuchungsstatus übernehmen. Beim Kopieren wird auch der Betrag übernommen. Tippe den Entwurf an, um ihn zu bearbeiten und zu speichern; ohne Speichern verschwindet er automatisch. Nach dem Speichern einer Kopie wird der Eintrag mittig in der Liste mit blauem Rahmen angezeigt.</span>
+        <span class="spec-val">Wische im Verlauf einen Eintrag nach links und tippe auf „Kopieren“, um direkt darunter einen kopierten Entwurf anzulegen. Du kannst auch einen Eintrag mit gleichem Betrag oder einen kürzlich bearbeiteten Eintrag wählen, aus den Zahlungsmitteln kopieren oder Abbuchungstermin + Zahlungsmittel aus dem Abbuchungsstatus übernehmen. Beim Kopieren wird auch der Betrag übernommen. Tippe den Entwurf an, um ihn zu bearbeiten und zu speichern; ohne Speichern verschwindet er automatisch. Nach dem Speichern einer Kopie wird der Eintrag mittig in der Liste mit blauem Rahmen angezeigt. Ob das Datum auf heute gesetzt oder übernommen wird, legst du in der Einstellung „Datum beim Kopieren“ fest.</span>
       </div>
     </div>
 
@@ -303,7 +303,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">Bearbeiten</span>
-        <span class="spec-val">Öffne eine Zeile, um sie zu bearbeiten oder zu löschen. Ist ein Eintrag bereits vollständig bezahlt, sind Kernfelder wie Betrag, Datum und Zahlungsmittel gesperrt. Bei offenen Einträgen kannst du die Sperre über das Schlosssymbol in der Liste sehen und umschalten. Hat ein Eintrag keinen Empfänger, wird stattdessen die erste Zeile der Notizen angezeigt.</span>
+        <span class="spec-val">Öffne eine Zeile, um sie zu bearbeiten oder zu löschen. Ist ein Eintrag bereits vollständig bezahlt, sind Kernfelder wie Betrag, Datum und Zahlungsmittel gesperrt. Bei offenen Einträgen kannst du die Sperre über das Schlosssymbol in der Liste sehen und umschalten. Nach dem Empfänger wird die erste Zeile der Notizen angezeigt, bei Bedarf auf bis zu zwei Zeilen umbrochen. Hat ein Eintrag keinen Empfänger, wird stattdessen die erste Zeile der Notizen angezeigt.</span>
       </div>
     </div>
   </section>
@@ -337,7 +337,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">Anpassung einzelner Posten</span>
-        <span class="spec-val">In den Abbuchungsdetails kannst du einen einzelnen Posten zwischen offen und bezahlt verschieben. Nützlich, wenn nur ein knapp am Stichtag liegender Posten erst beim nächsten Mal abgebucht wird. Die Abbuchungsdetails zeigen offene und bezahlte Posten des Tages gemeinsam. Als bezahlt markierte Posten bleiben in der Liste; nur ihr Status ändert sich.</span>
+        <span class="spec-val">In den Abbuchungsdetails kannst du einen einzelnen Posten zwischen offen und bezahlt verschieben. Nützlich, wenn nur ein knapp am Stichtag liegender Posten erst beim nächsten Mal abgebucht wird. Die Abbuchungsdetails zeigen offene und bezahlte Posten des Tages gemeinsam. Als bezahlt markierte Posten bleiben in der Liste; nur ihr Status ändert sich. Öffnest du sie über eine offene Zeile, werden bereits bezahlte Posten am Ende in einer Zeile „Bezahlt“ zusammengefasst; tippe darauf, um sie aufzuklappen.</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Sperrschalter</span>
@@ -345,7 +345,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">Abgleichmodus</span>
-        <span class="spec-val">Verfügbar in den Abbuchungsdetails, wenn nach einem einzelnen Zahlungsmittel gefiltert ist. Gib den Rechnungsbetrag aus der Abrechnung deines Kartenanbieters ein, um die Differenz zur Postensumme zu sehen. Posten mit demselben Abbuchungstermin werden gemeinsam abgeglichen, auch wenn ein Teil offen und ein Teil bezahlt ist; der Sperrstatus jedes Postens wird angezeigt. Verschiebe Posten mit „Zur nächsten“ oder „Zu diesmal“ oder füge den fehlenden Betrag als Differenzausgleich hinzu, bis die Differenz 0 beträgt. Mit „Als abgeglichen markieren“ werden die Posten dieser Abbuchung gemeinsam gesperrt. Als bezahlt markiert werden sie dabei nicht. Ist kein Rechnungsbetrag eingegeben, aber alle Posten dieser Abbuchung sind bereits gesperrt, kannst du direkt auf „Als abgeglichen markieren“ tippen.</span>
+        <span class="spec-val">Verfügbar in den Abbuchungsdetails, wenn nach einem einzelnen Zahlungsmittel gefiltert ist. Gib den Rechnungsbetrag aus der Abrechnung deines Kartenanbieters ein, um die Differenz zur Postensumme zu sehen. Posten mit demselben Abbuchungstermin werden gemeinsam abgeglichen, auch wenn ein Teil offen und ein Teil bezahlt ist; jeden Posten kannst du direkt sperren oder entsperren. Verschiebe Posten mit „Zur nächsten“ oder „Zu diesmal“ oder füge den fehlenden Betrag als Differenzausgleich hinzu, bis die Differenz 0 beträgt. Mit „Als abgeglichen markieren“ werden die Posten dieser Abbuchung gemeinsam gesperrt. Als bezahlt markiert werden sie dabei nicht. Ist kein Rechnungsbetrag eingegeben, aber alle Posten dieser Abbuchung sind bereits gesperrt, kannst du direkt auf „Als abgeglichen markieren“ tippen.</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Abgleich läuft / Abgeglichen</span>
@@ -444,6 +444,10 @@
       <div class="spec-row">
         <span class="spec-key">Nach dem Speichern</span>
         <span class="spec-val">Wähle, ob das Speichern zurückgeht, für eine weitere Eingabe leert, Datum und Zahlungsmittel beibehält oder den Verlauf anzeigt.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Datum beim Kopieren</span>
+        <span class="spec-val">Wähle, ob eine kopierte Zahlung das heutige Datum („Heute“, Standard) oder das Datum des Originals („Mitkopieren“) erhält.</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Anleitung und Support</span>
@@ -570,6 +574,7 @@
           <tr><td>2.8.0</td><td>2026/10/6</td><td>Abgleichmodus für die Abbuchungsprüfung hinzugefügt (Posten verschieben oder ergänzen und dabei die Differenz zum Rechnungsbetrag sehen; Zwischenspeichern zeigt „Abgleich läuft“), fehlende Tags direkt in der Tag-Liste hinzufügen, Tag-Liste im Tag-Stil neu gestaltet, Bestätigung beim Abbrechen während der Eingabe, Hilfetexte leichter lesbar, Fehler bei eingestelltem japanischem Kalender behoben, der Kalender berücksichtigt jetzt die Einstellung „Erster Wochentag“</td></tr>
           <tr><td>2.9.0</td><td>2026/10/20</td><td>Xcode 27.1, iOS 27, Wiederholung legt den nächsten Eintrag an, sobald das Nutzungsdatum vorbei ist, Kopieren von Einträgen verbessert, häufige Zahlungen und Bezeichnungen auf allen Eingabebildschirmen für Bezeichnungen nutzbar, Zahlungsliste nach Bezeichnung filtern, Sperre offener Einträge in der Zahlungsliste anzeigen und umschalten, Zahlungsliste nach Betrag filtern (suchen), Volltextsuche (unscharfe Suche) in der Zahlungsliste, Sperrstatus im Abgleichmodus anzeigen, offene und bezahlte Posten desselben Abbuchungstermins gemeinsam abgleichen, „Als abgeglichen markieren“ markiert nicht mehr als bezahlt, gleichnamige Tags zusammenführen, „Abstände von Labels &amp; Tags“ in den Einstellungen, neue Symbole für offen/bezahlt, Fehler behoben, durch den trotz Differenz „Abgeglichen“ angezeigt wurde</td></tr>
           <tr><td>2.9.1</td><td>2026/11/4</td><td>Neue Zahlung fragt vor dem Sichern nach, wenn ein Eintrag mit gleichem Nutzungsdatum und Betrag existiert, Bestätigungstaste im Betragszahlenblock, Zahlungsmittel mit Einträgen werden statt gelöscht als „Gekündigt“ behalten (Löschen eines gekündigten Zahlungsmittels löscht auch seine Einträge), Abbuchungsdetails zeigen offene und bezahlte Posten gemeinsam, Tag-Auswahl wahlweise „Wählen &amp; Fertig“ oder „Ein Tipp“, Einträge ohne Bezeichnung zeigen die erste Zeile der Notizen, Fehler behoben, durch den bezahlte Posten im Abbuchungsstatus manchmal als offen erschienen</td></tr>
+          <tr><td>2.9.2</td><td>TBD</td><td>„Label“ heißt jetzt „Empfänger“, Zahlungen zeigen nach dem Empfänger die erste Zeile der Notizen (bis zu zwei Zeilen), beim Kopieren wählbar, ob das Datum heute ist oder übernommen wird, Posten im Abgleichmodus sperren und entsperren, Abbuchungsbeleg fasst bereits bezahlte Posten in einer Zeile zusammen, „Methode (Abgleich)“ passt im Abbuchungsstatus in eine Zeile, Fehler behoben, durch den beim Öffnen nicht zugeordneter Zeilen oder einer Methodenzeile mit Kontofilter fremde Posten erschienen und bei einer Summe von 0 der vorherige Betrag angezeigt wurde</td></tr>
         </tbody>
       </table>
     </div>
