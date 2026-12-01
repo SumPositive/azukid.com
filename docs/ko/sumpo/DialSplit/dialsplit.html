@@ -20,7 +20,7 @@
   <meta property="og:title" content="Divigo 사용 설명서">
   <meta property="og:description" content="Divigo의 메인 화면, 잠금, 설정, 지역별 통화 처리를 그림으로 확인할 수 있는 사용 설명서입니다.">
   <meta property="og:url" content="https://azukid.com/ko/sumpo/DialSplit/dialsplit.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261130">
+  <link rel="stylesheet" href="../../../style.css?v=20261201">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -34,15 +34,71 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page pop-leather">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-dialsplit.png" alt="Divigo">
-    <div class="page-header-text">
-      <h1>Divigo 사용 설명서</h1>
-      <p class="page-tagline">화면 구성 중심으로 만든 시각적 가이드</p>
+  <!-- pop-front:begin -->
+  <!-- 前段：画面写真でひと目で伝える。言葉は tools/dialsplit_front.py、画像は tools/dialsplit_shots.py で作る -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-dialsplit.png" alt="">
+        <h1>Divigo 사용 설명서</h1>
+      </div>
+      <div class="pop-dial" aria-hidden="true"></div>
+      <p class="pop-catch">다이얼로 간단하게 더치페이</p>
+      <p class="pop-sub">합계와 인원수만 넣으면 구분별 금액이 바로 나옵니다<br>테이블 위에 올려놓고 다 함께 확인하세요</p>
+      <a class="pop-store" href="https://apps.apple.com/kr/app/id467941202">App Store에서 보기</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/settings.webp" width="640" height="1391" alt="설정 화면. 구분 이름 프리셋과 구분 이름, 다이얼 설정·화면 모드·글자 크기"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/style.webp" width="640" height="1391" alt="패널 스타일 시트. 밝기·글자 색상·농담·배경"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/main.webp" width="640" height="1391" alt="메인 화면. 합계와 구분별 인원수·금액 패널, 금액 다이얼 단계"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>화면별로 할 수 있는 일</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #7a4a26">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.01</span><span class="pop-tab">메인 화면</span></div>
+          <h3>돌리기만 하면 정산</h3>
+          <p>합계를 넣고 인원수 다이얼을 돌리기만 하면 됩니다. B/C/D 금액을 정하면 나머지는 A에 자동으로 배정됩니다</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/main.webp" width="640" height="1391" alt="메인 화면. 합계와 구분별 인원수·금액 패널, 금액 다이얼 단계" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-black" style="--tone: #2b2724">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.02</span><span class="pop-tab">설정</span></div>
+          <h3>구분 이름은 프리셋에서</h3>
+          <p>대부호·사장·금·특상 등. 글자 크기와 화면 모드도 고를&nbsp;수&nbsp;있습니다</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/settings.webp" width="640" height="1391" alt="설정 화면. 구분 이름 프리셋과 구분 이름, 다이얼 설정·화면 모드·글자 크기" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-oxblood" style="--tone: #8a3a2a">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.03</span><span class="pop-tab">패널 스타일</span></div>
+          <h3>취향에 맞는 모습으로</h3>
+          <p>밝기·글자 색상·농담과 가죽 배경을 그 자리에서 바꿀&nbsp;수&nbsp;있습니다</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/style.webp" width="640" height="1391" alt="패널 스타일 시트. 밝기·글자 색상·농담·배경" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>이런 것도 할 수 있습니다</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔒</span><strong>인원수 잠금·전체 잠금</strong><small>실수로 바뀌는 것을 막습니다</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧮</span><strong>키패드로 계산</strong><small>÷ × − +로 미리 계산</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">👆</span><strong>길게 눌러 단계 설정</strong><small>금액 다이얼의 증감 폭 변경</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💱</span><strong>통화 자동 대응</strong><small>¥ $ € ₩ 등 지역에 맞춰</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔠</span><strong>글자 크기</strong><small>표준의 1.5배·2배까지</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>다이얼 설정</strong><small>감도와 스타일 조정</small></div>
+    </div>
+  </section>
+  <!-- pop-front:end -->
 
   <section class="guide-hero">
     <div class="guide-hero-copy">
@@ -331,7 +387,11 @@
           <tr><td>2.0.0</td><td>2026/4/16</td><td>Swift 6 / SwiftUI, Xcode 26, iOS 26</td></tr>
           <tr><td>2.0.1</td><td>2026/4/17</td><td>개발자 응원 기능(후원·광고) 추가</td></tr>
           <tr><td>2.1.0</td><td>2026/4/22</td><td>인원 잠금, 전체 조작 잠금, 다이얼 설정, 화면 모드, 배경 설정, 금액 다이얼 단위 설정, 지역별 통화 처리 추가</td></tr>
-          <tr><td>2.4.0</td><td>TBD</td><td>숫자 키패드에 사칙연산 추가, 설정 시트의 선택 방식을 드롭다운으로 변경</td></tr>
+          <tr><td>2.2.0</td><td>2026/5/26</td><td>돋보기 없이 보는 글자 크기 선택, 다이얼 스테퍼 표시, 금액 다이얼 단계를 길게 눌러 변경 추가</td></tr>
+          <tr><td>2.2.1</td><td>2026/6/10</td><td>글자 크기 대응, 끝수의 소수 표시, 패널 간략 표시, Firebase Analytics / Crashlytics 도입</td></tr>
+          <tr><td>2.2.2</td><td>2026/6/27</td><td>다이얼 설정을 최신화하고 스타일 3종 추가·기존 스타일 개편, 패널 스타일을 시트로 변경</td></tr>
+          <tr><td>2.3.0</td><td>2026/7/6</td><td>다국어 지원(de·es·fr·it·ko·zh-Hant), 앱 아이콘 리뉴얼, iPad 레이아웃 조정</td></tr>
+          <tr><td>2.4.0</td><td>2026/9/17</td><td>숫자 키패드에 사칙연산과 끝수 처리 방식 선택 추가, 설정의 선택 방식을 드롭다운으로 변경</td></tr>
         </tbody>
       </table>
     </div>

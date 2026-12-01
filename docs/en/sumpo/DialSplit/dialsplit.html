@@ -20,7 +20,7 @@
   <meta property="og:title" content="Divigo User Guide">
   <meta property="og:description" content="A visual guide to the Divigo main screen, lock controls, settings, and locale-aware currency handling.">
   <meta property="og:url" content="https://azukid.com/en/sumpo/DialSplit/dialsplit.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261130">
+  <link rel="stylesheet" href="../../../style.css?v=20261201">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -34,15 +34,71 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page pop-leather">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-dialsplit.png" alt="Divigo">
-    <div class="page-header-text">
-      <h1>Divigo User Guide</h1>
-      <p class="page-tagline">A visual guide built around screen structure</p>
+  <!-- pop-front:begin -->
+  <!-- 前段：画面写真でひと目で伝える。言葉は tools/dialsplit_front.py、画像は tools/dialsplit_shots.py で作る -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-dialsplit.png" alt="">
+        <h1>Divigo User Guide</h1>
+      </div>
+      <div class="pop-dial" aria-hidden="true"></div>
+      <p class="pop-catch">Split the bill with a dial</p>
+      <p class="pop-sub">Enter the total and the headcount, and each tier’s share appears at once.<br>Set it on the table and check it together.</p>
+      <a class="pop-store" href="https://apps.apple.com/us/app/id467941202">View on the App Store</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/settings.webp" width="640" height="1391" alt="Settings screen with tier name presets, tier names, dial settings, appearance mode and font size"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/style.webp" width="640" height="1391" alt="Panel Style sheet with brightness, text color, tone and background"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/main.webp" width="640" height="1391" alt="Main screen with the total, the people and amount of each tier, and the amount dial steps"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>What each screen does</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #7a4a26">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.01</span><span class="pop-tab">Main screen</span></div>
+          <h3>Just turn the dial</h3>
+          <p>Enter the total and turn the people dials. Set the amounts for B/C/D, and the rest goes to A automatically.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/main.webp" width="640" height="1391" alt="Main screen with the total, the people and amount of each tier, and the amount dial steps" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-black" style="--tone: #2b2724">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.02</span><span class="pop-tab">Settings</span></div>
+          <h3>Tier names from presets</h3>
+          <p>VIP, Exec, Gold, Premium and more. Pick the font size and appearance mode, too.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/settings.webp" width="640" height="1391" alt="Settings screen with tier name presets, tier names, dial settings, appearance mode and font size" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-oxblood" style="--tone: #8a3a2a">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.03</span><span class="pop-tab">Panel Style</span></div>
+          <h3>Make it your own</h3>
+          <p>Change the brightness, text color, tone and leather background on the spot.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/style.webp" width="640" height="1391" alt="Panel Style sheet with brightness, text color, tone and background" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>And there’s more</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔒</span><strong>People & full lock</strong><small>Prevents accidental changes</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧮</span><strong>Keypad with math</strong><small>Work it out with ÷ × − +</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">👆</span><strong>Long-press for steps</strong><small>Change the amount dial increment</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💱</span><strong>Currency-aware</strong><small>¥ $ € ₩ to match your region</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔠</span><strong>Font size</strong><small>Up to 1.5× and 2×</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>Dial settings</strong><small>Tune sensitivity and style</small></div>
+    </div>
+  </section>
+  <!-- pop-front:end -->
 
   <section class="guide-hero">
     <div class="guide-hero-copy">
@@ -335,7 +391,7 @@
           <tr><td>2.2.1</td><td>2026/6/10</td><td>Text size support, decimal display for fractional amounts, compact panel layout, and Firebase Analytics / Crashlytics integration</td></tr>
           <tr><td>2.2.2</td><td>2026/6/27</td><td>Refreshed dial settings with three new styles and revamped legacy styles; panel style moved to a sheet</td></tr>
           <tr><td>2.3.0</td><td>2026/7/6</td><td>Multilingual support (de, es, fr, it, ko, zh-Hant), redesigned app icon, and iPad layout adjustments</td></tr>
-          <tr><td>2.4.0</td><td>TBD</td><td>Added arithmetic to the numpad and switched settings pickers to dropdowns</td></tr>
+          <tr><td>2.4.0</td><td>2026/9/17</td><td>Added arithmetic and rounding options to the numpad; settings pickers switched to drop-down menus</td></tr>
         </tbody>
       </table>
     </div>

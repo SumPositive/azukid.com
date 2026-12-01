@@ -20,7 +20,7 @@
   <meta property="og:title" content="Divigo Bedienungsanleitung">
   <meta property="og:description" content="Eine visuelle Anleitung zum Divigo-Hauptbildschirm, den Sperrfunktionen, den Einstellungen und der gebietsschema-abhängigen Währungsdarstellung.">
   <meta property="og:url" content="https://azukid.com/de/sumpo/DialSplit/dialsplit.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261130">
+  <link rel="stylesheet" href="../../../style.css?v=20261201">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -34,15 +34,71 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page pop-leather">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-dialsplit.png" alt="Divigo">
-    <div class="page-header-text">
-      <h1>Divigo Bedienungsanleitung</h1>
-      <p class="page-tagline">Eine visuelle Anleitung, aufgebaut um die Bildschirmstruktur</p>
+  <!-- pop-front:begin -->
+  <!-- 前段：画面写真でひと目で伝える。言葉は tools/dialsplit_front.py、画像は tools/dialsplit_shots.py で作る -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-dialsplit.png" alt="">
+        <h1>Divigo Bedienungsanleitung</h1>
+      </div>
+      <div class="pop-dial" aria-hidden="true"></div>
+      <p class="pop-catch">Rechnung teilen per Drehregler</p>
+      <p class="pop-sub">Gesamtbetrag und Personenzahl eingeben – schon steht der Anteil jeder Stufe fest.<br>Auf den Tisch legen und gemeinsam prüfen.</p>
+      <a class="pop-store" href="https://apps.apple.com/de/app/id467941202">Im App Store ansehen</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/settings.webp" width="640" height="1391" alt="Einstellungen mit Stufennamen-Vorlagen, Stufennamen, Reglereinstellungen, Erscheinungsbild und Schriftgröße"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/style.webp" width="640" height="1391" alt="Panel-Stil mit Helligkeit, Textfarbe, Ton und Hintergrund"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/main.webp" width="640" height="1391" alt="Hauptbildschirm mit Summe, Personen und Betrag je Stufe sowie den Schritten des Betragsreglers"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Was jede Ansicht kann</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #7a4a26">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.01</span><span class="pop-tab">Hauptbildschirm</span></div>
+          <h3>Einfach am Regler drehen</h3>
+          <p>Gesamtbetrag eingeben und die Personenregler drehen. Beträge für B/C/D festlegen – der Rest geht automatisch an A.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/main.webp" width="640" height="1391" alt="Hauptbildschirm mit Summe, Personen und Betrag je Stufe sowie den Schritten des Betragsreglers" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-black" style="--tone: #2b2724">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.02</span><span class="pop-tab">Einstellungen</span></div>
+          <h3>Stufennamen aus Vorlagen</h3>
+          <p>VIP, Chef, Gold, Premium und mehr. Auch Schriftgröße und Erscheinungsbild sind wählbar.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/settings.webp" width="640" height="1391" alt="Einstellungen mit Stufennamen-Vorlagen, Stufennamen, Reglereinstellungen, Erscheinungsbild und Schriftgröße" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-oxblood" style="--tone: #8a3a2a">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.03</span><span class="pop-tab">Panel-Stil</span></div>
+          <h3>Ganz nach deinem Geschmack</h3>
+          <p>Helligkeit, Textfarbe, Ton und Lederhintergrund direkt anpassen.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/style.webp" width="640" height="1391" alt="Panel-Stil mit Helligkeit, Textfarbe, Ton und Hintergrund" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Und noch mehr</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔒</span><strong>Personen- und Komplettsperre</strong><small>Schützt vor versehentlichen Änderungen</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧮</span><strong>Ziffernblock mit Rechnen</strong><small>Vorrechnen mit ÷ × − +</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">👆</span><strong>Schritte per langem Drücken</strong><small>Schrittweite des Betragsreglers ändern</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💱</span><strong>Passende Währung</strong><small>¥ $ € ₩ je nach Region</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔠</span><strong>Schriftgröße</strong><small>Bis 1,5× und 2×</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>Reglereinstellungen</strong><small>Empfindlichkeit und Stil anpassen</small></div>
+    </div>
+  </section>
+  <!-- pop-front:end -->
 
   <section class="guide-hero">
     <div class="guide-hero-copy">
@@ -331,7 +387,11 @@
           <tr><td>2.0.0</td><td>2026/4/16</td><td>Swift 6 / SwiftUI, Xcode 26, iOS 26</td></tr>
           <tr><td>2.0.1</td><td>2026/4/17</td><td>Trinkgeld- und Rewarded-Ad-Unterstützung für den Entwickler hinzugefügt</td></tr>
           <tr><td>2.1.0</td><td>2026/4/22</td><td>Personensperre, Komplettsperre, Dial-Einstellungen, Erscheinungsbild, Hintergrundeinstellungen, Einstellungen für die Betrags-Dial-Schrittweite sowie gebietsschema-abhängige Währungsdarstellung hinzugefügt</td></tr>
-          <tr><td>2.4.0</td><td>TBD</td><td>Grundrechenarten im Tastenfeld ergänzt, Auswahl in den Einstellungen auf Dropdowns umgestellt</td></tr>
+          <tr><td>2.2.0</td><td>2026/5/26</td><td>Schriftgrößenwahl ohne Lesebrille, Anzeige des Regler-Steppers und Ändern der Betragsschritte per langem Drücken hinzugefügt</td></tr>
+          <tr><td>2.2.1</td><td>2026/6/10</td><td>Unterstützung der Schriftgröße, Dezimalanzeige bei Restbeträgen, kompakte Panels sowie Firebase Analytics / Crashlytics eingeführt</td></tr>
+          <tr><td>2.2.2</td><td>2026/6/27</td><td>Reglereinstellungen erneuert: drei neue Stile, überarbeitete bisherige Stile; Panel-Stil als Sheet</td></tr>
+          <tr><td>2.3.0</td><td>2026/7/6</td><td>Mehrsprachigkeit (de, es, fr, it, ko, zh-Hant), neues App-Symbol und angepasstes iPad-Layout</td></tr>
+          <tr><td>2.4.0</td><td>2026/9/17</td><td>Grundrechenarten und Rundungsart im Ziffernblock ergänzt, Auswahl in den Einstellungen auf Auswahlmenüs umgestellt</td></tr>
         </tbody>
       </table>
     </div>

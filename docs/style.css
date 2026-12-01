@@ -2389,3 +2389,120 @@ p:last-child { margin-bottom: 0; }
   .pop-store:hover, .pop-scene:hover .pop-scene-view .pop-phone { transform: none; }
   .pop-receipt .pop-scene:hover .pop-phone { transform: rotate(3deg); }
 }
+
+/* ── 革と真鍮（割勘）。<main class="page pop-leather"> のページだけ見た目を変える ──
+   アプリの背景と同じレザーの地に白いステッチ、真鍮ダイアルの飾りと金の銘板（場面名）。
+   App Store の合成画像（DialSplit の compose.swift）と同じ作り。地が暗いのでダーク表示でも同じ */
+.pop-leather {
+  --brass: linear-gradient(180deg, #f8e6a6 0%, #dcb860 38%, #a9822f 70%, #7a5a1c 100%);
+  --hide-brown: url("images/dialsplit-leather-brown.webp");
+  --hide-black: url("images/dialsplit-leather-black.webp");
+  --cream: #fbf3e4;
+  --cream-2: #ecdcc2;
+}
+.pop-leather .pop-hero,
+.pop-leather .pop-scene {
+  --tone: #7a4a26;
+  --hide: var(--hide-brown);
+  position: relative;
+  color: var(--cream);
+  background:
+    linear-gradient(180deg,
+      color-mix(in srgb, var(--tone) 30%, transparent) 0%,
+      color-mix(in srgb, var(--tone) 50%, rgba(14,7,2,.55)) 100%),
+    var(--hide) 0 0 / 480px auto;
+}
+.pop-leather .pop-scene-black   { --hide: var(--hide-black); }
+.pop-leather .pop-scene-oxblood { --hide: var(--hide-brown); }
+/* 縁の白いステッチ */
+.pop-leather .pop-hero::before,
+.pop-leather .pop-scene::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  z-index: 3;
+  border: 2px dashed rgba(255,240,220,.26);
+  border-radius: 18px;
+  pointer-events: none;
+}
+.pop-leather .pop-hero { padding-bottom: 0; }
+.pop-leather .pop-hero h1 { color: var(--cream); }
+.pop-leather .pop-catch { text-shadow: 0 3px 12px rgba(0,0,0,.5); }
+.pop-leather .pop-sub { color: var(--cream-2); }
+.pop-leather .pop-store {
+  background: var(--brass);
+  color: #3b2710;
+  text-shadow: 0 1px 0 rgba(255,245,210,.55);
+  box-shadow: inset 0 1px 0 rgba(255,250,225,.8), inset 0 -2px 0 rgba(70,45,10,.45), 0 6px 16px rgba(0,0,0,.45);
+}
+.pop-leather .pop-store:focus-visible { outline-color: #f8e6a6; }
+.pop-leather .pop-rings i { border: 3px solid rgba(220,184,96,.4); }
+.pop-leather .pop-phone { box-shadow: 0 0 0 2px #b8913f, 0 14px 34px rgba(0,0,0,.5); }
+
+/* 真鍮のダイアル（アプリのダイアルと同じ縦の刻み） */
+.pop-dial {
+  width: min(240px, 60%);
+  height: 30px;
+  margin: 0 auto 18px;
+  border: 4px solid #1e1409;
+  border-radius: 10px;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.75) 0%, transparent 22%, transparent 78%, rgba(0,0,0,.75) 100%),
+    linear-gradient(180deg, rgba(0,0,0,.35), transparent 35%, transparent 65%, rgba(0,0,0,.45)),
+    repeating-linear-gradient(90deg, #2a1e0c 0 4px, #8c6a28 4px 6px, #f2d98a 6px 8px, #a47c32 8px 11px);
+  box-shadow: 0 5px 10px rgba(0,0,0,.5);
+}
+
+/* 場面: 金の銘板に番号と画面名 */
+.pop-leather .pop-scene-text { position: relative; z-index: 2; padding: 28px 26px 18px; text-align: center; }
+.pop-leather .pop-meta {
+  display: inline-flex;
+  gap: .7em;
+  padding: 4px 14px 5px;
+  margin-bottom: 12px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--brass);
+  color: #3b2710;
+  text-shadow: 0 1px 0 rgba(255,245,210,.55);
+  box-shadow: inset 0 1px 0 rgba(255,250,225,.8), inset 0 -2px 0 rgba(70,45,10,.45), 0 4px 10px rgba(0,0,0,.4);
+}
+.pop-leather .pop-no { opacity: .75; }
+.pop-leather .pop-tab { margin: 0; padding: 0; background: none; color: inherit; }
+.pop-leather .pop-scene h3 { color: var(--cream); text-shadow: 0 2px 8px rgba(0,0,0,.5); }
+.pop-leather .pop-scene p { color: var(--cream-2); text-shadow: 0 1px 4px rgba(0,0,0,.5); text-wrap: pretty; }
+
+/* ほかの機能: 革の端切れに白いステッチ */
+.pop-leather .pop-more-item {
+  position: relative;
+  color: var(--cream);
+  background:
+    linear-gradient(rgba(60,30,12,.35), rgba(30,14,4,.55)),
+    var(--hide-brown) 0 0 / 480px auto;
+  box-shadow: 0 4px 12px rgba(40,20,5,.25);
+}
+.pop-leather .pop-more-item::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border: 1.5px dashed rgba(255,240,220,.26);
+  border-radius: 13px;
+  pointer-events: none;
+}
+.pop-leather .pop-more-item small { color: var(--cream-2); }
+/* 場面は3つなので、横長のカードを3段に重ね、画面写真を左右交互に置く */
+.pop-leather .pop-scenes { grid-template-columns: 1fr; }
+.pop-leather .pop-scene { flex-direction: row; align-items: center; min-height: 330px; }
+.pop-leather .pop-scene:nth-child(even) { flex-direction: row-reverse; }
+.pop-leather .pop-scene-text { flex: 1; padding: 28px 10px 28px 34px; text-align: left; }
+.pop-leather .pop-scene:nth-child(even) .pop-scene-text { padding: 28px 34px 28px 10px; }
+.pop-leather .pop-scene-view { flex: 0 0 300px; align-self: stretch; height: auto; margin: 0; }
+.pop-leather .pop-scene-view .pop-phone { top: 30px; width: 240px; margin-left: -120px; }
+@media (max-width: 600px) {
+  .pop-leather .pop-scene,
+  .pop-leather .pop-scene:nth-child(even) { flex-direction: column; min-height: 0; }
+  .pop-leather .pop-scene-text,
+  .pop-leather .pop-scene:nth-child(even) .pop-scene-text { padding: 26px 22px 16px; text-align: center; }
+  .pop-leather .pop-scene-view { flex: none; align-self: auto; width: 100%; height: 300px; }
+  .pop-leather .pop-scene-view .pop-phone { top: 8px; }
+}

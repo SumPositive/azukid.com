@@ -20,7 +20,7 @@
   <meta property="og:title" content="Guide d'utilisation Divigo">
   <meta property="og:description" content="Un guide visuel de l'écran principal, des verrous, des réglages et de la gestion des devises selon la langue régionale de Divigo.">
   <meta property="og:url" content="https://azukid.com/fr/sumpo/DialSplit/dialsplit.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261130">
+  <link rel="stylesheet" href="../../../style.css?v=20261201">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -34,15 +34,71 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page pop-leather">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-dialsplit.png" alt="Divigo">
-    <div class="page-header-text">
-      <h1>Guide d'utilisation Divigo</h1>
-      <p class="page-tagline">Un guide visuel organisé autour de la structure de l'écran</p>
+  <!-- pop-front:begin -->
+  <!-- 前段：画面写真でひと目で伝える。言葉は tools/dialsplit_front.py、画像は tools/dialsplit_shots.py で作る -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-dialsplit.png" alt="">
+        <h1>Guide d'utilisation Divigo</h1>
+      </div>
+      <div class="pop-dial" aria-hidden="true"></div>
+      <p class="pop-catch">Partagez l’addition au cadran</p>
+      <p class="pop-sub">Saisissez le total et le nombre de personnes&nbsp;: la part de chaque groupe s’affiche aussitôt.<br>Posez-le sur la table et vérifiez ensemble.</p>
+      <a class="pop-store" href="https://apps.apple.com/fr/app/id467941202">Voir sur l’App Store</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/settings.webp" width="640" height="1391" alt="Écran des réglages avec les préréglages de noms, les noms des groupes, les réglages du cadran, le mode d’apparence et la taille du texte"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/style.webp" width="640" height="1391" alt="Feuille Style du panneau avec luminosité, couleur du texte, teinte et arrière-plan"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/main.webp" width="640" height="1391" alt="Écran principal avec le total, les personnes et montants de chaque groupe et les pas de la molette des montants"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Ce que fait chaque écran</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #7a4a26">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.01</span><span class="pop-tab">Écran principal</span></div>
+          <h3>Il suffit de tourner</h3>
+          <p>Saisissez le total et tournez les molettes des personnes. Fixez les montants de B/C/D, le reste revient automatiquement à A.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/main.webp" width="640" height="1391" alt="Écran principal avec le total, les personnes et montants de chaque groupe et les pas de la molette des montants" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-black" style="--tone: #2b2724">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.02</span><span class="pop-tab">Réglages</span></div>
+          <h3>Des noms tout prêts</h3>
+          <p>VIP, PDG, Or, Premium et d’autres. Choisissez aussi la taille du texte et le mode d’apparence.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/settings.webp" width="640" height="1391" alt="Écran des réglages avec les préréglages de noms, les noms des groupes, les réglages du cadran, le mode d’apparence et la taille du texte" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-oxblood" style="--tone: #8a3a2a">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.03</span><span class="pop-tab">Style du panneau</span></div>
+          <h3>À votre goût</h3>
+          <p>Changez la luminosité, la couleur du texte, la teinte et le fond en cuir sur-le-champ.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/style.webp" width="640" height="1391" alt="Feuille Style du panneau avec luminosité, couleur du texte, teinte et arrière-plan" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Et ce n’est pas tout</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔒</span><strong>Verrou des personnes et complet</strong><small>Évite les changements involontaires</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧮</span><strong>Pavé avec calculs</strong><small>Préparez avec ÷ × − +</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">👆</span><strong>Pas par appui long</strong><small>Changez le pas de la molette</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💱</span><strong>Devise adaptée</strong><small>¥ $ € ₩ selon votre région</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔠</span><strong>Taille du texte</strong><small>Jusqu’à 1,5× et 2×</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>Réglages du cadran</strong><small>Sensibilité et style</small></div>
+    </div>
+  </section>
+  <!-- pop-front:end -->
 
   <section class="guide-hero">
     <div class="guide-hero-copy">
@@ -331,7 +387,11 @@
           <tr><td>2.0.0</td><td>2026/4/16</td><td>Swift 6 / SwiftUI, Xcode 26, iOS 26</td></tr>
           <tr><td>2.0.1</td><td>2026/4/17</td><td>Ajout du pourboire et des publicités récompensées pour soutenir le développeur</td></tr>
           <tr><td>2.1.0</td><td>2026/4/22</td><td>Ajout du verrou des personnes, du verrou complet, des réglages de la molette, du mode d'apparence, des réglages d'arrière-plan, des réglages du pas de la molette de montant, et de la gestion des devises selon la langue régionale</td></tr>
-          <tr><td>2.4.0</td><td>TBD</td><td>Ajout des opérations arithmétiques au pavé numérique et passage des réglages à des menus déroulants</td></tr>
+          <tr><td>2.2.0</td><td>2026/5/26</td><td>Ajout de tailles de texte lisibles sans lunettes, de l’affichage du stepper de la molette et de la modification des pas de montant par appui long</td></tr>
+          <tr><td>2.2.1</td><td>2026/6/10</td><td>Prise en charge de la taille du texte, affichage décimal des montants fractionnaires, panneaux compacts et intégration de Firebase Analytics / Crashlytics</td></tr>
+          <tr><td>2.2.2</td><td>2026/6/27</td><td>Réglages du cadran renouvelés avec trois nouveaux styles et refonte des anciens ; le style du panneau passe dans une feuille</td></tr>
+          <tr><td>2.3.0</td><td>2026/7/6</td><td>Prise en charge multilingue (de, es, fr, it, ko, zh-Hant), nouvelle icône et ajustements de la mise en page iPad</td></tr>
+          <tr><td>2.4.0</td><td>2026/9/17</td><td>Ajout des opérations et du choix de l’arrondi au pavé numérique ; réglages passés à des menus déroulants</td></tr>
         </tbody>
       </table>
     </div>

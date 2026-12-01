@@ -20,7 +20,7 @@
   <meta property="og:title" content="Guida all'uso di Divigo">
   <meta property="og:description" content="Una guida visiva alla schermata principale, ai blocchi, alle impostazioni e alla gestione delle valute in base alla lingua locale di Divigo.">
   <meta property="og:url" content="https://azukid.com/it/sumpo/DialSplit/dialsplit.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261130">
+  <link rel="stylesheet" href="../../../style.css?v=20261201">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -34,15 +34,71 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page pop-leather">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-dialsplit.png" alt="Divigo">
-    <div class="page-header-text">
-      <h1>Guida all'uso di Divigo</h1>
-      <p class="page-tagline">Una guida visiva organizzata intorno alla struttura dello schermo</p>
+  <!-- pop-front:begin -->
+  <!-- 前段：画面写真でひと目で伝える。言葉は tools/dialsplit_front.py、画像は tools/dialsplit_shots.py で作る -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-dialsplit.png" alt="">
+        <h1>Guida all'uso di Divigo</h1>
+      </div>
+      <div class="pop-dial" aria-hidden="true"></div>
+      <p class="pop-catch">Dividi il conto con la ghiera</p>
+      <p class="pop-sub">Inserisci il totale e le persone: la quota di ogni gruppo appare subito.<br>Appoggialo sul tavolo e controllate insieme.</p>
+      <a class="pop-store" href="https://apps.apple.com/it/app/id467941202">Vedi su App Store</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/settings.webp" width="640" height="1391" alt="Impostazioni con preset dei nomi, nomi dei livelli, impostazioni della manopola, modalità aspetto e dimensione testo"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/style.webp" width="640" height="1391" alt="Foglio Stile pannello con luminosità, colore del testo, tono e sfondo"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/main.webp" width="640" height="1391" alt="Schermata principale con il totale, persone e importi di ogni gruppo e i passi della ghiera degli importi"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Cosa fa ogni schermata</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #7a4a26">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.01</span><span class="pop-tab">Schermata principale</span></div>
+          <h3>Basta girare la ghiera</h3>
+          <p>Inserisci il totale e gira le ghiere delle persone. Fissa gli importi di B/C/D e il resto va ad A in automatico.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/main.webp" width="640" height="1391" alt="Schermata principale con il totale, persone e importi di ogni gruppo e i passi della ghiera degli importi" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-black" style="--tone: #2b2724">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.02</span><span class="pop-tab">Impostazioni</span></div>
+          <h3>Nomi dai preset</h3>
+          <p>VIP, Capo, Oro, Premium e altri. Anche dimensione del testo e modalità aspetto.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/settings.webp" width="640" height="1391" alt="Impostazioni con preset dei nomi, nomi dei livelli, impostazioni della manopola, modalità aspetto e dimensione testo" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-oxblood" style="--tone: #8a3a2a">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.03</span><span class="pop-tab">Stile pannello</span></div>
+          <h3>Come piace a te</h3>
+          <p>Cambia luminosità, colore del testo, tono e sfondo in pelle all’istante.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/style.webp" width="640" height="1391" alt="Foglio Stile pannello con luminosità, colore del testo, tono e sfondo" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>E c’è di più</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔒</span><strong>Blocco persone e totale</strong><small>Evita modifiche involontarie</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧮</span><strong>Tastierino con calcoli</strong><small>Prepara il conto con ÷ × − +</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">👆</span><strong>Passo con pressione lunga</strong><small>Cambia l’incremento della ghiera</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💱</span><strong>Valuta automatica</strong><small>¥ $ € ₩ secondo la regione</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔠</span><strong>Dimensione testo</strong><small>Fino a 1,5× e 2×</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>Impostazioni manopola</strong><small>Sensibilità e stile</small></div>
+    </div>
+  </section>
+  <!-- pop-front:end -->
 
   <section class="guide-hero">
     <div class="guide-hero-copy">
@@ -331,7 +387,11 @@
           <tr><td>2.0.0</td><td>2026/4/16</td><td>Swift 6 / SwiftUI, Xcode 26, iOS 26</td></tr>
           <tr><td>2.0.1</td><td>2026/4/17</td><td>Aggiunti mancia e annunci con premio per sostenere lo sviluppatore</td></tr>
           <tr><td>2.1.0</td><td>2026/4/22</td><td>Aggiunti blocco delle persone, blocco completo, impostazioni della ghiera, modalità aspetto, impostazioni di sfondo, impostazioni del passo della ghiera dell'importo e gestione delle valute in base alla lingua locale</td></tr>
-          <tr><td>2.4.0</td><td>TBD</td><td>Aggiunte le operazioni aritmetiche al tastierino e selezione nelle impostazioni convertita a menu a discesa</td></tr>
+          <tr><td>2.2.0</td><td>2026/5/26</td><td>Aggiunte dimensioni del testo leggibili senza occhiali, lo stepper della ghiera e la modifica dei passi di importo con pressione lunga</td></tr>
+          <tr><td>2.2.1</td><td>2026/6/10</td><td>Supporto alla dimensione del testo, decimali per gli importi frazionari, pannelli compatti e integrazione di Firebase Analytics / Crashlytics</td></tr>
+          <tr><td>2.2.2</td><td>2026/6/27</td><td>Impostazioni della ghiera rinnovate con tre nuovi stili e stili precedenti rivisti; lo stile del pannello diventa un foglio</td></tr>
+          <tr><td>2.3.0</td><td>2026/7/6</td><td>Supporto multilingue (de, es, fr, it, ko, zh-Hant), nuova icona dell’app e layout iPad ottimizzato</td></tr>
+          <tr><td>2.4.0</td><td>2026/9/17</td><td>Aggiunte al tastierino le operazioni e la scelta dell’arrotondamento; impostazioni convertite a menu a tendina</td></tr>
         </tbody>
       </table>
     </div>

@@ -20,7 +20,7 @@
   <meta property="og:title" content="割勘 取扱説明">
   <meta property="og:description" content="主画面、ロック、設定、通貨ロケール対応を図解で確認できる割勘 Divigo の取扱説明です。">
   <meta property="og:url" content="https://azukid.com/jp/sumpo/DialSplit/dialsplit.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261130">
+  <link rel="stylesheet" href="../../../style.css?v=20261201">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -34,15 +34,71 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page pop-leather">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-dialsplit.png" alt="割勘">
-    <div class="page-header-text">
-      <h1>割勘　取扱説明</h1>
-      <p class="page-tagline">画面を見ながら使える、図解中心のガイド</p>
+  <!-- pop-front:begin -->
+  <!-- 前段：画面写真でひと目で伝える。言葉は tools/dialsplit_front.py、画像は tools/dialsplit_shots.py で作る -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-dialsplit.png" alt="">
+        <h1>割勘　取扱説明</h1>
+      </div>
+      <div class="pop-dial" aria-hidden="true"></div>
+      <p class="pop-catch">ダイアルを回して<wbr>割り勘</p>
+      <p class="pop-sub">合計と人数を入れれば、区分ごとの支払額がすぐ出ます<br>テーブルに置いて、みんなで確かめられます</p>
+      <a class="pop-store" href="https://apps.apple.com/jp/app/id467941202">App Store で見る</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/settings.webp" width="640" height="1391" alt="設定画面。区分名プリセットと区分名、ダイアル設定・外観モード・文字サイズ"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/style.webp" width="640" height="1391" alt="パネルスタイルのシート。明るさ・文字の色・濃淡・背景"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/main.webp" width="640" height="1391" alt="主画面。合計と、区分ごとの人数・金額のパネル、金額ダイアルのステップ"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>画面ごとにできること</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #7a4a26">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.01</span><span class="pop-tab">主画面</span></div>
+          <h3>回すだけで<wbr>割り勘</h3>
+          <p>合計を入れて<wbr>人数ダイアルを<wbr>回すだけ。<wbr>B/C/Dの金額を決めれば、<wbr>残りはAに<wbr>自動で割り当てます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/main.webp" width="640" height="1391" alt="主画面。合計と、区分ごとの人数・金額のパネル、金額ダイアルのステップ" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-black" style="--tone: #2b2724">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.02</span><span class="pop-tab">設定</span></div>
+          <h3>区分名は<wbr>プリセットから</h3>
+          <p>大富豪・社長・金・特上など。<wbr>文字サイズや<wbr>外観モードも<wbr>選べます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/settings.webp" width="640" height="1391" alt="設定画面。区分名プリセットと区分名、ダイアル設定・外観モード・文字サイズ" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-oxblood" style="--tone: #8a3a2a">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.03</span><span class="pop-tab">パネルスタイル</span></div>
+          <h3>好みの<wbr>見た目に</h3>
+          <p>明るさ・文字の色・濃淡と<wbr>背景のレザーを<wbr>その場で<wbr>変えられます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/style.webp" width="640" height="1391" alt="パネルスタイルのシート。明るさ・文字の色・濃淡・背景" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>こんなこともできます</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔒</span><strong>人数ロック・全ロック</strong><small>不意の変化を<wbr>防ぎます</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧮</span><strong>テンキーで計算</strong><small>÷ × − + で<wbr>下準備</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">👆</span><strong>長押しでステップ設定</strong><small>金額ダイアルの<wbr>増減幅を変更</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💱</span><strong>通貨に自動対応</strong><small>¥ $ € ₩ など<wbr>地域に合わせて</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔠</span><strong>文字サイズ</strong><small>標準の<wbr>1.5倍・2倍まで</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>ダイアル設定</strong><small>感度とスタイルを<wbr>調整</small></div>
+    </div>
+  </section>
+  <!-- pop-front:end -->
 
   <section class="guide-hero">
     <div class="guide-hero-copy">
@@ -335,7 +391,7 @@
           <tr><td>2.2.1</td><td>2026/6/10</td><td>文字サイズ対応・端数の小数表示・パネルのコンパクト表示、Firebase Analytics / Crashlytics を導入</td></tr>
           <tr><td>2.2.2</td><td>2026/6/27</td><td>ダイアル設定を最新化しスタイル3種を追加、旧スタイルを刷新、パネルスタイルをシート化</td></tr>
           <tr><td>2.3.0</td><td>2026/7/6</td><td>多言語対応（de・es・fr・it・ko・zh-Hant）、アプリアイコン刷新、iPad レイアウト調整</td></tr>
-          <tr><td>2.4.0</td><td>TBD</td><td>テンキーに四則計算を追加、設定シートの選択方式をプルダウンへ変更</td></tr>
+          <tr><td>2.4.0</td><td>2026/9/17</td><td>テンキーに四則計算と端数の丸め方の選択を追加、設定の選択をプルダウン式に変更</td></tr>
         </tbody>
       </table>
     </div>

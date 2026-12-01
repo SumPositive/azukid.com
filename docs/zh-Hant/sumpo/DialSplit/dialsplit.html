@@ -20,7 +20,7 @@
   <meta property="og:title" content="Divigo 使用說明">
   <meta property="og:description" content="以圖解確認 Divigo 主畫面、鎖定、設定與依地區語言貨幣處理的使用說明。">
   <meta property="og:url" content="https://azukid.com/zh-Hant/sumpo/DialSplit/dialsplit.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261130">
+  <link rel="stylesheet" href="../../../style.css?v=20261201">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -34,15 +34,71 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page pop-leather">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-dialsplit.png" alt="Divigo">
-    <div class="page-header-text">
-      <h1>Divigo 使用說明</h1>
-      <p class="page-tagline">以畫面結構為主軸的圖解指南</p>
+  <!-- pop-front:begin -->
+  <!-- 前段：画面写真でひと目で伝える。言葉は tools/dialsplit_front.py、画像は tools/dialsplit_shots.py で作る -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-dialsplit.png" alt="">
+        <h1>Divigo 使用說明</h1>
+      </div>
+      <div class="pop-dial" aria-hidden="true"></div>
+      <p class="pop-catch">轉動轉盤<wbr>輕鬆分帳</p>
+      <p class="pop-sub">輸入合計與人數，各級別的金額立即算出<br>放在桌上，大家一起確認</p>
+      <a class="pop-store" href="https://apps.apple.com/tw/app/id467941202">在 App Store 查看</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/settings.webp" width="640" height="1391" alt="設定畫面。級別名稱預設與級別名稱、轉盤設定、外觀模式、文字大小"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/style.webp" width="640" height="1391" alt="面板樣式表單。亮度、文字顏色、濃淡與背景"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/main.webp" width="640" height="1391" alt="主畫面。合計與各級別的人數、金額面板，以及金額轉盤的級距"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>各畫面能做的事</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #7a4a26">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.01</span><span class="pop-tab">主畫面</span></div>
+          <h3>轉一轉<wbr>就分好帳</h3>
+          <p>輸入合計，<wbr>轉動人數轉盤即可。<wbr>決定B/C/D的金額後，<wbr>餘額自動<wbr>分配給A</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/main.webp" width="640" height="1391" alt="主畫面。合計與各級別的人數、金額面板，以及金額轉盤的級距" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-black" style="--tone: #2b2724">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.02</span><span class="pop-tab">設定</span></div>
+          <h3>級別名稱<wbr>從預設選擇</h3>
+          <p>大富豪、社長、金、特級等。<wbr>文字大小與<wbr>外觀模式<wbr>也能選</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/settings.webp" width="640" height="1391" alt="設定畫面。級別名稱預設與級別名稱、轉盤設定、外觀模式、文字大小" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-oxblood" style="--tone: #8a3a2a">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-no">No.03</span><span class="pop-tab">面板樣式</span></div>
+          <h3>換成<wbr>喜歡的樣子</h3>
+          <p>亮度、文字顏色、濃淡<wbr>與皮革背景，<wbr>當場就能變更</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/style.webp" width="640" height="1391" alt="面板樣式表單。亮度、文字顏色、濃淡與背景" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>還能做到這些</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔒</span><strong>人數鎖定・全部鎖定</strong><small>防止<wbr>不小心變動</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧮</span><strong>數字鍵盤可計算</strong><small>用 ÷ × − + <wbr>先算好</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">👆</span><strong>長按設定級距</strong><small>變更金額轉盤的<wbr>增減幅度</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💱</span><strong>自動對應貨幣</strong><small>¥ $ € ₩ 等<wbr>依地區顯示</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔠</span><strong>文字大小</strong><small>最大到標準的<wbr>1.5倍・2倍</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>轉盤設定</strong><small>調整<wbr>靈敏度與樣式</small></div>
+    </div>
+  </section>
+  <!-- pop-front:end -->
 
   <section class="guide-hero">
     <div class="guide-hero-copy">
@@ -331,7 +387,11 @@
           <tr><td>2.0.0</td><td>2026/4/16</td><td>Swift 6 / SwiftUI, Xcode 26, iOS 26</td></tr>
           <tr><td>2.0.1</td><td>2026/4/17</td><td>新增支持開發者功能（打賞・廣告）</td></tr>
           <tr><td>2.1.0</td><td>2026/4/22</td><td>新增人數鎖定、全部操作鎖定、轉盤設定、外觀模式、背景設定、金額轉盤級距設定與依地區語言的貨幣處理</td></tr>
-          <tr><td>2.4.0</td><td>TBD</td><td>數字鍵盤新增四則運算，設定頁的選擇方式改為下拉選單</td></tr>
+          <tr><td>2.2.0</td><td>2026/5/26</td><td>新增免老花眼鏡的文字大小選擇、轉盤步進器顯示，以及長按變更金額轉盤級距</td></tr>
+          <tr><td>2.2.1</td><td>2026/6/10</td><td>支援文字大小、尾數以小數顯示、面板精簡顯示，並導入 Firebase Analytics / Crashlytics</td></tr>
+          <tr><td>2.2.2</td><td>2026/6/27</td><td>轉盤設定更新：新增 3 種樣式並翻新舊樣式，面板樣式改為表單</td></tr>
+          <tr><td>2.3.0</td><td>2026/7/6</td><td>多語系支援（de・es・fr・it・ko・zh-Hant）、App 圖示翻新、iPad 版面調整</td></tr>
+          <tr><td>2.4.0</td><td>2026/9/17</td><td>數字鍵盤新增四則運算與尾數處理方式選擇，設定的選擇方式改為下拉選單</td></tr>
         </tbody>
       </table>
     </div>
