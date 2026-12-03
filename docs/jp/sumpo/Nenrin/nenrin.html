@@ -14,7 +14,7 @@
   <meta property="og:title" content="和暦年齢メモ 取扱説明">
   <meta property="og:description" content="西暦・和暦・年齢・干支などをまとめて引ける 和暦年齢メモ の機能、誕生日前後の案内、記念日の周年、用語解説をまとめています。">
   <meta property="og:url" content="https://azukid.com/jp/sumpo/Nenrin/nenrin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261201">
+  <link rel="stylesheet" href="../../../style.css?v=20261203">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -28,15 +28,115 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page pop-nenrin">
 
-  <div class="page-header">
-    <img class="page-header-icon" src="../../../images/icon-nenrin.png" alt="和暦年齢メモ">
-    <div class="page-header-text">
-      <h1>和暦年齢メモ　取扱説明</h1>
-      <p class="page-tagline">西暦・和暦・年齢・干支など、メモできる早見表アプリ</p>
+  <!-- pop-front:begin -->
+  <!-- 前段：画面写真でひと目で伝える。言葉は tools/nenrin_front.py、画像は tools/nenrin_shots.py で作る -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-nenrin.png" alt="">
+        <h1>和暦年齢メモ　取扱説明</h1>
+      </div>
+      <p class="pop-catch">和暦・年齢・干支を<wbr>1行で引く</p>
+      <p class="pop-sub">西暦・和暦・年齢・干支をまとめた早見表です<br>年ごとのメモと、家族の誕生日や記念日も</p>
+      <a class="pop-store" href="https://apps.apple.com/jp/app/id6805710017">App Store で見る</a>
     </div>
-  </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="images/birthyear.webp" width="640" height="1391" alt="生まれ年の一覧。西暦・和暦・年齢が1行に並ぶ"></div>
+      <div class="pop-phone pop-phone-right"><img src="images/yeardetail.webp" width="640" height="1391" alt="1963年の詳細。干支・九星とメモ欄、六曜と月の満ち欠けのカレンダー"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/myself.webp" width="640" height="1391" alt="自分の一覧。年齢に干支・九星と、厄年・還暦などの節目が並ぶ"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>画面ごとにできること</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene" style="--tone: #9c4842">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-seal" aria-hidden="true">壱</span><span class="pop-tab">生まれ年</span></div>
+          <h3>年齢から<wbr>生まれ年が<wbr>すぐ分かる</h3>
+          <p>西暦・和暦・年齢を1行に。<wbr>「昭和47年生まれは<wbr>今何歳？」も<wbr>「48歳は<wbr>何年生まれ？」も<wbr>同じ一覧で引けます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/birthyear.webp" width="640" height="1391" alt="生まれ年の一覧。西暦・和暦・年齢が1行に並ぶ" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #2f4f74">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-seal" aria-hidden="true">弐</span><span class="pop-tab">自分</span></div>
+          <h3>干支も厄年も<wbr>長寿祝いも</h3>
+          <p>生年月日を入れると、<wbr>その年の自分の年齢に<wbr>干支・九星・厄年・還暦などの<wbr>節目を添えます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/myself.webp" width="640" height="1391" alt="自分の一覧。年齢に干支・九星と、厄年・還暦などの節目が並ぶ" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #3f5f3a">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-seal" aria-hidden="true">参</span><span class="pop-tab">年の詳細</span></div>
+          <h3>その年の<wbr>六曜と月齢</h3>
+          <p>行をタップすると<wbr>その年のカレンダー。<wbr>大安や満月が<wbr>ひと目で分かり、<wbr>年ごとに<wbr>メモも残せます</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/yeardetail.webp" width="640" height="1391" alt="1963年の詳細。干支・九星とメモ欄、六曜と月の満ち欠けのカレンダー" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene" style="--tone: #5b4476">
+        <div class="pop-scene-text">
+          <div class="pop-meta"><span class="pop-seal" aria-hidden="true">肆</span><span class="pop-tab">名簿</span></div>
+          <h3>家族の誕生日と<wbr>記念日も</h3>
+          <p>名簿から選ぶと、<wbr>その人の年齢や<wbr>結婚記念日の<wbr>何周年かを<wbr>一覧に表示します</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/roster.webp" width="640" height="1391" alt="名簿のシート。家族の誕生日と結婚記念日" loading="lazy"></div><div class="pop-panel pop-sheet"><img src="images/roster-sheet.webp" width="600" height="612" alt="" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>こんなこともできます</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏯</span><strong>江戸期からの元号</strong><small>慶長・元禄も<wbr>正しく表示</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧭</span><strong>どこからでも移動</strong><small>年齢・西暦・元号年で。<wbr>昭和100年も換算</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎎</span><strong>満年齢と数え年</strong><small>長寿祝い・厄年も<wbr>数え方に合わせて</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎒</span><strong>入学・卒業の年</strong><small>学齢を<wbr>一覧に添えて</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🌏</span><strong>英語表示</strong><small>暦は日本語のまま、<wbr>読みと解説付き</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💾</span><strong>書き出しと復元</strong><small>メモと名簿を<wbr>1つのファイルに</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>すべての機能を見る<span class="pop-count">32</span></summary>
+    <div class="feature-grid">
+      <div class="feature-item">西暦・和暦・干支・年齢を1行で引ける<small>当年を中央にして起動する</small></div>
+      <div class="feature-item">江戸期からの元号に対応<small>元号データは OS の和暦カレンダーに委ねているため、慶長・元禄・寛政なども正しく表示される</small></div>
+      <div class="feature-item">改元があった年は2つの元号を併記<small>例：慶応4年／明治元年。元年は「元年」と表記する</small></div>
+      <div class="feature-item">年齢の数え方を選べる<small>満年齢／数え年。長寿祝いや厄年の判定も選んだ数え方に合わせる</small></div>
+      <div class="feature-item">誕生日前後の年齢が分かる<small>当年には、その年の誕生日で迎える年齢と今日時点の満年齢を分かりやすく案内する（1.1.0）</small></div>
+      <div class="feature-item">マイナスの年齢も表示する<small>基準の生年より前の年は「-2歳」のように表示し、色を落として区別する</small></div>
+      <div class="feature-item">年齢を指定して生年へ移動できる<small>専用テンキーで年齢を入力。符号ボタンでマイナス年齢も指定できる（-150〜150）</small></div>
+      <div class="feature-item">西暦・元号年を指定して移動できる<small>「令和 8」のように元号と年を入力。ドロップダウンには年齢・西暦・各元号が並ぶ</small></div>
+      <div class="feature-item">実在しない元号年も換算する<small>昭和100年 → 2025年、令和-20年 → 1998年。移動前に換算後の西暦を表示する</small></div>
+      <div class="feature-item">移動先の行に目印が付く<small>移動して着地した行を明示。生年の目印とは色を変えている</small></div>
+      <div class="feature-item">年ごとにメモを残せる<small>1年につき最大400文字。入力は自動保存され、空にすると削除される</small></div>
+      <div class="feature-item">自分と名簿の一人ひとりに別々のメモを残せる<small>同じ年でも人ごとに違う覚え書きを残せる（1.2.0）</small></div>
+      <div class="feature-item">メモを「自分」のときだけ表示できる<small>生まれ年や名簿の一覧ではメモが隠れるので、画面を人に見せるときに使える</small></div>
+      <div class="feature-item">すべてのメモと名簿を書き出して復元できる<small>1つのファイルに保存し、機種変更のときなどに読み込んで元に戻せる（1.2.0）</small></div>
+      <div class="feature-item">一覧の見出しで並び順を変えられる<small>見出しをタップすると新しい順と古い順が入れ替わる。矢印の塗りつぶしで初期の並びかどうかが分かる（1.2.0）</small></div>
+      <div class="feature-item">その年のカレンダーを表示<small>月送り、左右スワイプ、月のプルダウン選択に対応。改元日には区切りと元号を示す。週の始まりの曜日は端末の設定に合わせる（1.2.1）</small></div>
+      <div class="feature-item">カレンダーで今日と誕生日・記念日が分かる<small>今日の日付は色付きの丸で示す。「自分」と名簿から開いたときは、誕生日や記念日のマスを桃色の枠で囲む。2月29日は閏年でない年は2月28日に示す（1.2.3）</small></div>
+      <div class="feature-item">カレンダーに六曜と月の満ち欠けを表示<small>大安・仏滅などの六曜と、輝面率（月の光っている割合）を示す。その日の正午の値で、満月は一般的なカレンダーと同じ日。大安は赤、満月は黄色で示すので日取りを選びやすい（1.2.2）</small></div>
+      <div class="feature-item">漢字をタップすると解説が開く<small>年詳細画面の元号・干支・六曜・九星・厄年・賀寿をタップすると、読みと意味、由来の解説を表示する（1.1.0）</small></div>
+      <div class="feature-item">干支を表示できる<small>絵文字＋漢字。詳細では十干十二支と読みかなまで出る（例：丙午／ひのえうま）</small></div>
+      <div class="feature-item">九星気学の本命星を表示できる<small>立春区切りで判定。一白水星〜九紫火星</small></div>
+      <div class="feature-item">入学・卒業の年を表示できる<small>小学校入学から大学卒業までの節目</small></div>
+      <div class="feature-item">長寿祝いを表示できる<small>還暦・古希・喜寿・傘寿・米寿・卒寿・白寿・百寿・大還暦など</small></div>
+      <div class="feature-item">厄年を表示できる<small>前厄・本厄・後厄。男性42歳・女性33歳の大厄も示す。性別が未指定のときは表示しない</small></div>
+      <div class="feature-item">名簿を登録できる<small>家族・親戚・友人の名前と生年月日を登録。長押しドラッグで好きな順に並べ替えられる</small></div>
+      <div class="feature-item">記念日を登録して周年を確認できる<small>結婚記念日や創立記念日などを登録すると、登録年を0周年として年ごとの周年を一覧表示する（1.1.0）</small></div>
+      <div class="feature-item">初心者モード（操作ヒント付き）<small>設定で「初心者」「達人」を切り替え。初心者モードでは各画面に使い方の説明が出る。達人モードは行を詰めて情報量を増やす</small></div>
+      <div class="feature-item">外観モードを選択できる<small>自動・ライト・ダーク。自動ではシステム設定に従う</small></div>
+      <div class="feature-item">iPhone の文字サイズ設定に合わせて表示する<small>文字サイズは iPhone の設定アプリで変える。以前に標準・大・特大を選んでいた場合は、アプリ内でも選び直せる（1.2.3）</small></div>
+      <div class="feature-item">狭い画面でも1行に収める<small>幅が足りないときは行全体を段階的に縮小して、折り返さずに表示する</small></div>
+      <div class="feature-item">横向き・iPad に対応<small>広い画面では列の間隔を広げる</small></div>
+      <div class="feature-item">設定が保存される<small>表示モード、文字サイズ、外観、生年月日、年齢の数え方、各表示項目、直前の移動指定を次回起動時も維持</small></div>
+    </div>
+    </details>
+  </section>
+  <!-- pop-front:end -->
 
   <div class="lead">
     <p>西暦・和暦（元号）・干支・年齢を1行にまとめた一覧アプリです。</p>
@@ -118,44 +218,6 @@
         <span class="spec-key">名簿</span>
         <span class="spec-val">名簿から誕生日を選ぶとその方の年齢を、記念日を選ぶと年ごとの周年を一覧に表示します。</span>
       </div>
-    </div>
-  </section>
-
-  <section class="content-section">
-    <h2>機能</h2>
-    <div class="feature-grid">
-      <div class="feature-item">西暦・和暦・干支・年齢を1行で引ける<small>当年を中央にして起動する</small></div>
-      <div class="feature-item">江戸期からの元号に対応<small>元号データは OS の和暦カレンダーに委ねているため、慶長・元禄・寛政なども正しく表示される</small></div>
-      <div class="feature-item">改元があった年は2つの元号を併記<small>例：慶応4年／明治元年。元年は「元年」と表記する</small></div>
-      <div class="feature-item">年齢の数え方を選べる<small>満年齢／数え年。長寿祝いや厄年の判定も選んだ数え方に合わせる</small></div>
-      <div class="feature-item">誕生日前後の年齢が分かる<small>当年には、その年の誕生日で迎える年齢と今日時点の満年齢を分かりやすく案内する（1.1.0）</small></div>
-      <div class="feature-item">マイナスの年齢も表示する<small>基準の生年より前の年は「-2歳」のように表示し、色を落として区別する</small></div>
-      <div class="feature-item">年齢を指定して生年へ移動できる<small>専用テンキーで年齢を入力。符号ボタンでマイナス年齢も指定できる（-150〜150）</small></div>
-      <div class="feature-item">西暦・元号年を指定して移動できる<small>「令和 8」のように元号と年を入力。ドロップダウンには年齢・西暦・各元号が並ぶ</small></div>
-      <div class="feature-item">実在しない元号年も換算する<small>昭和100年 → 2025年、令和-20年 → 1998年。移動前に換算後の西暦を表示する</small></div>
-      <div class="feature-item">移動先の行に目印が付く<small>移動して着地した行を明示。生年の目印とは色を変えている</small></div>
-      <div class="feature-item">年ごとにメモを残せる<small>1年につき最大400文字。入力は自動保存され、空にすると削除される</small></div>
-      <div class="feature-item">自分と名簿の一人ひとりに別々のメモを残せる<small>同じ年でも人ごとに違う覚え書きを残せる（1.2.0）</small></div>
-      <div class="feature-item">メモを「自分」のときだけ表示できる<small>生まれ年や名簿の一覧ではメモが隠れるので、画面を人に見せるときに使える</small></div>
-      <div class="feature-item">すべてのメモと名簿を書き出して復元できる<small>1つのファイルに保存し、機種変更のときなどに読み込んで元に戻せる（1.2.0）</small></div>
-      <div class="feature-item">一覧の見出しで並び順を変えられる<small>見出しをタップすると新しい順と古い順が入れ替わる。矢印の塗りつぶしで初期の並びかどうかが分かる（1.2.0）</small></div>
-      <div class="feature-item">その年のカレンダーを表示<small>月送り、左右スワイプ、月のプルダウン選択に対応。改元日には区切りと元号を示す。週の始まりの曜日は端末の設定に合わせる（1.2.1）</small></div>
-      <div class="feature-item">カレンダーで今日と誕生日・記念日が分かる<small>今日の日付は色付きの丸で示す。「自分」と名簿から開いたときは、誕生日や記念日のマスを桃色の枠で囲む。2月29日は閏年でない年は2月28日に示す（1.2.3）</small></div>
-      <div class="feature-item">カレンダーに六曜と月の満ち欠けを表示<small>大安・仏滅などの六曜と、輝面率（月の光っている割合）を示す。その日の正午の値で、満月は一般的なカレンダーと同じ日。大安は赤、満月は黄色で示すので日取りを選びやすい（1.2.2）</small></div>
-      <div class="feature-item">漢字をタップすると解説が開く<small>年詳細画面の元号・干支・六曜・九星・厄年・賀寿をタップすると、読みと意味、由来の解説を表示する（1.1.0）</small></div>
-      <div class="feature-item">干支を表示できる<small>絵文字＋漢字。詳細では十干十二支と読みかなまで出る（例：丙午／ひのえうま）</small></div>
-      <div class="feature-item">九星気学の本命星を表示できる<small>立春区切りで判定。一白水星〜九紫火星</small></div>
-      <div class="feature-item">入学・卒業の年を表示できる<small>小学校入学から大学卒業までの節目</small></div>
-      <div class="feature-item">長寿祝いを表示できる<small>還暦・古希・喜寿・傘寿・米寿・卒寿・白寿・百寿・大還暦など</small></div>
-      <div class="feature-item">厄年を表示できる<small>前厄・本厄・後厄。男性42歳・女性33歳の大厄も示す。性別が未指定のときは表示しない</small></div>
-      <div class="feature-item">名簿を登録できる<small>家族・親戚・友人の名前と生年月日を登録。長押しドラッグで好きな順に並べ替えられる</small></div>
-      <div class="feature-item">記念日を登録して周年を確認できる<small>結婚記念日や創立記念日などを登録すると、登録年を0周年として年ごとの周年を一覧表示する（1.1.0）</small></div>
-      <div class="feature-item">初心者モード（操作ヒント付き）<small>設定で「初心者」「達人」を切り替え。初心者モードでは各画面に使い方の説明が出る。達人モードは行を詰めて情報量を増やす</small></div>
-      <div class="feature-item">外観モードを選択できる<small>自動・ライト・ダーク。自動ではシステム設定に従う</small></div>
-      <div class="feature-item">iPhone の文字サイズ設定に合わせて表示する<small>文字サイズは iPhone の設定アプリで変える。以前に標準・大・特大を選んでいた場合は、アプリ内でも選び直せる（1.2.3）</small></div>
-      <div class="feature-item">狭い画面でも1行に収める<small>幅が足りないときは行全体を段階的に縮小して、折り返さずに表示する</small></div>
-      <div class="feature-item">横向き・iPad に対応<small>広い画面では列の間隔を広げる</small></div>
-      <div class="feature-item">設定が保存される<small>表示モード、文字サイズ、外観、生年月日、年齢の数え方、各表示項目、直前の移動指定を次回起動時も維持</small></div>
     </div>
   </section>
 

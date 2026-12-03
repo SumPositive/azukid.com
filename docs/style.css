@@ -2506,3 +2506,121 @@ p:last-child { margin-bottom: 0; }
   .pop-leather .pop-scene-view { flex: none; align-self: auto; width: 100%; height: 300px; }
   .pop-leather .pop-scene-view .pop-phone { top: 8px; }
 }
+
+/* ── 年輪と和紙（和暦年齢メモ）。<main class="page pop-nenrin"> のページだけ見た目を変える ──
+   アイコンと同じ斜めグラデの地に金の年輪と和紙の繊維、朱の落款に漢数字、明朝の見出し。
+   App Store の合成画像（AgeMemo の compose.swift）と同じ作り。地が濃いのでダーク表示でも同じ */
+.pop-nenrin {
+  --gold: linear-gradient(180deg, #fff6d8 0%, #f6dfa2 35%, #e8c87e 65%, #c9a04a 100%);
+  --washi: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='.1 .6' numOctaves='2' seed='9' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 .96  0 0 0 0 .88  0 0 0 3.2 -2.3'/></filter><rect width='100%' height='100%' filter='url(%23f)'/></svg>");
+  --cream: #fbf3e4;
+  --cream-2: #f3e6d0;
+  --mincho: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
+}
+.pop-nenrin .pop-hero,
+.pop-nenrin .pop-scene {
+  --tone: #9c4842;
+  position: relative;
+  color: var(--cream);
+  background:
+    var(--washi) 0 0 / 300px 300px,
+    linear-gradient(160deg,
+      color-mix(in srgb, var(--tone) 78%, #fff 22%) 0%,
+      var(--tone) 45%,
+      color-mix(in srgb, var(--tone) 55%, #000 45%) 100%);
+}
+/* 金の年輪（アイコンと同じ3本。内側ほど薄い）。端末の後ろに広がる */
+.pop-nenrin .pop-scene::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 78%,
+    transparent 0 168px,
+    rgba(207,174,104,.18) 168px 171px, transparent 171px 208px,
+    rgba(207,174,104,.30) 208px 211px, transparent 211px 248px,
+    rgba(207,174,104,.44) 248px 251px, transparent 251px);
+  pointer-events: none;
+}
+.pop-nenrin .pop-scene-text,
+.pop-nenrin .pop-scene-view { position: relative; z-index: 1; }
+.pop-nenrin .pop-hero h1 { color: var(--cream); }
+.pop-nenrin .pop-catch,
+.pop-nenrin .pop-scene h3 {
+  font-family: var(--mincho);
+  font-weight: 600;
+  background: var(--gold);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,.45));
+}
+.pop-nenrin .pop-catch { text-wrap: balance; }
+.pop-nenrin .pop-sub { color: var(--cream-2); }
+.pop-nenrin .pop-store {
+  background: var(--gold);
+  color: #5a2522;
+  box-shadow: inset 0 1px 0 rgba(255,250,225,.8), 0 6px 16px rgba(0,0,0,.35);
+}
+.pop-nenrin .pop-store:focus-visible { outline-color: #f6dfa2; }
+.pop-nenrin .pop-rings i { border: 4px solid rgba(224,197,138,.5); }
+.pop-nenrin .pop-phone { box-shadow: 0 0 0 2px #cfae68, 0 14px 34px rgba(0,0,0,.45); }
+
+/* 場面: 朱の落款に漢数字、その横に画面名 */
+.pop-nenrin .pop-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0;
+  border: 0;
+  color: #f6dfa2;
+}
+.pop-seal {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  background: #c4382c;
+  color: #fff4e8;
+  font: 600 1.5rem/1 "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
+  box-shadow: inset 0 0 0 2px #c4382c, inset 0 0 0 3.5px rgba(255,244,232,.85), 0 3px 8px rgba(0,0,0,.35);
+  transform: rotate(-4deg);
+}
+.pop-nenrin .pop-tab {
+  margin: 0;
+  padding: 0 0 2px;
+  border-radius: 0;
+  background: none;
+  color: #f6dfa2;
+  font-family: var(--mincho);
+  font-size: .9375rem;
+  letter-spacing: .08em;
+  border-bottom: 2px solid rgba(232,200,126,.7);
+}
+.pop-nenrin .pop-scene h3 { font-size: 1.5rem; margin-top: 4px; word-break: keep-all; overflow-wrap: anywhere; }
+.pop-nenrin .pop-scene p { color: var(--cream-2); text-shadow: 0 1px 4px rgba(0,0,0,.4); }
+.pop-nenrin .pop-scene-view .pop-phone { border-color: #1d1d1f; }
+
+/* ほかの機能: 生成りの和紙の札 */
+.pop-nenrin .pop-more-item {
+  background:
+    radial-gradient(rgba(150,120,80,.10) 1px, transparent 1.5px) 0 0 / 7px 5px,
+    #faf5eb;
+  color: #2a211c;
+  border-top: 3px solid #9c4842;
+  border-radius: 6px;
+}
+.pop-nenrin .pop-more-item small { color: #6b5c50; }
+.pop-nenrin .pop-more-item strong { font-family: var(--mincho); }
+/* 名簿シートの切り抜き（画面の下半分にあり端末だけでは隠れる）を端末の手前に重ねる。外側は透明 */
+.pop-nenrin .pop-sheet {
+  top: 58px;
+  width: 260px;
+  margin-left: -130px;
+  overflow: visible;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  filter: drop-shadow(0 0 1.5px rgba(207,174,104,.9)) drop-shadow(0 10px 22px rgba(0,0,0,.45));
+}
+.pop-nenrin .pop-sheet img { border-radius: 0 0 18px 18px; }
