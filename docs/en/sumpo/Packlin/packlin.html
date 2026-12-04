@@ -20,7 +20,7 @@
   <meta property="og:title" content="Packlin User Guide">
   <meta property="og:description" content="How to use Packlin for item lists, packing preparation, sharing, backup, and AI-assisted pack suggestions.">
   <meta property="og:url" content="https://azukid.com/en/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261203">
+  <link rel="stylesheet" href="../../../style.css?v=20261203b">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -34,7 +34,7 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page pop-packlin">
 
   <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は tools/packlin_shots.py で fastlane screenshots から作る） -->
   <section class="pop-hero pop-hero-packlin">
@@ -324,6 +324,10 @@
         <span class="spec-val">When restoring a backup, packs with matching IDs are overwritten. For single-pack imports, packs with the same name are overwritten. Non-matching packs are added as new.</span>
       </div>
       <div class="spec-row">
+        <span class="spec-key">Order</span>
+        <span class="spec-val">A backup is restored in the order it was exported, regardless of the "Add position" setting (3.5.1).</span>
+      </div>
+      <div class="spec-row">
         <span class="spec-key">File detection</span>
         <span class="spec-val">The app detects whether a file is a single pack or a backup by reading the JSON content, not the file extension.</span>
       </div>
@@ -599,6 +603,7 @@
           <tr><td>3.3.1</td><td>2026/6/9</td><td>Reworked ad placement in lists, minor display tweaks and stability improvements</td></tr>
           <tr><td>3.4.0</td><td>2026/7/14</td><td>Pack publishing, iCloud backup of AI tickets and publishing ID, refreshed app icon</td></tr>
           <tr><td>3.5.0</td><td>2026/11/2</td><td>Xcode 27.1, iOS 27, Tags (sort and filter by tag), ascending/descending order and total weight in Item browse, Bulk edit, stepper/dial switch, calculator on the keypad, share links for public packs, 8 languages, AI tickets no longer sold</td></tr>
+          <tr><td>3.5.1</td><td>2026/12/4</td><td>Xcode 27.2, iOS 27, fixed restored backups reversing the pack order, and the app now tells you when data from an earlier version can’t be moved and tries again at the next launch</td></tr>
         </tbody>
       </table>
     </div>

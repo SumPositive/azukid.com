@@ -2624,3 +2624,186 @@ p:last-child { margin-bottom: 0; }
   filter: drop-shadow(0 0 1.5px rgba(207,174,104,.9)) drop-shadow(0 10px 22px rgba(0,0,0,.45));
 }
 .pop-nenrin .pop-sheet img { border-radius: 0 0 18px 18px; }
+
+/* ── 荷札と持ち物（モチメモ）。<main class="page pop-packlin"> のページだけ見た目を変える ──
+   アイコンと同じ小豆の斜めグラデの地に、ひもで吊るした生成りの荷札（場面の言葉）。
+   端末はアイコンのバッグと同じく右へ 3.5° 傾け、オレンジの四角と青い＋が点線をたどって集まる。
+   荷札の穴の補強リングと下の帯が場面の色。App Store の合成画像（Packlin の compose.swift）と同じ作り。
+   地が濃いのでダーク表示でも同じ。番号とチェックは CSS で付けるので HTML は前段のまま */
+.pop-packlin {
+  --azuki: linear-gradient(160deg, #bd5f57 0%, #9c4842 50%, #6f2e2c 100%);
+  --dots-bg: radial-gradient(rgba(255,235,215,.08) 1.4px, transparent 1.9px) 0 0 / 16px 16px;
+  --tag: linear-gradient(180deg, #fffaf1, #f8eedd);
+  --tag-ink: #2a211c;
+  --tag-ink-2: #6b5040;
+  --twine: #e7cfa6;
+  --check: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23ee8022'/><path d='M28 52 L44 67 L73 36' fill='none' stroke='white' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  --plus: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='%2374c6ff'/><stop offset='1' stop-color='%2354b3f5'/></linearGradient></defs><circle cx='50' cy='50' r='50' fill='url(%23g)'/><path d='M50 29 V71 M29 50 H71' stroke='%23f8f8f8' stroke-width='12' stroke-linecap='round'/></svg>");
+  --square: linear-gradient(#f6ab48, #ee8022);
+}
+.pop-packlin .pop-hero,
+.pop-packlin .pop-scene { background: var(--dots-bg), var(--azuki); }
+.pop-packlin .pop-store { color: #8a3d38; }
+.pop-packlin .pop-rings i { border: 3px dashed rgba(243,210,189,.55); }
+.pop-packlin .pop-phone { box-shadow: 0 0 0 2px #f6e9d6, 0 14px 34px rgba(30,5,5,.5); }
+/* ヒーローの舞台にも持ち物を浮かべる */
+.pop-packlin .pop-stage::before,
+.pop-packlin .pop-stage::after {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  width: 9%;
+  aspect-ratio: 1;
+  box-shadow: 0 8px 18px rgba(40,10,8,.4);
+}
+.pop-packlin .pop-stage::before { left: 2%; top: 1%; border-radius: 26%; background: var(--square); transform: rotate(-9deg); }
+.pop-packlin .pop-stage::after  { right: 2%; top: 0; border-radius: 50%; background: var(--plus) center / 100%; box-shadow: 0 8px 18px rgba(40,10,8,.4); }
+
+/* 場面: 上からひもで吊るした荷札、その下に傾いた端末 */
+.pop-packlin .pop-scenes { counter-reset: pop-scene; }
+.pop-packlin .pop-scene {
+  position: relative;
+  counter-increment: pop-scene;
+  padding-top: 34px;
+}
+/* ひも */
+.pop-packlin .pop-scene::before {
+  content: "";
+  position: absolute;
+  left: calc(50% - 30px);
+  top: -6px;
+  width: 30px;
+  height: 64px;
+  border-right: 3px solid var(--twine);
+  border-radius: 0 0 40px 0;
+  transform: skewX(18deg);
+  z-index: 2;
+}
+.pop-packlin .pop-scene:nth-child(even)::before { left: 50%; border-right: 0; border-left: 3px solid var(--twine); border-radius: 0 0 0 40px; transform: skewX(-18deg); }
+.pop-packlin .pop-scene-text {
+  position: relative;
+  margin: 0 18px;
+  padding: 48px 20px 30px;
+  text-align: center;
+  color: var(--tag-ink);
+  background:
+    radial-gradient(rgba(120,80,40,.06) 1px, transparent 1.6px) 0 0 / 9px 7px,
+    var(--tag);
+  clip-path: polygon(34px 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%, 0 34px);
+  transform: rotate(-1.4deg);
+  transform-origin: 50% 0;
+}
+.pop-packlin .pop-scene:nth-child(even) .pop-scene-text { transform: rotate(1.4deg); }
+/* 穴と補強リング（場面の色） */
+.pop-packlin .pop-scene-text::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 12px;
+  width: 18px;
+  height: 18px;
+  margin-left: -9px;
+  border-radius: 50%;
+  background: #8a3d38;
+  box-shadow: 0 0 0 4px var(--tone), inset 0 1px 3px rgba(0,0,0,.45);
+}
+/* 下の帯とミシン目 */
+.pop-packlin .pop-scene-text::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 16px;
+  border-top: 2px dashed rgba(120,80,50,.3);
+  background: linear-gradient(transparent 6px, var(--tone) 6px);
+}
+.pop-packlin .pop-tab::before {
+  content: counter(pop-scene, decimal-leading-zero);
+  margin-right: .45em;
+  font-weight: 800;
+  opacity: .78;
+}
+.pop-packlin .pop-scene h3 { color: var(--tag-ink); }
+.pop-packlin .pop-scene h3::before {
+  content: "";
+  display: inline-block;
+  width: .8em;
+  height: .8em;
+  margin-right: .25em;
+  vertical-align: -.07em;
+  background: var(--check) center / 100%;
+}
+.pop-packlin .pop-scene p { color: var(--tag-ink-2); }
+/* 端末のまわりの持ち物と点線（偶数の場面は左右を入れ替える） */
+.pop-packlin .pop-scene-view {
+  height: 350px;
+  margin-top: 14px;
+  --sx: 1;
+}
+.pop-packlin .pop-scene:nth-child(even) .pop-scene-view { --sx: -1; }
+.pop-packlin .pop-scene-view .pop-phone { top: 58px; transform: rotate(calc(3.5deg * var(--sx))); transform-origin: 50% 0; }
+.pop-packlin .pop-scene:hover .pop-phone { transform: rotate(calc(3.5deg * var(--sx))) translateY(-6px); }
+.pop-packlin .pop-scene-view .pop-panel { top: 92px; box-shadow: 0 0 0 3px var(--tone), 0 10px 26px rgba(0,0,0,.4); }
+.pop-packlin .pop-scene-view::before,
+.pop-packlin .pop-scene-view::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  z-index: 3;
+  width: 40px;
+  height: 40px;
+  box-shadow: 0 6px 14px rgba(40,10,8,.42);
+}
+/* 左右の持ち物から端末の縁へ、点3つ（端末側ほど大きい） */
+.pop-packlin .pop-scene-view {
+  background:
+    radial-gradient(circle at 74px 26px, #f3d2bd 2.6px, transparent 3.2px),
+    radial-gradient(circle at 94px 36px, #f3d2bd 3.4px, transparent 4px),
+    radial-gradient(circle at 116px 46px, #f3d2bd 4.2px, transparent 4.8px),
+    radial-gradient(circle at calc(100% - 74px) 26px, #f3d2bd 2.6px, transparent 3.2px),
+    radial-gradient(circle at calc(100% - 94px) 36px, #f3d2bd 3.4px, transparent 4px),
+    radial-gradient(circle at calc(100% - 116px) 46px, #f3d2bd 4.2px, transparent 4.8px);
+}
+/* 左: オレンジの四角、右: 青い＋ */
+.pop-packlin .pop-scene-view::before {
+  left: 22px;
+  border-radius: 26%;
+  background: var(--square);
+  transform: rotate(calc(-9deg * var(--sx)));
+}
+.pop-packlin .pop-scene-view::after {
+  right: 22px;
+  border-radius: 50%;
+  background: var(--plus) center / 100%;
+}
+.pop-packlin .pop-scene:nth-child(even) .pop-scene-view::before { left: auto; right: 22px; }
+.pop-packlin .pop-scene:nth-child(even) .pop-scene-view::after  { right: auto; left: 22px; }
+
+/* ほかの機能: 小さな荷札 */
+.pop-packlin .pop-more-item {
+  position: relative;
+  padding-top: 30px;
+  color: var(--tag-ink);
+  background:
+    radial-gradient(rgba(120,80,40,.06) 1px, transparent 1.6px) 0 0 / 9px 7px,
+    var(--tag);
+  border-bottom: 6px solid #9c4842;
+  clip-path: polygon(18px 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%, 0 18px);
+  border-radius: 0;
+  box-shadow: none;
+}
+.pop-packlin .pop-more-item::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 9px;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  border-radius: 50%;
+  background: #8a3d38;
+  box-shadow: 0 0 0 3px #ee8022;
+}
+.pop-packlin .pop-more-item small { color: var(--tag-ink-2); }
+.pop-packlin .pop-more { filter: drop-shadow(0 4px 10px rgba(70,30,20,.18)); }

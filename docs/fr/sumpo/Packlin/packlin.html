@@ -20,12 +20,12 @@
   <meta property="og:title" content="Guide d’utilisation de Packlin">
   <meta property="og:description" content="Guide de Packlin : listes d’affaires, préparation, partage, sauvegarde, packs publics et suggestions IA.">
   <meta property="og:url" content="https://azukid.com/fr/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261203">
+  <link rel="stylesheet" href="../../../style.css?v=20261203b">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
 <header class="site-header"><div class="site-header-inner"><a class="header-back" href="../../index.html">Accueil</a><span class="header-sep">/</span><span class="site-logo">Packlin</span><button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode"></button></div></header>
-<main class="page">
+<main class="page pop-packlin">
   <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は tools/packlin_shots.py で fastlane screenshots から作る） -->
   <section class="pop-hero pop-hero-packlin">
     <div class="pop-hero-text">
@@ -119,7 +119,8 @@
   <section class="content-section"><h2>Saisie des quantités</h2><div class="callout">Le poids par élément, le stock et la quantité requise se règlent avec les boutons ± (par défaut) ou la molette ; le bouton de bascule se trouve en haut à droite de la section des quantités du détail de l’élément. Touchez un nombre pour le saisir sur un pavé numérique avec calculatrice (÷ × − ＋). Le style et la sensibilité de la molette sont réglables.</div></section>
   <section class="content-section"><h2>Partage, sauvegarde et import</h2><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Un pack peut être exporté en fichier <code>.packlin</code> et partagé via AirDrop, e-mail ou d’autres apps.</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Tous les packs peuvent être sauvegardés dans un fichier puis restaurés plus tard.</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Lors de l’import d’une sauvegarde, les packs correspondants sont écrasés et les nouveaux sont ajoutés.</span></div></div></section>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Lors de l’import d’une sauvegarde, les packs correspondants sont écrasés et les nouveaux sont ajoutés.</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Une sauvegarde est restaurée dans l’ordre de l’exportation, quelle que soit la position d’ajout (3.5.1).</span></div></div></section>
   <section class="content-section"><h2>Packs publics</h2><div class="callout">Vous pouvez publier vos packs dans le cloud. Les packs publiés sont visibles et importables par d’autres utilisateurs. Retirez les informations personnelles avant publication. Ouvrez un pack dans la liste des packs publics et touchez « Copier » dans « Lien du pack public ». Collez le lien dans un e-mail ou une publication ; la personne qui le touche peut importer le pack dans Packlin.</div></section>
   <section class="content-section"><h2>Sauvegarde iCloud</h2><div class="callout">Les tickets IA et l’ID de publication sont sauvegardés dans iCloud. Lors d’un changement d’appareil, les tickets et l’état publié peuvent être restaurés sans compte ni données personnelles.</div></section>
   <section class="content-section"><h2>Génération IA (Chappy)<small style="font-size:0.65em; font-weight:normal; margin-left:8px;">Optionnel</small></h2><div class="callout">Décrivez destination, durée, objectif ou changements. Chappy propose un nouveau pack ou révise un pack existant. Les tickets IA ne sont plus vendus depuis la 3.5.0. Chappy n’apparaît que s’il vous reste des tickets (1 ticket par demande). Nous étudions un nouveau service d’IA.</div></section>
@@ -142,7 +143,8 @@
           <tr><td>3.3.0</td><td>2026/5/24</td><td>Choix de la taille du texte et « Déplacer plusieurs »</td></tr>
           <tr><td>3.3.1</td><td>2026/6/9</td><td>Amélioration de l’intégrité des données, de la robustesse et de la stabilité</td></tr>
           <tr><td>3.4.0</td><td>2026/7/14</td><td>Publication de packs, sauvegarde iCloud des tickets IA et de l’ID de publication, nouvelle icône d’app</td></tr>
-          <tr><td>3.5.0</td><td>2026/11/2</td><td>Xcode 27.1, iOS 27, Tags (classer et filtrer), ordre croissant/décroissant et poids total, Modifier plusieurs, boutons ±/molette, calculatrice sur le pavé numérique, liens de partage des packs publics, 8 langues, fin de la vente des tickets IA</td></tr></tbody></table></div></section>
+          <tr><td>3.5.0</td><td>2026/11/2</td><td>Xcode 27.1, iOS 27, Tags (classer et filtrer), ordre croissant/décroissant et poids total, Modifier plusieurs, boutons ±/molette, calculatrice sur le pavé numérique, liens de partage des packs publics, 8 langues, fin de la vente des tickets IA</td></tr>
+          <tr><td>3.5.1</td><td>2026/12/4</td><td>Xcode 27.2, iOS 27, correction de l’ordre inversé des packs à la restauration d’une sauvegarde, avertissement et nouvel essai au lancement suivant si les données d’une version précédente n’ont pas pu être reprises</td></tr></tbody></table></div></section>
 </main>
 <script src="../../../theme.js?v=20260928"></script>
 </body>
