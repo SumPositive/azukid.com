@@ -104,16 +104,20 @@
       <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📤</span><strong>共有とバックアップ</strong><small>.packlin ファイルで<wbr>AirDrop やメールへ</small></div>
     </div>
     <details class="pop-all">
-      <summary>すべての機能を見る<span class="pop-count">15</span></summary>
+      <summary>すべての機能を見る<span class="pop-count">19</span></summary>
     <div class="feature-grid">
       <div class="feature-item">アイテムごとにチェックできる<small>全体の完了状況もひと目で確認</small></div>
       <div class="feature-item">タグで分類できる<small>1 つのアイテムに複数のタグ。タグ式とグループ式をパックごとに選べる</small></div>
-      <div class="feature-item">必要数と在庫数を記録できる</div>
+      <div class="feature-item">必要数と用意数を記録できる<small>用意数の呼び方は、在庫数・準備数・所持数にも変えられる</small></div>
+      <div class="feature-item">続けて追加できる<small>名称を入れて改行すると、すぐ次の新しいアイテムへ</small></div>
+      <div class="feature-item">名前の候補が出る<small>ほかのパックで使った名称から。個重量・必要数・タグも引き継ぐ</small></div>
+      <div class="feature-item">未チェック・不足だけを表示できる<small>出発前に、残りだけを確かめる</small></div>
+      <div class="feature-item">進み具合をバーで表示<small>パックとグループの行に</small></div>
       <div class="feature-item">アイテムの重量を登録できる<small>単位：g。パック全体の総重量を表示</small></div>
       <div class="feature-item">ドラッグ＆ドロップで並べ替えできる</div>
       <div class="feature-item">アイテムを移動・複製できる<small>他のグループやパックへ。アイテム一覧から「まとめて移動」も可能</small></div>
       <div class="feature-item">グループを移動・複製できる<small>他のパックへ</small></div>
-      <div class="feature-item">パック内の全アイテムを縦覧・検索できる<small>タグで絞り込み。未✔︎順・不足個数・不足重量・在庫重量で並べ替え（昇順・降順）</small></div>
+      <div class="feature-item">パック内の全アイテムを縦覧・検索できる<small>タグで絞り込み。未✔︎順・不足個数・不足重量・用意重量で並べ替え（昇順・降順）</small></div>
       <div class="feature-item">まとめて操作できる<small>タグ式で、タグの付け外し・他のパックへコピー・削除をまとめて</small></div>
       <div class="feature-item">Undo：最大 10 回前の状態に戻せる</div>
       <div class="feature-item">Redo：最大 10 回 Undo 前の状態に進める</div>
@@ -200,15 +204,15 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">不足個数</span>
-        <span class="spec-val">在庫数が必要数に届いていないアイテムを不足量の多い順に表示します。</span>
+        <span class="spec-val">用意数が必要数に届いていないアイテムを不足量の多い順に表示します。</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">不足重量</span>
         <span class="spec-val">不足分の重量（不足個数 × 単重）が大きい順に表示します。</span>
       </div>
       <div class="spec-row">
-        <span class="spec-key">在庫重量</span>
-        <span class="spec-val">現在の在庫重量（在庫数 × 単重）が大きい順に表示します。重量オーバー時の見直しに役立ちます。</span>
+        <span class="spec-key">用意重量</span>
+        <span class="spec-val">今の用意重量（用意数 × 単重）が大きい順に表示します。重量オーバー時の見直しに役立ちます。用意数の呼び方を変えると、ここの名前も変わります。</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">昇順・降順</span>
@@ -231,6 +235,10 @@
         <span class="spec-val">タグと、アイテムの名称・メモを対象に、入力に合わせて絞り込みます。</span>
       </div>
       <div class="spec-row">
+        <span class="spec-key">すべて・未チェック・不足</span>
+        <span class="spec-val">アイテム縦覧の検索欄の左にある丸いボタンを押すたびに、<strong>すべて表示</strong>・<strong>未チェックだけ</strong>・<strong>不足だけ</strong> と切り替わります。ボタンの ✔︎ ◎ ○ は一覧の行の記号と同じで、表示する記号だけが濃く出ます。未チェックだけは青、不足だけはオレンジで塗ります。不足は、未チェックで用意数が必要数に届いていないアイテムです（3.6.0）。</span>
+      </div>
+      <div class="spec-row">
         <span class="spec-key">合計重量（タグ式）</span>
         <span class="spec-val">一覧の末尾に、表示中のアイテムの合計重量を表示します。タグで絞り込むと、そのタグのアイテムの合計になります。</span>
       </div>
@@ -244,7 +252,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">数量パネル</span>
-        <span class="spec-val">行の重量・数量の部分をタップすると吹き出しが開き、その場で個重量・在庫数・必要数を変えられます。メモとタグも確認できます。</span>
+        <span class="spec-val">行の重量・数量の部分をタップすると吹き出しが開き、その場で個重量・用意数・必要数を変えられます。右上の <strong>充足にする</strong> で用意数を必要数にそろえ、届いているときは <strong>不足にする</strong> で 0 に戻します。メモとタグも確認できます。</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">追加（タグ式）</span>
@@ -258,8 +266,42 @@
   </section>
 
   <section class="content-section">
+    <h2>アイテムの追加と編集</h2>
+    <div class="spec-group">
+      <p class="spec-group-title">すばやく入力</p>
+      <div class="spec-row">
+        <span class="spec-key">続けて追加</span>
+        <span class="spec-val">アイテム詳細で名称を入れて改行すると、すぐ次の新しいアイテムに移ります。キーボードを出したまま、思いつくまま打ち込めます。名称が空のまま改行すると終わります（3.6.0）。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">名前の候補</span>
+        <span class="spec-val">名称の入力中に、ほかのパックで使ったアイテム名を候補に出します。選ぶと個重量・必要数・タグ（このパックにあるタグだけ）も引き継ぎ、そのまま続けて入力できます（3.6.0）。</span>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">新デザインの編集画面（3.6.0）</p>
+      <div class="spec-row">
+        <span class="spec-key">アイテム</span>
+        <span class="spec-val">名称・数量など中身を先に、操作を最後に並べます。「前へ」「次へ」は画面の下に固定します。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">チェックの行</span>
+        <span class="spec-val">左のボタンは今の状態を表し、押すとチェックが切り替わります。<strong>◎ 充足</strong>：用意数が必要数に届いている　<strong>○ 不足 あと N 個</strong>：まだ足りない　<strong>✔︎ チェック済み</strong>。右の <strong>充足にする</strong> で用意数を必要数にそろえ、<strong>不足にする</strong> で用意数を 0 にしてチェックも外します。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">パック・グループ</span>
+        <span class="spec-val">メモの下の <strong>全部チェックする</strong>・<strong>全部外す</strong> で、中のアイテムをまとめてチェックできます。進み具合のバーで、あと何個かが分かります。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">切り替え</span>
+        <span class="spec-val">設定の「編集画面のデザイン」で <strong>新デザイン V3.6</strong> と <strong>旧デザイン</strong> を選べます。新しく入れた方は新デザイン、以前からお使いの方は旧デザインで始まります。</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section">
     <h2>数量入力</h2>
-    <p style="margin-bottom:12px;">個重量・在庫数・必要数は、アイテム詳細の数量欄や、一覧の数量パネルで入力できます。</p>
+    <p style="margin-bottom:12px;">個重量・用意数・必要数は、アイテム詳細の数量欄や、一覧の数量パネルで入力できます。</p>
 
     <div class="spec-group">
       <p class="spec-group-title">入力方法</p>
@@ -428,7 +470,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">明細表示</span>
-        <span class="spec-val">一覧の各行に何を出すかを選びます。1 行目はどれも名称・重量・数量です。<strong>タグ・メモ付き</strong>：2 行目にタグ、3 行目にメモ　<strong>タグ付き</strong>：2 行目にタグ　<strong>ふつう</strong>：1 行目のみ　<strong>最小</strong>：1 行目のみで行間を詰める　<strong>極小</strong>：さらに詰める。タグやメモが空の行は表示しません。グループの行は、タグ・メモ付きのときだけメモを表示します。</span>
+        <span class="spec-val">一覧の各行に何を出すかを選びます。1 行目はどれも名称・重量・数量です。<strong>タグ・メモ付き</strong>：2 行目にタグ、3 行目にメモ　<strong>タグ付き</strong>：2 行目にタグ　<strong>ふつう</strong>：1 行目のみ　<strong>最小</strong>：1 行目のみで行間を詰める　<strong>極小</strong>：さらに詰める。タグやメモが空の行は表示しません。グループの行は、タグ・メモ付きのときだけメモを表示します。アイテム名は長くても省略せず、折り返して全部表示し、数量は名前の最後の行の右に並びます（3.6.0）。</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">文字サイズ</span>
@@ -441,6 +483,14 @@
       <div class="spec-row">
         <span class="spec-key">新規追加位置</span>
         <span class="spec-val">新しいアイテム・グループ・パックをリストの <strong>先頭</strong> または <strong>末尾</strong> に追加するか選べます。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">編集画面のデザイン</span>
+        <span class="spec-val">パック・グループ・アイテムの編集画面を <strong>新デザイン V3.6</strong> と <strong>旧デザイン</strong> から選びます（3.6.0）。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">手元の数の呼び方</span>
+        <span class="spec-val">手元にある数の呼び方を <strong>用意数</strong>（初期設定）・<strong>準備数</strong>・<strong>所持数</strong>・<strong>在庫数</strong> から選びます。一覧の見出しや並べ替えの名前も変わります（3.6.0）。</span>
       </div>
     </div>
 
@@ -457,14 +507,14 @@
     </div>
 
     <div class="spec-group">
-      <p class="spec-group-title">チェックと在庫の連動</p>
+      <p class="spec-group-title">チェックと用意数の連動</p>
       <div class="spec-row">
-        <span class="spec-key">チェック ON で在庫を満たす</span>
-        <span class="spec-val">チェックをオンにしたとき、在庫数を必要数まで自動で増やします。</span>
+        <span class="spec-key">チェック ON で用意数を必要数にする</span>
+        <span class="spec-val">チェックをオンにしたとき、用意数を必要数まで自動で増やします。</span>
       </div>
       <div class="spec-row">
-        <span class="spec-key">チェック OFF で在庫を 0 にする</span>
-        <span class="spec-val">チェックをオフにしたとき、在庫数を 0 にリセットします。</span>
+        <span class="spec-key">チェック OFF で用意数を 0 にする</span>
+        <span class="spec-val">チェックをオフにしたとき、用意数を 0 にリセットします。</span>
       </div>
     </div>
   </section>
@@ -542,7 +592,7 @@
         <span class="spec-val">999,999 g</span>
       </div>
       <div class="spec-row">
-        <span class="spec-key">在庫数</span>
+        <span class="spec-key">用意数</span>
         <span class="spec-val">999</span>
       </div>
       <div class="spec-row">
@@ -551,7 +601,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">名称</span>
-        <span class="spec-val">200 文字</span>
+        <span class="spec-val">50 文字</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">メモ</span>
@@ -604,6 +654,7 @@
           <tr><td>3.4.0</td><td>2026/7/14</td><td>パック公開機能、AI利用券・公開IDのiCloudバックアップ、アプリアイコン刷新</td></tr>
           <tr><td>3.5.0</td><td>2026/11/2</td><td>Xcode 27.1, iOS 27、タグ式（タグで分類・絞り込み）、アイテム縦覧の昇順・降順と合計重量、まとめて操作、ステッパ／ダイアル切り替え、テンキーの計算機能、公開パックの共有リンク、8 言語対応、AI 利用券の販売終了</td></tr>
           <tr><td>3.5.1</td><td>2026/12/4</td><td>Xcode 27.2, iOS 27、バックアップ復元でパックの並び順が逆になる不具合を修正、以前のバージョンのデータを移せなかったときに案内して次回起動時に再試行</td></tr>
+          <tr><td>3.6.0</td><td>準備中</td><td>Xcode 27.2, iOS 27、続けて追加、名前の候補、新しい編集画面（設定で旧デザインと切り替え）、充足にする／不足にする、全部チェック、行の進み具合バー、未チェック・不足だけの表示、在庫数の呼び方を選択（初期設定は用意数）、複製・削除の結果表示、アイテム名の全表示、名前は 50 文字まで</td></tr>
         </tbody>
       </table>
     </div>

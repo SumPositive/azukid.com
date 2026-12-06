@@ -104,16 +104,20 @@
       <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📤</span><strong>Share and back up</strong><small>Send .packlin files by AirDrop or mail</small></div>
     </div>
     <details class="pop-all">
-      <summary>See all features<span class="pop-count">15</span></summary>
+      <summary>See all features<span class="pop-count">19</span></summary>
     <div class="feature-grid">
       <div class="feature-item">Check items one by one<small>See overall completion at a glance</small></div>
       <div class="feature-item">Sort items with tags<small>Several tags per item. Choose Tags or Groups for each pack</small></div>
-      <div class="feature-item">Record required quantity and stock quantity</div>
+      <div class="feature-item">Record required and ready counts<small>You can also call the ready count Prepared, On-hand, or Stock count</small></div>
+      <div class="feature-item">Keep adding<small>Type a name and press Return to go straight to a new item</small></div>
+      <div class="feature-item">Name suggestions<small>From names used in your other packs, with weight, required count, and tags</small></div>
+      <div class="feature-item">Show only unchecked or short items<small>Check what is left before you leave</small></div>
+      <div class="feature-item">Progress bar<small>On pack and group rows</small></div>
       <div class="feature-item">Register item weight<small>Unit: g. View total weight per pack.</small></div>
       <div class="feature-item">Reorder via drag and drop</div>
       <div class="feature-item">Move or duplicate items<small>To other groups or packs. Bulk "Move Multiple" is also available from the item list</small></div>
       <div class="feature-item">Move or duplicate groups<small>To other packs</small></div>
-      <div class="feature-item">Browse and search all items in a pack<small>Filter by tag. Sort by unchecked, shortage count, shortage weight, or stock weight, ascending or descending</small></div>
+      <div class="feature-item">Browse and search all items in a pack<small>Filter by tag. Sort by unchecked, shortage count, shortage weight, or ready weight, ascending or descending</small></div>
       <div class="feature-item">Bulk edit<small>With Tags: add or remove tags, copy to another pack, or delete, all at once</small></div>
       <div class="feature-item">Undo: revert up to 10 steps</div>
       <div class="feature-item">Redo: restore up to 10 steps</div>
@@ -200,15 +204,15 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">Shortage count</span>
-        <span class="spec-val">Lists items whose stock is below the required quantity, largest shortage first.</span>
+        <span class="spec-val">Lists items whose ready count is below the required count, largest shortage first.</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Shortage weight</span>
         <span class="spec-val">Lists items by the weight of the shortfall (shortage × unit weight), largest first.</span>
       </div>
       <div class="spec-row">
-        <span class="spec-key">Stock weight</span>
-        <span class="spec-val">Lists items by current stock weight (stock × unit weight), largest first. Useful when your bag is overweight.</span>
+        <span class="spec-key">Ready weight</span>
+        <span class="spec-val">Lists items by current ready weight (ready count × unit weight), largest first. Useful when your bag is overweight. If you change the name for the ready count, this name changes too.</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Ascending / descending</span>
@@ -231,6 +235,10 @@
         <span class="spec-val">Narrows the list as you type, matching tags and item names and memos.</span>
       </div>
       <div class="spec-row">
+        <span class="spec-key">All / Unchecked / Short</span>
+        <span class="spec-val">In Item Browse, each tap on the round button to the left of the search field switches between <strong>Show all</strong>, <strong>Unchecked only</strong>, and <strong>Short only</strong>. The button shows ✔︎ ◎ ○, the same marks as the list rows, and only the marks being shown are dark. Unchecked only fills it blue, Short only orange. Short means unchecked items whose ready count is below the required count (3.6.0).</span>
+      </div>
+      <div class="spec-row">
         <span class="spec-key">Total weight (Tags)</span>
         <span class="spec-val">The end of the list shows the total weight of the items shown. When filtered by a tag, it's the total for that tag.</span>
       </div>
@@ -244,7 +252,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">Quantity panel</span>
-        <span class="spec-val">Tap the weight and count on a row to open a callout where you can change the weight per item, stock, and required count on the spot. It also shows the memo and tags.</span>
+        <span class="spec-val">Tap the weight and count on a row to open a callout where you can change the weight per item, ready count, and required count on the spot. <strong>Fill</strong> at the top right sets the ready count to the required count; once it is met, <strong>Empty</strong> sets it back to 0. It also shows the memo and tags.</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Add (Tags)</span>
@@ -258,8 +266,42 @@
   </section>
 
   <section class="content-section">
+    <h2>Adding and Editing Items</h2>
+    <div class="spec-group">
+      <p class="spec-group-title">Quick entry</p>
+      <div class="spec-row">
+        <span class="spec-key">Keep adding</span>
+        <span class="spec-val">In the item detail, type a name and press Return to move straight to a new item. The keyboard stays up, so you can enter things as they come to mind. Press Return on an empty name to finish (3.6.0).</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Name suggestions</span>
+        <span class="spec-val">While you type a name, item names from your other packs appear as suggestions. Pick one to bring over its weight per item, required count, and tags (only tags in this pack), and keep typing (3.6.0).</span>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">New edit screen design (3.6.0)</p>
+      <div class="spec-row">
+        <span class="spec-key">Item</span>
+        <span class="spec-val">Shows the contents such as name and counts first, and actions last. Back and Next stay at the bottom of the screen.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Check row</span>
+        <span class="spec-val">The button on the left shows the current state; tap it to toggle the check. <strong>◎ Enough</strong>: the ready count meets the required count. <strong>○ Short, N to go</strong>: not enough yet. <strong>✔︎ Checked</strong>. On the right, <strong>Fill</strong> sets the ready count to the required count, and <strong>Empty</strong> sets it to 0 and unchecks the item.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Pack / Group</span>
+        <span class="spec-val"><strong>Check all</strong> and <strong>Uncheck all</strong> below the memo check the items inside at once. A progress bar shows how many are left.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Switching</span>
+        <span class="spec-val">Under "Edit screen design" in Settings, choose <strong>New design V3.6</strong> or <strong>Classic design</strong>. New installs start with the new design; if you used an earlier version, you start with the classic design.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section">
     <h2>Quantity Input</h2>
-    <p style="margin-bottom:12px;">Enter the weight per item, stock, and required count in the quantity section of the item detail, or in the quantity panel of a list.</p>
+    <p style="margin-bottom:12px;">Enter the weight per item, ready count, and required count in the quantity section of the item detail, or in the quantity panel of a list.</p>
 
     <div class="spec-group">
       <p class="spec-group-title">Input methods</p>
@@ -428,7 +470,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">Row detail</span>
-        <span class="spec-val">Chooses what each row in a list shows. The first line always shows the name, weight, and count. <strong>With tags &amp; memo</strong>: tags on line 2, memo on line 3. <strong>With tags</strong>: tags on line 2. <strong>Standard</strong>: first line only. <strong>Min</strong>: first line only, with tighter spacing. <strong>Tiny</strong>: even tighter. Lines with no tags or memo are not shown. Group rows show the memo only with With tags &amp; memo.</span>
+        <span class="spec-val">Chooses what each row in a list shows. The first line always shows the name, weight, and count. <strong>With tags &amp; memo</strong>: tags on line 2, memo on line 3. <strong>With tags</strong>: tags on line 2. <strong>Standard</strong>: first line only. <strong>Min</strong>: first line only, with tighter spacing. <strong>Tiny</strong>: even tighter. Lines with no tags or memo are not shown. Group rows show the memo only with With tags &amp; memo. Long item names are never cut off: they wrap to show in full, with the counts to the right of the last line (3.6.0).</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Text size</span>
@@ -441,6 +483,14 @@
       <div class="spec-row">
         <span class="spec-key">New item position</span>
         <span class="spec-val">Choose whether new items, groups, and packs are added at the <strong>top</strong> or <strong>bottom</strong> of the list.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Edit screen design</span>
+        <span class="spec-val">Choose <strong>New design V3.6</strong> or <strong>Classic design</strong> for the pack, group, and item edit screens (3.6.0).</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Name for the count you have</span>
+        <span class="spec-val">Choose <strong>Ready count</strong> (default), <strong>Prepared count</strong>, <strong>On-hand count</strong>, or <strong>Stock count</strong>. List headings and sort names change to match (3.6.0).</span>
       </div>
     </div>
 
@@ -457,14 +507,14 @@
     </div>
 
     <div class="spec-group">
-      <p class="spec-group-title">Check &amp; stock linking</p>
+      <p class="spec-group-title">Check &amp; ready count linking</p>
       <div class="spec-row">
-        <span class="spec-key">Check ON fills stock</span>
-        <span class="spec-val">When you check an item, the stock quantity is automatically raised to meet the required quantity.</span>
+        <span class="spec-key">Check ON sets the ready count to the required count</span>
+        <span class="spec-val">When you check an item, the ready count is automatically raised to meet the required count.</span>
       </div>
       <div class="spec-row">
-        <span class="spec-key">Check OFF clears stock</span>
-        <span class="spec-val">When you uncheck an item, the stock quantity is reset to 0.</span>
+        <span class="spec-key">Check OFF sets the ready count to 0</span>
+        <span class="spec-val">When you uncheck an item, the ready count is reset to 0.</span>
       </div>
     </div>
   </section>
@@ -542,7 +592,7 @@
         <span class="spec-val">999,999 g</span>
       </div>
       <div class="spec-row">
-        <span class="spec-key">Stock quantity</span>
+        <span class="spec-key">Ready count</span>
         <span class="spec-val">999</span>
       </div>
       <div class="spec-row">
@@ -551,7 +601,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">Name</span>
-        <span class="spec-val">200 characters</span>
+        <span class="spec-val">50 characters</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Memo</span>
@@ -604,6 +654,7 @@
           <tr><td>3.4.0</td><td>2026/7/14</td><td>Pack publishing, iCloud backup of AI tickets and publishing ID, refreshed app icon</td></tr>
           <tr><td>3.5.0</td><td>2026/11/2</td><td>Xcode 27.1, iOS 27, Tags (sort and filter by tag), ascending/descending order and total weight in Item browse, Bulk edit, stepper/dial switch, calculator on the keypad, share links for public packs, 8 languages, AI tickets no longer sold</td></tr>
           <tr><td>3.5.1</td><td>2026/12/4</td><td>Xcode 27.2, iOS 27, fixed restored backups reversing the pack order, and the app now tells you when data from an earlier version can’t be moved and tries again at the next launch</td></tr>
+          <tr><td>3.6.0</td><td>In Preparation</td><td>Xcode 27.2, iOS 27, keep adding with Return, name suggestions, new edit screens (switchable with the classic design in Settings), Fill / Empty, Check all, progress bars on rows, show only unchecked or short items, choose the name for the stock count (Ready count by default), copy and delete results shown at the top, item names shown in full, names up to 50 characters</td></tr>
         </tbody>
       </table>
     </div>

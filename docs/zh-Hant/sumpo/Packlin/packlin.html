@@ -115,8 +115,9 @@
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val"><strong>群組</strong>：以「行李包 › 群組 › 物品」三層嚴謹分類。每個物品一定只屬於一個群組。</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">可隨時切換，物品與標籤都不會消失。從群組切換為標籤時，群組名稱會作為標籤加到該群組的物品上。以標籤新增的物品會放入「標籤式群組」。</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">在物品詳細中點按標籤即可加上或移除；新的標籤可從搜尋欄新增。長按標籤可變更名稱，或從行李包的所有物品移除。</span></div></div></section>
-  <section class="content-section"><h2>物品瀏覽</h2><div class="callout">物品瀏覽會以單一列表顯示行李包中的所有物品。使用標籤時，開啟行李包就會直接進入此畫面；使用群組時，可從群組列表下方的按鈕開啟。可選擇標籤篩選，或搜尋標籤與物品；並依未勾選、不足數量、不足重量或庫存重量，以遞增或遞減排序。點按一列可開啟物品詳細，點按重量與數量則可在對話框中直接修改。使用標籤時，列表末尾會顯示總重量，並可用「批次操作」處理選取的物品。</div></section>
-  <section class="content-section"><h2>數量輸入</h2><div class="callout">單件重量、庫存與所需數量可用步進器（預設）或轉盤調整，切換按鈕位於物品詳細的數量區右上角。點按數字可用附計算功能（÷ × − ＋）的數字鍵盤直接輸入。轉盤的樣式與靈敏度可以調整。</div></section>
+  <section class="content-section"><h2>物品瀏覽</h2><div class="callout">物品瀏覽會以單一列表顯示行李包中的所有物品。使用標籤時，開啟行李包就會直接進入此畫面；使用群組時，可從群組列表下方的按鈕開啟。可選擇標籤篩選，或搜尋標籤與物品；並依未勾選、不足數量、不足重量或備妥重量，以遞增或遞減排序。每點按一次搜尋欄左邊的圓形按鈕，就會在「全部顯示」「只看未勾選」「只看不足」之間切換（3.6.0）。點按一列可開啟物品詳細，點按重量與數量則可在對話框中直接修改。使用標籤時，列表末尾會顯示總重量，並可用「批次操作」處理選取的物品。</div></section>
+  <section class="content-section"><h2>新增與編輯物品</h2><div class="callout">在物品詳細輸入名稱後按換行，就會直接移到下一個新物品；名稱空白時按換行即結束。輸入時會列出其他行李包用過的名稱作為建議，選取後也會帶入單件重量、所需數量與標籤。新版設計 V3.6 先顯示內容，「上一個」「下一個」固定在下方。勾選列左邊的按鈕會顯示「◎ 已備齊」「○ 不足，還差N個」或「✔︎ 已勾選」；右邊的「補足」會把數量補到所需數量，「歸零」會設為 0 並取消勾選。行李包與群組可用「全部勾選」「全部取消」一次處理裡面的物品（3.6.0）。</div></section>
+  <section class="content-section"><h2>數量輸入</h2><div class="callout">單件重量、備妥數與所需數量可用步進器（預設）或轉盤調整，切換按鈕位於物品詳細的數量區右上角。點按數字可用附計算功能（÷ × − ＋）的數字鍵盤直接輸入。轉盤的樣式與靈敏度可以調整。在數量對話框中，「補足」會把備妥數補到所需數量，「歸零」會改回 0（3.6.0）。</div></section>
   <section class="content-section"><h2>分享、備份與匯入</h2><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">單一行李包可匯出為 <code>.packlin</code> 檔案，並透過 AirDrop、郵件或其他 App 分享。</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">所有行李包可儲存為一個備份檔，日後再還原。</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">匯入備份時，相符的行李包會覆寫，新行李包會新增。</span></div>
@@ -129,13 +130,15 @@
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">文字大小：自動、標準、大、特大</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">新增位置：加到上方或下方</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">勾選與庫存可自動連動</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">明細：第一行一律顯示名稱、重量與數量。「含標籤」會加上標籤，「含標籤與備註」會加上標籤與備註；「最小」與「極小」更為緊湊</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">編輯畫面設計：「新版設計 V3.6」或「舊版設計」；原本就在使用的用戶會先以舊版設計開始（3.6.0）</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">手邊數量的名稱：備妥數（預設）、準備數、持有數或庫存數（3.6.0）</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">明細：第一行一律顯示名稱、重量與數量。「含標籤」會加上標籤，「含標籤與備註」會加上標籤與備註；「最小」與「極小」更為緊湊。物品名稱再長也不省略，會換行完整顯示，數量排在名稱最後一行的右邊（3.6.0）</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">1,000g 起顯示 kg：適用於總重量與單件重量，輸入一律以 g 為單位</span></div></div></section>
   <section class="content-section"><h2>規格</h2><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">資料庫：SwiftData (sqlite3)</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">結構：行李包 → 群組 → 物品</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">參考值：30個行李包、30個群組、每群組100個物品</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">最大值：重量999,999g、庫存999、需要數999</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">名稱與備註：各200字，AI需求：1,000字</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">名稱：50字，備註：200字，AI需求：1,000字</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">標籤：每個物品最多 20 個，每個 16 字。使用標籤的行李包在內部仍維持三層結構</span></div></div></section>
   <section class="content-section"><h2>版本記錄</h2><div class="table-wrap"><table><thead><tr><th>版本</th><th>日期</th><th>說明</th></tr></thead><tbody>          <tr><td>3.0</td><td>2025/12/8</td><td>以 SwiftUI / SwiftData 全面重寫</td></tr>
           <tr><td>3.1.0</td><td>2026/2/3</td><td>支援 iOS 26 並更新介面</td></tr>
@@ -144,7 +147,8 @@
           <tr><td>3.3.1</td><td>2026/6/9</td><td>提升資料一致性、穩健性與穩定性</td></tr>
           <tr><td>3.4.0</td><td>2026/7/14</td><td>行李包公開功能、AI 使用券與公開 ID 的 iCloud 備份、更新 App 圖示</td></tr>
           <tr><td>3.5.0</td><td>2026/11/2</td><td>Xcode 27.1, iOS 27、標籤（分類與篩選）、遞增／遞減排序與總重量、批次操作、步進器／轉盤、數字鍵盤計算功能、公開行李包分享連結、8 種語言、停止販售 AI 使用券</td></tr>
-          <tr><td>3.5.1</td><td>2026/12/4</td><td>Xcode 27.2, iOS 27、修正從備份還原時行李包順序顛倒的問題，舊版本資料無法轉換時會通知並於下次啟動時重試</td></tr></tbody></table></div></section>
+          <tr><td>3.5.1</td><td>2026/12/4</td><td>Xcode 27.2, iOS 27、修正從備份還原時行李包順序顛倒的問題，舊版本資料無法轉換時會通知並於下次啟動時重試</td></tr>
+          <tr><td>3.6.0</td><td>準備中</td><td>Xcode 27.2, iOS 27、按換行連續新增、名稱建議、全新編輯畫面（可在設定切換）、補足／歸零、全部勾選、列的進度條、只看未勾選或不足、可選擇庫存數的名稱（預設：備妥數）、物品名稱完整顯示、名稱最多 50 字</td></tr></tbody></table></div></section>
 </main>
 <script src="../../../theme.js?v=20260928"></script>
 </body>
