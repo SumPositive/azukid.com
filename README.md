@@ -18,3 +18,8 @@ Manual pages:
 
 - JP: `docs/jp/sumpo/DialSplit/dialsplit.html`
 - EN: `docs/en/sumpo/DialSplit/dialsplit.html`
+
+Sokone (底値メモ):
+
+- [日本語](docs/jp/sumpo/Sokone/sokone.html)
+- [English](docs/en/sumpo/Sokone/sokone.html)

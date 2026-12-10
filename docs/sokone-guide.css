@@ -1,0 +1,81 @@
+/* 青い横線と緑の帯を、価格グラフと同じように重ねる */
+.sokone-guide .pop-hero { background: linear-gradient(175deg, #101e38 8%, #16344d 54%, #164739 100%); }
+.sokone-guide .pop-store { color: #153a62; }
+.sokone-guide .pop-catch { text-wrap: balance; overflow-wrap: anywhere; }
+.sokone-guide .pop-tab { box-shadow: inset 0 0 0 1px rgb(244 216 146 / 65%); }
+.sokone-guide #guide { scroll-margin-top: 5rem; }
+.sokone-guide .pop-stage { isolation: isolate; }
+.sokone-guide .pop-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0 -10%;
+  background: repeating-linear-gradient(0deg, transparent 0 47px, rgb(136 178 206 / 15%) 47px 48px);
+  pointer-events: none;
+}
+.sokone-price-band {
+  position: absolute;
+  inset: 50% -10% 0;
+  background: linear-gradient(180deg, rgb(92 200 142 / 12%), rgb(92 200 142 / 32%));
+  transform: rotate(-3deg);
+}
+.sokone-price-line {
+  position: absolute;
+  inset: 50% -10% auto;
+  border-top: 2px solid #62bdff;
+  transform: rotate(-3deg);
+  box-shadow: 0 0 14px rgb(98 189 255 / 65%);
+}
+
+/* 3場面を縦に並べ、画面写真と説明を左右交互に配置する */
+.sokone-guide .pop-scenes { grid-template-columns: 1fr; }
+.sokone-guide .pop-scene {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  min-height: 290px;
+  overflow: hidden;
+  background: linear-gradient(165deg, color-mix(in srgb, var(--tone) 25%, var(--surface)), var(--surface));
+}
+.sokone-guide .pop-scene:nth-child(even) .pop-scene-view { order: -1; }
+.sokone-guide .pop-scene-text { padding: 24px clamp(18px, 4vw, 40px); }
+.sokone-guide .pop-scene h3 { font-size: clamp(1.4rem, 3vw, 2.15rem); }
+.sokone-guide .pop-scene-view { height: 100%; min-height: 290px; margin: 0; }
+.sokone-guide .pop-scene-view .pop-phone {
+  top: 24px;
+  width: min(82%, 240px);
+  margin-left: 0;
+  transform: translateX(-50%);
+}
+.sokone-guide .pop-scene-view .pop-panel {
+  top: 50%;
+  width: min(90%, 380px);
+  margin-left: 0;
+  transform: translate(-50%, -50%) rotate(-2deg);
+}
+.sokone-guide .pop-scene-buy-time .pop-panel { transform: translate(-50%, -50%) rotate(2deg); }
+.sokone-guide #guide > .section { margin-top: 1.5rem; }
+
+.sokone-screens {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 1rem;
+  align-items: start;
+  margin-top: 1rem;
+}
+
+.sokone-screens .guide-panel { padding: 12px; }
+.sokone-screens .shot-frame { max-width: 420px; margin-inline: auto; }
+.sokone-screens .hotspot { width: 32px; height: 32px; border-width: 2px; }
+.sokone-screens .hotspot-popover { box-sizing: border-box; min-width: 0; }
+.sokone-screens .is-open .hotspot-popover { pointer-events: auto; }
+.sokone-screens .hotspot:focus-visible { outline-color: #1a5da8; outline-offset: 4px; }
+
+@media (max-width: 440px) {
+  /* 狭い画面でも言語切替と外観ボタンを横に並べる */
+  .site-header:has(+ .sokone-guide) .site-header-inner { gap: 6px; }
+  .site-header:has(+ .sokone-guide) .lang-pill { padding-inline: 8px; }
+  .sokone-guide .pop-scene { grid-template-columns: 1fr; }
+  .sokone-guide .pop-scene:nth-child(even) .pop-scene-view { order: 0; }
+  .sokone-guide .pop-scene-view { min-height: 200px; }
+  .sokone-guide .pop-scene-products .pop-scene-view { min-height: 250px; }
+}

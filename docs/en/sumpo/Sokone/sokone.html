@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sokone User Guide</title>
+  <meta name="description" content="The illustrated Sokone user guide covers adding products, reviewing price history, and comparing and recording today’s price.">
+  <link rel="canonical" href="https://azukid.com/en/sumpo/Sokone/sokone.html">
+  <link rel="alternate" href="https://azukid.com/jp/sumpo/Sokone/sokone.html" hreflang="ja">
+  <link rel="alternate" href="https://azukid.com/en/sumpo/Sokone/sokone.html" hreflang="en">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Sokone User Guide">
+  <meta property="og:description" content="The illustrated Sokone user guide covers adding products, reviewing price history, and comparing and recording today’s price.">
+  <meta property="og:url" content="https://azukid.com/en/sumpo/Sokone/sokone.html">
+  <link rel="stylesheet" href="../../../style.css?v=20261203b">
+  <link rel="stylesheet" href="../../../sokone-guide.css?v=2">
+  <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="header-back" href="../../index.html">Home</a>
+    <span class="header-sep">/</span>
+    <span class="site-logo">Sokone</span>
+    <nav class="lang-nav" aria-label="Language">
+      <a class="lang-pill" href="../../../jp/sumpo/Sokone/sokone.html" hreflang="ja" lang="ja">日本語</a>
+    </nav>
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle appearance"></button>
+  </div>
+</header>
+<main class="page sokone-guide">
+  <!-- pop-front:begin -->
+  <section class="pop-hero">
+    <div class="pop-hero-title">
+      <img class="pop-hero-icon" src="../../../images/icon-sokone.png" width="48" height="48" alt="">
+      <h1>Sokone User Guide</h1>
+    </div>
+    <p class="pop-catch">Is today a good time to buy?</p>
+    <p class="pop-sub">See what you paid last time.<br>Compare today’s shelf price with your own shopping history.</p>
+    <a class="pop-store" href="#guide">See the illustrated guide</a>
+    <div class="pop-stage" aria-hidden="true">
+      <div class="sokone-price-band"></div>
+      <div class="sokone-price-line"></div>
+      <div class="pop-phone pop-phone-left"><img src="images/showcase-products.webp" width="640" height="1391" alt="" loading="lazy"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/showcase-history.webp" width="640" height="1391" alt=""></div>
+      <div class="pop-phone pop-phone-right"><img src="images/showcase-buy-time.webp" width="640" height="1391" alt="" loading="lazy"></div>
+    </div>
+  </section>
+  <section class="pop-section">
+    <h2>What you can do on each screen</h2>
+    <div class="pop-scenes">
+      <article class="pop-scene pop-scene-products" style="--tone: #365f9d">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Product list</span>
+          <h3>Your usual prices at a glance</h3>
+          <p>Filter the products you buy often by tag and check their latest recorded prices.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/showcase-products.webp" width="640" height="1391" alt="Product list" loading="lazy"></div></div>
+      </article>
+      <article class="pop-scene pop-scene-history" style="--tone: #1f6e8c">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Price history</span>
+          <h3>See how prices change</h3>
+          <p>See the prices you checked and paid, and spot the good-price range on the chart.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel"><img src="images/showcase-history-panel.webp" width="640" height="497" alt="Price history" loading="lazy"></div></div>
+      </article>
+      <article class="pop-scene pop-scene-buy-time" style="--tone: #246e55">
+        <div class="pop-scene-text">
+          <span class="pop-tab">New record</span>
+          <h3>Is today a good time to buy?</h3>
+          <p>Enter the tax-inclusive price. The blue line shows how it compares with your past prices.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel"><img src="images/showcase-buy-time-panel.webp" width="640" height="447" alt="New record" loading="lazy"></div></div>
+      </article>
+    </div>
+  </section>
+  <section class="pop-section">
+    <h2>More ways to use Sokone</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏷️</span><strong>Tags</strong><small>Filter products using multiple tags</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧮</span><strong>Discounts and tax</strong><small>Calculate the tax-inclusive price</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🛒</span><strong>Purchase status</strong><small>Log prices you checked or paid</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📝</span><strong>Notes for each price</strong><small>Keep package sizes or sale details</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📍</span><strong>Store suggestions</strong><small>Use saved history when location access is allowed</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📦</span><strong>Backup</strong><small>Export records and restore them on another device</small></div>
+    </div>
+  </section>
+  <!-- pop-front:end -->
+  <details class="pop-all" id="guide">
+    <summary>Open the illustrated guide<span class="pop-count">16 tips</span></summary>
+  <section class="section" aria-labelledby="guide-heading">
+    <h2 id="guide-heading">How to use Sokone</h2>
+    <p class="hotspot-tip">Tap a circle for an explanation. The screenshots show the Japanese interface.</p>
+    <div class="sokone-screens">
+      <article class="guide-panel" aria-labelledby="catalog-heading">
+        <div class="guide-panel-title">
+          <h3 id="catalog-heading">Product list</h3>
+        </div>
+        <div class="shot-frame">
+          <img src="images/catalog-en.png" width="720" height="1564" alt="Product list with tags and recent prices" loading="lazy">
+          <div class="hotspot-anchor" style="left: 35%; top: 18.7%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Filter by tag" aria-expanded="false" aria-controls="catalog-filter"></button>
+            <div class="hotspot-popover is-bottom" id="catalog-filter">
+              <strong>Filter by tag</strong>
+              <small>Tap a tag to filter the list. Tap すべて (All) to clear the filter</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 40.5%; top: 38.3%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Find a product" aria-expanded="false" aria-controls="catalog-search"></button>
+            <div class="hotspot-popover is-bottom" id="catalog-search">
+              <strong>Find a product</strong>
+              <small>Enter a product name in the search field</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 86.4%; top: 38.3%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Add a product" aria-expanded="false" aria-controls="catalog-add"></button>
+            <div class="hotspot-popover is-bottom" id="catalog-add">
+              <strong>Add a product</strong>
+              <small>If the name is new, tap +. You can then add notes and tags in the product editor</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 47.4%; top: 42.9%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Sort products" aria-expanded="false" aria-controls="catalog-order"></button>
+            <div class="hotspot-popover is-bottom" id="catalog-order">
+              <strong>Sort products</strong>
+              <small>Sort by custom order, purchase frequency, or price. Tap the active frequency or price sort again to reverse it</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 80.4%; top: 49.7%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Open price history" aria-expanded="false" aria-controls="catalog-price"></button>
+            <div class="hotspot-popover is-bottom" id="catalog-price">
+              <strong>Open price history</strong>
+              <small>Tap a price to open its history. If the product has no price yet, tap 記録する (Record)</small>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="guide-panel" aria-labelledby="price-history-heading">
+        <div class="guide-panel-title">
+          <h3 id="price-history-heading">Price history</h3>
+        </div>
+        <div class="shot-frame">
+          <img src="images/price-history-en.png" width="720" height="1564" alt="Coffee price chart and price records" loading="lazy">
+          <div class="hotspot-anchor" style="left: 42.8%; top: 22.1%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Enter today’s price" aria-expanded="false" aria-controls="price-history-record"></button>
+            <div class="hotspot-popover is-bottom" id="price-history-record">
+              <strong>Enter today’s price</strong>
+              <small>Tap 今日の価格を比較して記録する (Compare and record today’s price) to start a new record</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 80%; top: 34.6%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Check the good-price threshold" aria-expanded="false" aria-controls="price-history-buy-time"></button>
+            <div class="hotspot-popover is-bottom" id="price-history-buy-time">
+              <strong>Check the good-price threshold</strong>
+              <small>The app uses recent records marked as purchased to set this threshold. The green band shows prices at or below it</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 57.7%; top: 53.2%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Inspect a chart point" aria-expanded="false" aria-controls="price-history-chart"></button>
+            <div class="hotspot-popover is-bottom" id="price-history-chart">
+              <strong>Inspect a chart point</strong>
+              <small>The chart shows recent prices and fits more history on wider screens. If the same price repeats across recorded dates, it shares one point. Tap a point to see all its records, grouped by date and sorted by price</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 51%; top: 71.2%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Sort price records" aria-expanded="false" aria-controls="price-history-sort"></button>
+            <div class="hotspot-popover is-bottom" id="price-history-sort">
+              <strong>Sort price records</strong>
+              <small>Sort all saved records by date or price. Tap the selected option again to reverse the order</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 50%; top: 77.8%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Edit a saved record" aria-expanded="false" aria-controls="price-history-edit"></button>
+            <div class="hotspot-popover is-bottom" id="price-history-edit">
+              <strong>Edit a saved record</strong>
+              <small>Tap a row in the record list to edit that entry</small>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="guide-panel" aria-labelledby="new-record-heading">
+        <div class="guide-panel-title">
+          <h3 id="new-record-heading">New record</h3>
+        </div>
+        <div class="shot-frame">
+          <img src="images/new-record-en.png" width="720" height="1564" alt="New record showing ¥608 in the good-price range" loading="lazy">
+          <div class="hotspot-anchor" style="left: 83%; top: 27.5%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Open the price keypad" aria-expanded="false" aria-controls="new-record-input"></button>
+            <div class="hotspot-popover is-bottom" id="new-record-input">
+              <strong>Open the price keypad</strong>
+              <small>Tap 今日の価格 (Today’s price). Use the keypad to enter the shelf price, discounts and tax, or enter the final tax-inclusive price directly</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 52.4%; top: 30.8%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Read the price comparison" aria-expanded="false" aria-controls="new-record-verdict"></button>
+            <div class="hotspot-popover is-bottom" id="new-record-verdict">
+              <strong>Read the price comparison</strong>
+              <small>買いどき (Good time to buy) means the price is within your purchase-based threshold. 底値だよ marks a price at or below your recent low</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 68.5%; top: 44.6%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Compare today’s price with the chart" aria-expanded="false" aria-controls="new-record-line"></button>
+            <div class="hotspot-popover is-bottom" id="new-record-line">
+              <strong>Compare today’s price with the chart</strong>
+              <small>The blue horizontal line shows today’s price. Compare it with the past prices and the green good-price band</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 82.5%; top: 55.8%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Mark a purchase" aria-expanded="false" aria-controls="new-record-purchased"></button>
+            <div class="hotspot-popover is-bottom" id="new-record-purchased">
+              <strong>Mark a purchase</strong>
+              <small>Turn on 買いました (Purchased) if you bought it. You can save a price you only checked, too</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 21%; top: 82%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Choose a store" aria-expanded="false" aria-controls="new-record-store"></button>
+            <div class="hotspot-popover is-bottom" id="new-record-store">
+              <strong>Choose a store</strong>
+              <small>Tap to select a store. If you do not know the store, leave it as 未選択 (Unselected)</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 88%; top: 8.8%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Save the record" aria-expanded="false" aria-controls="new-record-save"></button>
+            <div class="hotspot-popover is-bottom" id="new-record-save">
+              <strong>Save the record</strong>
+              <small>Check the date, price, and store, add a note if needed, then tap 保存 (Save)</small>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="section">
+    <h2>Automatic store selection</h2>
+    <p class="guide-note">With location access, Sokone can choose a nearby store when you open a new record, based on where you previously saved records. If it cannot choose a store, it uses the last store for that product or leaves the store unselected. You can change location access in iOS Settings.</p>
+  </section>
+  <section class="section">
+    <h2>How prices are compared</h2>
+    <p class="guide-note">Sokone compares tax-inclusive prices per package. If the package size changes, you can note it in your price record.</p>
+  </section>
+  </details>
+</main>
+<script src="../../../theme.js?v=20260928"></script>
+<script src="../../../sokone-guide.js"></script>
+</body>
+</html>

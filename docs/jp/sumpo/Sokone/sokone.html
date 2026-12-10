@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>底値メモの取扱説明</title>
+  <meta name="description" content="底値メモの図解取扱説明です。商品の登録、価格の推移、今日の価格を比較して記録する手順を紹介します。">
+  <link rel="canonical" href="https://azukid.com/jp/sumpo/Sokone/sokone.html">
+  <link rel="alternate" href="https://azukid.com/jp/sumpo/Sokone/sokone.html" hreflang="ja">
+  <link rel="alternate" href="https://azukid.com/en/sumpo/Sokone/sokone.html" hreflang="en">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="底値メモの取扱説明">
+  <meta property="og:description" content="底値メモの図解取扱説明です。商品の登録、価格の推移、今日の価格を比較して記録する手順を紹介します。">
+  <meta property="og:url" content="https://azukid.com/jp/sumpo/Sokone/sokone.html">
+  <link rel="stylesheet" href="../../../style.css?v=20261203b">
+  <link rel="stylesheet" href="../../../sokone-guide.css?v=2">
+  <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="header-back" href="../../index.html">ホーム</a>
+    <span class="header-sep">/</span>
+    <span class="site-logo">底値メモ</span>
+    <nav class="lang-nav" aria-label="言語">
+      <a class="lang-pill" href="../../../en/sumpo/Sokone/sokone.html" hreflang="en" lang="en">English</a>
+    </nav>
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="外観を切り替える"></button>
+  </div>
+</header>
+<main class="page sokone-guide">
+  <!-- pop-front:begin -->
+  <section class="pop-hero">
+    <div class="pop-hero-title">
+      <img class="pop-hero-icon" src="../../../images/icon-sokone.png" width="48" height="48" alt="">
+      <h1>底値メモの取扱説明</h1>
+    </div>
+    <p class="pop-catch">今日は<wbr>買いどき？</p>
+    <p class="pop-sub">前はいくらで買った？<br>いつもの買い物履歴で、今日の店頭価格を見比べる</p>
+    <a class="pop-store" href="#guide">図解で使い方を見る</a>
+    <div class="pop-stage" aria-hidden="true">
+      <div class="sokone-price-band"></div>
+      <div class="sokone-price-line"></div>
+      <div class="pop-phone pop-phone-left"><img src="images/showcase-products.webp" width="640" height="1391" alt="" loading="lazy"></div>
+      <div class="pop-phone pop-phone-center"><img src="images/showcase-history.webp" width="640" height="1391" alt=""></div>
+      <div class="pop-phone pop-phone-right"><img src="images/showcase-buy-time.webp" width="640" height="1391" alt="" loading="lazy"></div>
+    </div>
+  </section>
+  <section class="pop-section">
+    <h2>画面ごとにできること</h2>
+    <div class="pop-scenes">
+      <article class="pop-scene pop-scene-products" style="--tone: #365f9d">
+        <div class="pop-scene-text">
+          <span class="pop-tab">主画面</span>
+          <h3>いつもの価格を<wbr>ひと目で</h3>
+          <p>よく買う商品をタグで絞って、<wbr>直近の買い値を確認</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/showcase-products.webp" width="640" height="1391" alt="主画面" loading="lazy"></div></div>
+      </article>
+      <article class="pop-scene pop-scene-history" style="--tone: #1f6e8c">
+        <div class="pop-scene-text">
+          <span class="pop-tab">価格の推移</span>
+          <h3>値動きが<wbr>見える</h3>
+          <p>買わなかった日の価格も。<wbr>値動きと買いどきをグラフで確認</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel"><img src="images/showcase-history-panel.webp" width="640" height="497" alt="価格の推移" loading="lazy"></div></div>
+      </article>
+      <article class="pop-scene pop-scene-buy-time" style="--tone: #246e55">
+        <div class="pop-scene-text">
+          <span class="pop-tab">新しい記録</span>
+          <h3>今日は<wbr>買いどき？</h3>
+          <p>店頭の税込価格を入力。<wbr>青い横線で自分の買い物履歴と比較</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel"><img src="images/showcase-buy-time-panel.webp" width="640" height="447" alt="新しい記録" loading="lazy"></div></div>
+      </article>
+    </div>
+  </section>
+  <section class="pop-section">
+    <h2>こんなこともできます</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏷️</span><strong>タグで分類</strong><small>商品に複数のタグを付けて<wbr>絞り込めます</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧮</span><strong>値引きと消費税</strong><small>店頭表示から<wbr>税込価格を計算</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🛒</span><strong>購入の有無</strong><small>見かけた価格も<wbr>購入した価格も記録</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📝</span><strong>価格ごとのメモ</strong><small>容量や特売条件を<wbr>記録に添えられます</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📍</span><strong>店舗の自動選択</strong><small>位置情報の許可があれば<wbr>保存履歴から候補を選択</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📦</span><strong>バックアップ</strong><small>記録を書き出して<wbr>機種変更後に読み込めます</small></div>
+    </div>
+  </section>
+  <!-- pop-front:end -->
+  <details class="pop-all" id="guide">
+    <summary>図解で詳しい使い方を見る<span class="pop-count">16項目</span></summary>
+  <section class="section" aria-labelledby="guide-heading">
+    <h2 id="guide-heading">画面で見る使い方</h2>
+    <p class="hotspot-tip">画面に重ねた丸をタップすると説明が開きます。</p>
+    <div class="sokone-screens">
+      <article class="guide-panel" aria-labelledby="catalog-heading">
+        <div class="guide-panel-title">
+          <h3 id="catalog-heading">主画面</h3>
+        </div>
+        <div class="shot-frame">
+          <img src="images/catalog-ja.png" width="720" height="1564" alt="タグと商品の一覧" loading="lazy">
+          <div class="hotspot-anchor" style="left: 35%; top: 18.7%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="タグで絞り込む" aria-expanded="false" aria-controls="catalog-filter"></button>
+            <div class="hotspot-popover is-bottom" id="catalog-filter">
+              <strong>タグで絞り込む</strong>
+              <small>タグをタップするとそのタグの商品だけ表示します。「すべて」で絞り込みを解除できます</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 40.5%; top: 38.3%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="商品を探す" aria-expanded="false" aria-controls="catalog-search"></button>
+            <div class="hotspot-popover is-bottom" id="catalog-search">
+              <strong>商品を探す</strong>
+              <small>「探して無ければ追加」に商品名を入力します</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 86.4%; top: 38.3%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="商品を登録する" aria-expanded="false" aria-controls="catalog-add"></button>
+            <div class="hotspot-popover is-bottom" id="catalog-add">
+              <strong>商品を登録する</strong>
+              <small>同じ名前の商品がなければ「＋」をタップします。商品編集でメモやタグを追加できます</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 47.4%; top: 42.9%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="商品を並べ替える" aria-expanded="false" aria-controls="catalog-order"></button>
+            <div class="hotspot-popover is-bottom" id="catalog-order">
+              <strong>商品を並べ替える</strong>
+              <small>指定順・よく買う・買い値で並べ替えます。「よく買う」「買い値」を再タップすると昇順と降順が切り替わります</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 80.4%; top: 49.7%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="価格の推移を開く" aria-expanded="false" aria-controls="catalog-price"></button>
+            <div class="hotspot-popover is-bottom" id="catalog-price">
+              <strong>価格の推移を開く</strong>
+              <small>金額をタップすると価格の推移が開きます。価格が未記録の商品は「記録する」をタップします</small>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="guide-panel" aria-labelledby="price-history-heading">
+        <div class="guide-panel-title">
+          <h3 id="price-history-heading">価格の推移</h3>
+        </div>
+        <div class="shot-frame">
+          <img src="images/price-history-ja.png" width="720" height="1564" alt="コーヒー粉の価格の推移と記録一覧" loading="lazy">
+          <div class="hotspot-anchor" style="left: 42.8%; top: 22.1%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="今日の価格を入力する" aria-expanded="false" aria-controls="price-history-record"></button>
+            <div class="hotspot-popover is-bottom" id="price-history-record">
+              <strong>今日の価格を入力する</strong>
+              <small>「今日の価格を比較して記録する」から新しい記録を開きます</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 80%; top: 34.6%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="買いどきの上限を確認する" aria-expanded="false" aria-controls="price-history-buy-time"></button>
+            <div class="hotspot-popover is-bottom" id="price-history-buy-time">
+              <strong>買いどきの上限を確認する</strong>
+              <small>「買いどき」は最近「買いました」で保存した価格から求めた目安です。緑の帯はその金額以下を示します</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 57.7%; top: 53.2%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="グラフの点を見る" aria-expanded="false" aria-controls="price-history-chart"></button>
+            <div class="hotspot-popover is-bottom" id="price-history-chart">
+              <strong>グラフの点を見る</strong>
+              <small>最近の価格を表示します。幅が広い画面では、さらにさかのぼれます。同じ価格が続くと点がまとまり、タップすると含まれる全記録を日付ごとに安い順で確認できます</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 51%; top: 71.2%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="記録一覧を並べ替える" aria-expanded="false" aria-controls="price-history-sort"></button>
+            <div class="hotspot-popover is-bottom" id="price-history-sort">
+              <strong>記録一覧を並べ替える</strong>
+              <small>全期間の記録を日付または価格で並べ替えます。同じ項目を再タップすると昇順と降順が切り替わります</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 50%; top: 77.8%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="保存済みの記録を編集する" aria-expanded="false" aria-controls="price-history-edit"></button>
+            <div class="hotspot-popover is-bottom" id="price-history-edit">
+              <strong>保存済みの記録を編集する</strong>
+              <small>記録一覧の行をタップすると、保存済みの記録を編集できます</small>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="guide-panel" aria-labelledby="new-record-heading">
+        <div class="guide-panel-title">
+          <h3 id="new-record-heading">新しい記録</h3>
+        </div>
+        <div class="shot-frame">
+          <img src="images/new-record-ja.png" width="720" height="1564" alt="608円と買いどきの判定を表示した新しい記録" loading="lazy">
+          <div class="hotspot-anchor" style="left: 83%; top: 27.5%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="価格の入力欄を開く" aria-expanded="false" aria-controls="new-record-input"></button>
+            <div class="hotspot-popover is-bottom" id="new-record-input">
+              <strong>価格の入力欄を開く</strong>
+              <small>「今日の価格」をタップします。テンキーで表示価格・値引き・消費税を入力するか、税込の実質価格を直接入力できます</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 52.4%; top: 30.8%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="判定を見る" aria-expanded="false" aria-controls="new-record-verdict"></button>
+            <div class="hotspot-popover is-bottom" id="new-record-verdict">
+              <strong>判定を見る</strong>
+              <small>「買いどき」は購入履歴から求めた上限以下の価格です。過去の底値と同じか、さらに安いときは「底値だよ」と表示します</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 68.5%; top: 44.6%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="今日の価格を見比べる" aria-expanded="false" aria-controls="new-record-line"></button>
+            <div class="hotspot-popover is-bottom" id="new-record-line">
+              <strong>今日の価格を見比べる</strong>
+              <small>青い横線が今日の価格です。過去の価格を示す点や曲線、緑の買いどきの帯と見比べられます</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 82.5%; top: 55.8%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="購入したかを記録する" aria-expanded="false" aria-controls="new-record-purchased"></button>
+            <div class="hotspot-popover is-bottom" id="new-record-purchased">
+              <strong>購入したかを記録する</strong>
+              <small>購入した場合は「買いました」をオンにします。価格を確認しただけでも記録できます</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 21%; top: 82%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="店舗を選ぶ" aria-expanded="false" aria-controls="new-record-store"></button>
+            <div class="hotspot-popover is-bottom" id="new-record-store">
+              <strong>店舗を選ぶ</strong>
+              <small>店舗をタップして選びます。店舗が分からなければ「未選択」のまま保存できます</small>
+            </div>
+          </div>
+          <div class="hotspot-anchor" style="left: 88%; top: 8.8%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="記録を保存する" aria-expanded="false" aria-controls="new-record-save"></button>
+            <div class="hotspot-popover is-bottom" id="new-record-save">
+              <strong>記録を保存する</strong>
+              <small>日付・価格・店舗を確認し、必要ならメモを添えて「保存」をタップします</small>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="section">
+    <h2>店舗の自動選択</h2>
+    <p class="guide-note">位置情報を許可すると、新しい記録を開いたときに、保存履歴をもとに近くの店舗が選ばれることがあります。判断できないときは商品ごとの前回店舗を使い、引き継げる店舗がなければ「未選択」になります。許可はiOSの設定で変更できます。</p>
+  </section>
+  <section class="section">
+    <h2>価格の比較単位</h2>
+    <p class="guide-note">税込価格は商品1パッケージ分で比較します。容量が変わった場合は、価格記録のメモに容量を残せます。</p>
+  </section>
+  </details>
+</main>
+<script src="../../../theme.js?v=20260928"></script>
+<script src="../../../sokone-guide.js"></script>
+</body>
+</html>
