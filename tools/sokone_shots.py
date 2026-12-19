@@ -18,10 +18,10 @@ SCENES = CONFIG["scenes"]
 EXTRAS = [
     ("🏷️", "タグで分類", "商品に複数のタグを付けて<wbr>絞り込めます", "Tags", "Filter products using multiple tags"),
     ("🧮", "値引きと消費税", "店頭表示から<wbr>税込価格を計算", "Discounts and tax", "Calculate the tax-inclusive price"),
-    ("🛒", "購入の有無", "見かけた価格も<wbr>購入した価格も記録", "Purchase status", "Log prices you checked or paid"),
-    ("📝", "価格ごとのメモ", "容量や特売条件を<wbr>記録に添えられます", "Notes for each price", "Keep package sizes or sale details"),
+    ("⚖️", "容量で比較", "容量を入れると<wbr>1gあたりの金額も表示", "Compare by size", "Enter the package size to see the price per gram or per item"),
     ("📍", "店舗の自動選択", "位置情報の許可があれば<wbr>保存履歴から候補を選択", "Store suggestions", "Use saved history when location access is allowed"),
-    ("📦", "バックアップ", "記録を書き出して<wbr>機種変更後に読み込めます", "Backup", "Export records and restore them on another device"),
+    ("🌙", "ダークモード", "設定でライト・ダーク・自動を<wbr>選べて、夜も目にやさしい", "Dark Mode", "Choose Light, Dark or Automatic in Settings for comfortable viewing at night"),
+    ("📦", "バックアップ", "記録を書き出して<wbr>別の端末でも読み込めます。<wbr>プレミアムではiCloud Driveに自動保存", "Backup", "Export and restore your records. Premium adds automatic backups to iCloud Drive"),
 ]
 
 

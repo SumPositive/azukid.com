@@ -1,4 +1,4 @@
-/* 青い横線と緑の帯を、価格グラフと同じように重ねる */
+/* オレンジの比較線と緑の帯を、記録画面と同じように重ねる */
 .sokone-guide .pop-hero { background: linear-gradient(175deg, #101e38 8%, #16344d 54%, #164739 100%); }
 .sokone-guide .pop-store { color: #153a62; }
 .sokone-guide .pop-catch { text-wrap: balance; overflow-wrap: anywhere; }
@@ -21,9 +21,9 @@
 .sokone-price-line {
   position: absolute;
   inset: 50% -10% auto;
-  border-top: 2px solid #62bdff;
+  border-top: 2px solid #ff9f54;
   transform: rotate(-3deg);
-  box-shadow: 0 0 14px rgb(98 189 255 / 65%);
+  box-shadow: 0 0 14px rgb(255 159 84 / 65%);
 }
 
 /* 3場面を縦に並べ、画面写真と説明を左右交互に配置する */

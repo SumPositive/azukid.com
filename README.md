@@ -19,7 +19,10 @@ Manual pages:
 - JP: `docs/jp/sumpo/DialSplit/dialsplit.html`
 - EN: `docs/en/sumpo/DialSplit/dialsplit.html`
 
-Sokone (底値メモ):
+## Sokone（底値メモ）
+
+1.0.0 in preparation. Compare today’s tax-inclusive price with your own purchase history, then save the price with the store, notes, and photos.
 
 - [日本語](docs/jp/sumpo/Sokone/sokone.html)
 - [English](docs/en/sumpo/Sokone/sokone.html)
+- App panels on the [Japanese home page](docs/jp/index.html) and the [English home page](docs/en/index.html)
