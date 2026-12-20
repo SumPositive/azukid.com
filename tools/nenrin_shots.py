@@ -39,13 +39,22 @@ def sheet(im):
     cx = w // 2
 
     def is_sheet(c):
-        return all(abs(a - b) < 6 for a, b in zip(c, (242, 242, 247)))
+        # 和紙の地色（250,245,235）に、上端だけ藍（32,85,121）を半透明で重ねた地。
+        # 藍の混ざり具合を赤から逆算し、緑と青が合うかで見分ける
+        t = (250 - c[0]) / 218
+        return -0.03 <= t <= 0.5 and abs(c[1] - (245 - 160 * t)) < 6 and abs(c[2] - (235 - 114 * t)) < 6
 
     def bright(c):
-        return min(c) > 225
+        return min(c) > 225 or is_sheet(c)
 
-    top = next(y for y in range(h // 10, h) if is_sheet(px[cx, y]))
-    last_white = next(y for y in range(h - 1, top, -1) if min(px[cx, y]) > 251)
+    def white(c):
+        # 名簿の枠（一覧と同じ紙の色 255,254,250、または白）
+        return c[0] > 252 and c[1] > 251 and c[2] > 246
+
+    # 中央の列は見出しの文字にかかるので、横の3か所のうち2か所で見る
+    probes = (w * 3 // 10, cx, w * 7 // 10)
+    top = next(y for y in range(h) if sum(is_sheet(px[x, y]) for x in probes) >= 2)
+    last_white = next(y for y in range(h - 1, top, -1) if white(px[cx, y]))
     left, right = cx, cx
     for y in range(top, last_white, 4):
         if not bright(px[cx, y]):

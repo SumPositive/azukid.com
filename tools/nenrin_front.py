@@ -60,9 +60,9 @@ T = {
             ("🏯", "江戸期からの元号", "慶長・元禄も<wbr>正しく表示"),
             ("🧭", "どこからでも移動", "年齢・西暦・元号年で。<wbr>昭和100年も換算"),
             ("🎎", "満年齢と数え年", "長寿祝い・厄年も<wbr>数え方に合わせて"),
-            ("🎒", "入学・卒業の年", "学齢を<wbr>一覧に添えて"),
+            ("👪", "比較一覧", "家族の年齢を<wbr>横に並べて"),
             ("🌏", "英語表示", "暦は日本語のまま、<wbr>読みと解説付き"),
-            ("💾", "書き出しと復元", "メモと名簿を<wbr>1つのファイルに"),
+            ("💾", "バックアップ", "ファイルへ。<wbr>プレミアムは<wbr>iCloudへ自動で"),
         ],
     },
     "en": {
@@ -92,9 +92,9 @@ T = {
             ("🏯", "Eras back to the Edo period", "慶長, 元禄 and more"),
             ("🧭", "Jump any way", "By age, Western year or era — even 昭和100"),
             ("🎎", "Actual or traditional age", "Celebrations and 厄年 follow your choice"),
-            ("🎒", "School years", "Entry and graduation years in the list"),
+            ("👪", "Compare Ages", "Family ages side by side"),
             ("🌏", "Made for English", "Calendar terms stay Japanese, with readings"),
-            ("💾", "Export & restore", "Notes and roster in one file"),
+            ("💾", "Back up & restore", "To a file, or to iCloud with Premium"),
         ],
     },
 }
