@@ -14,6 +14,8 @@ SOURCE = APP / "fastlane/screenshots/ja"
 CONFIG = json.loads((APP / "Scripts/StoreScreenshots/showcase.json").read_text())
 DEVICE = CONFIG["devices"][0]
 SCENES = CONFIG["scenes"]
+# 日本のApp Storeだけで配信しているため、英語版も同じリンクを使う
+STORE_URL = "https://apps.apple.com/jp/app/id6844071227"
 
 EXTRAS = [
     ("🏷️", "タグで分類", "商品に複数のタグを付けて<wbr>絞り込めます", "Tags", "Filter products using multiple tags"),
@@ -56,7 +58,7 @@ def update_page(folder, lang):
     hero_title = "Is today a good time to buy?" if english else "今日は<wbr>買いどき？"
     hero_intro = ("See what you paid last time.<br>Compare today’s shelf price with your own shopping history."
                   if english else "前はいくらで買った？<br>いつもの買い物履歴で、今日の店頭価格を見比べる")
-    action = "See the illustrated guide" if english else "図解で使い方を見る"
+    action = "View on the App Store (Japan)" if english else "App Store で見る"
     heading = "What you can do on each screen" if english else "画面ごとにできること"
     title = "Sokone User Guide" if english else "底値メモの取扱説明"
     stage = []
@@ -73,7 +75,7 @@ def update_page(folder, lang):
     </div>
     <p class="pop-catch">{hero_title}</p>
     <p class="pop-sub">{hero_intro}</p>
-    <a class="pop-store" href="#guide">{action}</a>
+    <a class="pop-store" href="{STORE_URL}">{action}</a>
     <div class="pop-stage" aria-hidden="true">
       <div class="sokone-price-band"></div>
       <div class="sokone-price-line"></div>

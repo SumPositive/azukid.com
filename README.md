@@ -21,7 +21,7 @@ Manual pages:
 
 ## Sokone（底値メモ）
 
-1.0.0 in preparation. Compare today’s tax-inclusive price with your own purchase history, then save the price with the store, notes, and photos.
+1.0.0, released on 2026/12/25 ([App Store, Japan](https://apps.apple.com/jp/app/id6844071227)). Compare today’s tax-inclusive price with your own purchase history, then save the price with the store, notes, and photos.
 
 - [日本語](docs/jp/sumpo/Sokone/sokone.html)
 - [English](docs/en/sumpo/Sokone/sokone.html)
