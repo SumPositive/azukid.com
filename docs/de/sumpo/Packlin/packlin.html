@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Packlin Bedienungsanleitung</title>
-  <meta name="description" content="Bedienungsanleitung für Packlin: Packlisten, Vorbereitung, Teilen, Backup, öffentliche Packs und KI-Vorschläge.">
+  <meta name="description" content="Erstelle Packlisten mit deiner Lieblings-KI, ordne Dinge mit Tags, hake sie ab und sichere deine Packs.">
   <link rel="canonical" href="https://azukid.com/de/sumpo/Packlin/packlin.html">
   <link rel="alternate" href="https://azukid.com/jp/sumpo/Packlin/packlin.html" hreflang="ja">
   <link rel="alternate" href="https://azukid.com/en/sumpo/Packlin/packlin.html" hreflang="en">
@@ -18,9 +18,9 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="de_DE">
   <meta property="og:title" content="Packlin Bedienungsanleitung">
-  <meta property="og:description" content="Bedienungsanleitung für Packlin: Packlisten, Vorbereitung, Teilen, Backup, öffentliche Packs und KI-Vorschläge.">
+  <meta property="og:description" content="Erstelle Packlisten mit deiner Lieblings-KI, ordne Dinge mit Tags, hake sie ab und sichere deine Packs.">
   <meta property="og:url" content="https://azukid.com/de/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261203b">
+  <link rel="stylesheet" href="../../../style.css?v=packlin360plans">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -80,6 +80,16 @@
         </div>
         <div class="pop-scene-view"><div class="pop-phone"><img src="images/gallery.webp" width="640" height="1391" alt="Öffentliche Packs anderer Nutzer, nach Beliebtheit sortiert" loading="lazy"></div></div>
       </div>
+      <!-- 5枚目からAIの操作手順へ移動できるようにする -->
+      <div class="pop-scene pop-scene-ai" style="--tone: #087b85">
+        <div class="pop-scene-text">
+          <span class="pop-tab">KI</span>
+          <h3>Frag deine Lieblings-KI</h3>
+          <p>Reise beschreiben, Packliste prüfen und als Pack speichern.</p>
+          <a href="#ai">So geht’s →</a>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/ai.webp" width="640" height="1391" alt="Von KI erstellen lassen · ChatGPT-App" loading="lazy"></div></div>
+      </div>
     </div>
   </section>
 
@@ -103,7 +113,8 @@
       <div class="feature-item">Alle Objekte eines Packs durchsuchen und sortieren</div>
       <div class="feature-item">Packs exportieren, importieren und vollständig sichern</div>
       <div class="feature-item">Packs in der Cloud veröffentlichen und öffentliche Packs importieren</div>
-      <div class="feature-item">Chappy (KI) für neue Packs oder Änderungen nutzen</div>
+      <div class="feature-item"><a href="#plans">Nutzungsplan</a><small>Ohne Werbung · Mit Werbung · Premium</small></div>
+      <div class="feature-item"><a href="#ai">Frag deine Lieblings-KI</a><small>ChatGPT · Claude · Apple Intelligence</small></div>
       <div class="feature-item">Objekte mit Tags ordnen (mehrere Tags pro Objekt)</div>
       <div class="feature-item">Mehrere bearbeiten: Tags hinzufügen oder entfernen, in ein anderes Pack kopieren, löschen</div></div>
     </details>
@@ -123,8 +134,84 @@
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Beim Backup-Import werden passende Packs überschrieben; neue Packs werden ergänzt.</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Ein Backup wird in der Reihenfolge wiederhergestellt, in der es exportiert wurde, unabhängig von der Hinzufügeposition (3.5.1).</span></div></div></section>
   <section class="content-section"><h2>Öffentliche Packs</h2><div class="callout">Du kannst eigene Packs in der Cloud veröffentlichen. Veröffentlichte Packs sind für andere Nutzer sichtbar und importierbar. Entferne persönliche Informationen vor dem Veröffentlichen. Öffne ein Pack in der Liste der öffentlichen Packs und tippe beim „Link zum öffentlichen Pack“ auf „Kopieren“. Füge den Link in eine E-Mail oder einen Social-Media-Beitrag ein; wer ihn antippt, kann das Pack in Packlin importieren.</div></section>
-  <section class="content-section"><h2>iCloud-Backup</h2><div class="callout">AI-Tickets und Veröffentlichungs-ID werden in iCloud gesichert. Beim Gerätewechsel können Tickets und Veröffentlichungsstatus wiederhergestellt werden, ohne Konto oder persönliche Daten.</div></section>
-  <section class="content-section"><h2>KI-Erstellung (Chappy)<small style="font-size:0.65em; font-weight:normal; margin-left:8px;">Optional</small></h2><div class="callout">Beschreibe Ziel, Zeitraum, Zweck oder Änderungen. Chappy schlägt ein neues Pack vor oder überarbeitet ein vorhandenes Pack. AI-Tickets werden seit 3.5.0 nicht mehr verkauft. Chappy wird nur angezeigt, solange du noch Tickets hast (1 Ticket pro Anfrage). Wir prüfen einen neuen KI-Dienst.</div></section>
+  <section class="content-section"><h2>iCloud-Backup</h2><div class="callout">iCloud speichert deine ID zur Verwaltung veröffentlichter Packs. Sichere die Inhalte separat, indem du alle Packs exportierst.</div></section>
+  <section class="content-section" id="ai">
+    <h2>Frag deine Lieblings-KI</h2>
+    <div class="callout">
+      Tippe in der Packliste auf + und wähle „Von KI erstellen lassen“. Gib Reiseziel, Dauer und Pläne ein.<br>
+      <strong>„Vier Tage auf Okinawa mit der Familie. Denk auch an Strandsachen für die Kinder.“</strong>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">Wähle unter „Anfragemethode“ die Option „ChatGPT-App“</p>
+      <ol><li>Tippe auf „Kopieren und ChatGPT öffnen“</li><li>Im Chat einfügen und senden</li><li>Ganze Antwort kopieren, zu Packlin zurückkehren und auf „Einsetzen“ tippen oder bei einer Datei auf „Datei öffnen“ tippen</li></ol>
+      <p>Prüfe die Liste und die Mengen und tippe auf „Als neues Pack hinzufügen“.</p>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">Anfragemethode</p>
+      <div class="spec-row">
+        <span class="spec-key">Manuell (Kopieren &amp; Einfügen)</span>
+        <div class="spec-val"><ol><li>Tippe auf „Anfrage kopieren“ (oder mit der Teilen-Taste an eine KI-App senden)</li><li>In deine KI einfügen und senden</li><li>Ganze Antwort kopieren und auf „Einsetzen“ tippen oder bei einer Datei auf „Datei öffnen“ tippen</li></ol></div>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Apple Intelligence</span>
+        <div class="spec-val">Auf unterstützten Geräten verfügbar. <ol><li>Tippe auf „KI fragen“</li><li>Warte, bis die Liste auf diesem Gerät erstellt ist</li></ol></div>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Claude-/ChatGPT-App</span>
+        <div class="spec-val">Für Claude gelten dieselben Schritte wie für ChatGPT. Um Antworten automatisch zu erhalten, aktiviere „Kurzbefehl verwenden“ und füge den Kurzbefehl hinzu, wenn du dazu aufgefordert wirst.</div>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">Von KI überarbeiten lassen</p>
+      <p>Tippe in der Packliste auf das Taschensymbol und wähle „Von KI überarbeiten lassen“. Bitte zum Beispiel um Regenkleidung. Prüfe vor dem Tippen auf „Original aktualisieren“, welche Dinge entfernt werden.</p>
+      <p>Notizen, gepackte Mengen und Häkchen kann die KI nicht ändern.</p>
+    </div>
+  </section>
+
+  <section class="content-section" id="plans">
+    <h2>Nutzungsplan</h2>
+    <div class="spec-group">
+      <p class="spec-group-title">Einstellungen → Nutzungsplan</p>
+      <div class="spec-row">
+        <span class="spec-key">Ohne Werbung · Kostenlos</span>
+        <span class="spec-val">5 Packs · insgesamt 100 Objekte</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Mit Werbung · Kostenlos</span>
+        <span class="spec-val">20 Packs · insgesamt 1000 Objekte<br>Nur im Tarif „Mit Werbung“ wirst du beim Import öffentlicher Packs gelegentlich gebeten, Werbung anzusehen.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Premium · Einmalkauf</span>
+        <span class="spec-val">Werbefrei · Unbegrenzte Packs und Objekte</span>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">PDF-Vorschau · PDF-Export und Druck</p>
+      <div class="spec-row">
+        <span class="spec-key">PDF-Vorschau</span>
+        <span class="spec-val"><strong>Packliste → Taschensymbol → PDF-Vorschau</strong><br>Wähle A4 im Hoch- oder Querformat und 1–4 Spalten. Falls die Vorschau fehlschlägt, tippe auf „Erneut versuchen“.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">PDF-Export und Druck</span>
+        <span class="spec-val">Die Vorschau ist kostenlos. Zum Teilen und Drucken brauchst du Premium.<br>Packliste → Taschensymbol → PDF-Export und Druck → Teilen / Drucken</span>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">Premium-Funktionen</p>
+      <div class="spec-row">
+        <span class="spec-key">Packs kombinieren</span>
+        <span class="spec-val"><strong>Packliste → ＋ → Packs kombinieren</strong><br>Gib einen neuen Namen ein und wähle mindestens zwei Packs aus. Tippe auf „Erstellen“, um das neue Pack zu öffnen und zu bearbeiten. Die Originale bleiben unverändert.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Packs vergleichen</span>
+        <span class="spec-val"><strong>Packliste → Taschensymbol → Packs vergleichen</strong><br>Das aktuelle Pack ist A. Wähle Pack B, um die benötigten Mengen zu vergleichen. Mit + kopierst du fehlende Gegenstände.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Alle Packs durchsuchen</span>
+        <span class="spec-val"><strong>Packliste → Lupe</strong><br>Suche in allen gespeicherten Packs nach Namen, Notizen oder Tags von Gegenständen. Tippe auf einen Treffer, um ihn zu bearbeiten.</span>
+      </div>
+    </div>
+  </section>
   <section class="content-section"><h2>Einstellungen</h2><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Anzeigemodus: Anfänger zeigt Hinweise, Experte ist kompakter</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Darstellung: System, Hell oder Dunkel</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Textgröße: Auto, Standard, Groß oder Sehr groß</span></div>
@@ -138,7 +225,7 @@
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Struktur: Pack → Gruppe → Objekt</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Richtwerte: 30 Packs, 30 Gruppen, 100 Objekte pro Gruppe</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Maximalwerte: Gewicht 999.999 g, Bestand 999, benötigte Menge 999</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Name: 50 Zeichen, Memo: 200 Zeichen, AI-Anfrage: 1.000 Zeichen</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Name: 50 Zeichen, Memo: 200 Zeichen</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Tags: bis zu 20 pro Objekt, je 16 Zeichen. Packs mit Tags behalten intern die drei Ebenen</span></div></div></section>
   <section class="content-section"><h2>Versionsverlauf</h2><div class="table-wrap"><table><thead><tr><th>Version</th><th>Datum</th><th>Beschreibung</th></tr></thead><tbody>          <tr><td>3.0</td><td>2025/12/8</td><td>Neuentwicklung mit SwiftUI / SwiftData</td></tr>
           <tr><td>3.1.0</td><td>2026/2/3</td><td>Unterstützung für iOS 26 und überarbeitete Oberfläche</td></tr>

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Guida utente Packlin</title>
-  <meta name="description" content="Guida di Packlin: liste bagagli, preparazione, condivisione, backup, pack pubblici e suggerimenti IA.">
+  <meta name="description" content="Crea una lista dei bagagli con la tua IA preferita, organizza gli articoli con i tag, spuntali e salva una copia dei pack.">
   <link rel="canonical" href="https://azukid.com/it/sumpo/Packlin/packlin.html">
   <link rel="alternate" href="https://azukid.com/jp/sumpo/Packlin/packlin.html" hreflang="ja">
   <link rel="alternate" href="https://azukid.com/en/sumpo/Packlin/packlin.html" hreflang="en">
@@ -18,9 +18,9 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="it_IT">
   <meta property="og:title" content="Guida utente Packlin">
-  <meta property="og:description" content="Guida di Packlin: liste bagagli, preparazione, condivisione, backup, pack pubblici e suggerimenti IA.">
+  <meta property="og:description" content="Crea una lista dei bagagli con la tua IA preferita, organizza gli articoli con i tag, spuntali e salva una copia dei pack.">
   <meta property="og:url" content="https://azukid.com/it/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261203b">
+  <link rel="stylesheet" href="../../../style.css?v=packlin360plans">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -80,6 +80,16 @@
         </div>
         <div class="pop-scene-view"><div class="pop-phone"><img src="images/gallery.webp" width="640" height="1391" alt="Pack pubblici di altre persone, ordinati per popolarità" loading="lazy"></div></div>
       </div>
+      <!-- 5枚目からAIの操作手順へ移動できるようにする -->
+      <div class="pop-scene pop-scene-ai" style="--tone: #087b85">
+        <div class="pop-scene-text">
+          <span class="pop-tab">IA</span>
+          <h3>Chiedi alla tua IA preferita</h3>
+          <p>Descrivi il viaggio, controlla la lista e salvala come pack.</p>
+          <a href="#ai">Scopri come →</a>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/ai.webp" width="640" height="1391" alt="Chiedi all’IA · App ChatGPT" loading="lazy"></div></div>
+      </div>
     </div>
   </section>
 
@@ -103,7 +113,8 @@
       <div class="feature-item">Sfogliare e ordinare tutti gli elementi di un pack</div>
       <div class="feature-item">Esportare, importare e fare backup completo</div>
       <div class="feature-item">Pubblicare pack nel cloud e importare pack pubblici</div>
-      <div class="feature-item">Usare Chappy (IA) per creare o modificare pack</div>
+      <div class="feature-item"><a href="#plans">Piano</a><small>Senza pubblicità · Con pubblicità · Premium</small></div>
+      <div class="feature-item"><a href="#ai">Chiedi alla tua IA preferita</a><small>ChatGPT · Claude · Apple Intelligence</small></div>
       <div class="feature-item">Classificare gli elementi con i tag (più tag per elemento)</div>
       <div class="feature-item">Modifica multipla: aggiungere o rimuovere tag, copiare in un altro pack o eliminare in una volta</div></div>
     </details>
@@ -123,8 +134,84 @@
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Importando un backup, i pack corrispondenti vengono sovrascritti e i nuovi aggiunti.</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Il backup viene ripristinato nell’ordine dell’esportazione, qualunque sia la posizione di aggiunta (3.5.1).</span></div></div></section>
   <section class="content-section"><h2>Pack pubblici</h2><div class="callout">Puoi pubblicare i tuoi pack nel cloud. I pack pubblicati sono visibili e importabili da altri utenti. Rimuovi informazioni personali prima di pubblicare. Apri un pack nell’elenco dei pack pubblici e tocca «Copia» in «Link del pack pubblico». Incolla il link in un’e-mail o sui social; chi lo tocca può importare il pack in Packlin.</div></section>
-  <section class="content-section"><h2>Backup iCloud</h2><div class="callout">Ticket IA e ID di pubblicazione sono salvati su iCloud. Cambiando dispositivo, ticket e stato pubblicato possono essere ripristinati senza account o dati personali.</div></section>
-  <section class="content-section"><h2>Generazione IA (Chappy)<small style="font-size:0.65em; font-weight:normal; margin-left:8px;">Opzionale</small></h2><div class="callout">Descrivi destinazione, durata, scopo o modifiche. Chappy propone un nuovo pack o rivede un pack esistente. Dalla 3.5.0 i ticket IA non sono più in vendita. Chappy compare solo finché ti restano ticket (1 ticket per richiesta). Stiamo valutando un nuovo servizio di IA.</div></section>
+  <section class="content-section"><h2>Backup iCloud</h2><div class="callout">iCloud conserva l’ID per gestire i pack pubblicati. Esporta tutti i pack separatamente per salvare una copia del contenuto.</div></section>
+  <section class="content-section" id="ai">
+    <h2>Chiedi alla tua IA preferita</h2>
+    <div class="callout">
+      Tocca + nell’elenco dei pack e scegli «Chiedi all’IA». Indica la destinazione, la durata e i programmi del viaggio.<br>
+      <strong>«Quattro giorni a Okinawa in famiglia. Includi anche il necessario per i bambini in spiaggia.»</strong>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">In «Come chiedere» scegli «App ChatGPT»</p>
+      <ol><li>Tocca “Copia e apri ChatGPT”</li><li>Incolla nella chat e invia</li><li>Copia tutta la risposta, torna in Packlin e tocca “Incolla”, oppure se hai ricevuto un file, tocca “Apri file”</li></ol>
+      <p>Verifica gli articoli e le quantità, poi tocca «Aggiungi come nuovo pack».</p>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">Come chiedere</p>
+      <div class="spec-row">
+        <span class="spec-key">Manuale (copia e incolla)</span>
+        <div class="spec-val"><ol><li>Tocca “Copia richiesta” (oppure usa il pulsante di condivisione per inviarla a un’app di IA)</li><li>Incollala nella tua IA e inviala</li><li>Copia tutta la risposta e tocca “Incolla”, oppure se hai ricevuto un file, tocca “Apri file”</li></ol></div>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Apple Intelligence</span>
+        <div class="spec-val">Disponibile sui dispositivi compatibili. <ol><li>Tocca “Chiedi all’IA”</li><li>Attendi la creazione su questo dispositivo</li></ol></div>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">App Claude / ChatGPT</span>
+        <div class="spec-val">Per Claude, segui gli stessi passaggi indicati per ChatGPT. Per ricevere la risposta automaticamente, attiva “Usa un comando rapido” e aggiungi il comando rapido quando richiesto.</div>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">Chiedi modifiche all’IA</p>
+      <p>Tocca l’icona della borsa nell’elenco dei pack e scegli «Chiedi modifiche all’IA». Chiedi ad esempio di aggiungere l’occorrente per la pioggia. Controlla cosa verrà eliminato prima di toccare «Aggiorna pack originale».</p>
+      <p>L’IA non può modificare note, quantità preparate e spunte.</p>
+    </div>
+  </section>
+
+  <section class="content-section" id="plans">
+    <h2>Piano</h2>
+    <div class="spec-group">
+      <p class="spec-group-title">Impostazioni → Piano</p>
+      <div class="spec-row">
+        <span class="spec-key">Senza pubblicità · Gratis</span>
+        <span class="spec-val">5 pack · 100 elementi totali</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Con pubblicità · Gratis</span>
+        <span class="spec-val">20 pack · 1000 elementi totali<br>Solo il piano «Con pubblicità» chiede occasionalmente di guardare un annuncio quando si importano pack pubblici.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Premium · Acquisto singolo</span>
+        <span class="spec-val">Senza pubblicità · Pack ed elementi illimitati</span>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">Anteprima PDF · Esporta PDF e stampa</p>
+      <div class="spec-row">
+        <span class="spec-key">Anteprima PDF</span>
+        <span class="spec-val"><strong>Elenco dei pack → Icona della borsa → Anteprima PDF</strong><br>Scegli il formato A4 verticale o orizzontale e da 1 a 4 colonne. Se l’anteprima non viene creata, tocca «Riprova».</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Esporta PDF e stampa</span>
+        <span class="spec-val">L’anteprima è gratuita. Per condividere e stampare serve Premium.<br>Elenco dei pack → Icona della borsa → Esporta PDF e stampa → Condividi / Stampa</span>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">Funzioni Premium</p>
+      <div class="spec-row">
+        <span class="spec-key">Combina pack</span>
+        <span class="spec-val"><strong>Elenco dei pack → ＋ → Combina pack</strong><br>Inserisci un nome, seleziona almeno due pack e tocca Crea. Si aprirà il nuovo pack per le modifiche. Gli originali restano invariati.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Confronta pack</span>
+        <span class="spec-val"><strong>Elenco dei pack → Icona della borsa → Confronta pack</strong><br>Il pack attuale è A. Scegli il pack B per confrontare le quantità necessarie. Tocca + per copiare un elemento mancante.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Cerca in tutti i pack</span>
+        <span class="spec-val"><strong>Elenco dei pack → Lente di ingrandimento</strong><br>Cerca gli elementi per nome, nota o tag in tutti i pack salvati. Tocca un risultato per modificarlo.</span>
+      </div>
+    </div>
+  </section>
   <section class="content-section"><h2>Impostazioni</h2><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Modalità vista: Principiante mostra aiuti, Esperto è più compatto</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Aspetto: Sistema, Chiaro o Scuro</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Dimensione testo: Auto, Standard, Grande o Molto grande</span></div>
@@ -138,7 +225,7 @@
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Struttura: Pack → Gruppo → Elemento</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Riferimenti: 30 pack, 30 gruppi, 100 elementi per gruppo</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Massimi: peso 999.999 g, scorte 999, quantità necessaria 999</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Nome: 50 caratteri, memo: 200 caratteri, richiesta IA: 1.000 caratteri</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Nome: 50 caratteri, memo: 200 caratteri</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">Tag: fino a 20 per elemento, 16 caratteri ciascuno. I pack con Tag mantengono internamente i tre livelli</span></div></div></section>
   <section class="content-section"><h2>Cronologia versioni</h2><div class="table-wrap"><table><thead><tr><th>Versione</th><th>Data</th><th>Descrizione</th></tr></thead><tbody>          <tr><td>3.0</td><td>2025/12/8</td><td>Riscrittura con SwiftUI / SwiftData</td></tr>
           <tr><td>3.1.0</td><td>2026/2/3</td><td>Supporto per iOS 26 e interfaccia aggiornata</td></tr>

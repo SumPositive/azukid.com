@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Packlin User Guide</title>
-  <meta name="description" content="User guide for Packlin, covering item lists, tags and groups, packing preparation, sharing, backup, and AI-assisted pack suggestions.">
+  <meta name="description" content="Learn how to create a packing list with your favorite AI, organize items with tags, check them off and back up your packs.">
   <link rel="canonical" href="https://azukid.com/en/sumpo/Packlin/packlin.html">
   <link rel="alternate" href="https://azukid.com/jp/sumpo/Packlin/packlin.html" hreflang="ja">
   <link rel="alternate" href="https://azukid.com/en/sumpo/Packlin/packlin.html" hreflang="en">
@@ -18,9 +18,9 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Packlin User Guide">
-  <meta property="og:description" content="How to use Packlin for item lists, packing preparation, sharing, backup, and AI-assisted pack suggestions.">
+  <meta property="og:description" content="Learn how to create a packing list with your favorite AI, organize items with tags, check them off and back up your packs.">
   <meta property="og:url" content="https://azukid.com/en/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261203b">
+  <link rel="stylesheet" href="../../../style.css?v=packlin360plans">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -90,6 +90,16 @@
         </div>
         <div class="pop-scene-view"><div class="pop-phone"><img src="images/gallery.webp" width="640" height="1391" alt="Public packs published by other people, sorted by popularity" loading="lazy"></div></div>
       </div>
+      <!-- 5枚目からAIの操作手順へ移動できるようにする -->
+      <div class="pop-scene pop-scene-ai" style="--tone: #087b85">
+        <div class="pop-scene-text">
+          <span class="pop-tab">AI</span>
+          <h3>Ask your favorite AI</h3>
+          <p>Describe your trip. Review the suggested list and save it as a pack.</p>
+          <a href="#ai">See how it works →</a>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/ai.webp" width="640" height="1391" alt="Ask AI to create · ChatGPT app" loading="lazy"></div></div>
+      </div>
     </div>
   </section>
 
@@ -124,7 +134,8 @@
       <div class="feature-item">Export and import packs<small>Share with other devices or friends</small></div>
       <div class="feature-item">Full backup and restore<small>For device migration or data safety</small></div>
       <div class="feature-item">Publish packs to the cloud<small>You can also import packs published by other users</small></div>
-      <div class="feature-item">AI suggests pack contents (optional)<small>Only while you have AI tickets left</small></div>
+      <div class="feature-item"><a href="#plans">Usage plan</a><small>Ad-free · With ads · Premium</small></div>
+      <div class="feature-item"><a href="#ai">Ask your favorite AI</a><small>ChatGPT · Claude · Apple Intelligence</small></div>
     </div>
     </details>
   </section>
@@ -411,46 +422,90 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">About ads</span>
-        <span class="spec-val">Importing published packs asks you to watch a rewarded ad every so often (to support the service).</span>
+        <span class="spec-val">Only the With ads plan occasionally asks you to watch an ad when importing public packs.</span>
       </div>
     </div>
   </section>
 
   <section class="content-section">
     <h2>iCloud Backup</h2>
+    <div class="callout">iCloud stores the ID you use to manage published packs. Export a backup of all packs separately to keep a copy of their contents.</div>
+  </section>
+
+  <section class="content-section" id="ai">
+    <h2>Ask your favorite AI</h2>
     <div class="callout">
-      Your AI tickets and pack publishing ID are automatically backed up to iCloud. With iCloud enabled, your tickets and published status are restored when you switch devices. No sign-in or personal information is required.
+      Tap + in the pack list, choose “Ask AI to create” and describe your destination, trip length and plans.<br>
+      <strong>“Four days in Okinawa with the family. Include beach gear for the kids.”</strong>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">Select “ChatGPT app” under “How to ask”</p>
+      <ol><li>Tap Copy and open ChatGPT</li><li>Paste into the chat and send</li><li>Copy the entire reply, return to Packlin and tap Paste, or if you received a file, tap Open file</li></ol>
+      <p>Review the items and quantities, then tap “Add as a new pack”.</p>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">How to ask</p>
+      <div class="spec-row">
+        <span class="spec-key">Manual (copy &amp; paste)</span>
+        <div class="spec-val"><ol><li>Tap Copy prompt (or use the share button to send it to an AI app)</li><li>Paste it into your AI and send</li><li>Copy the entire reply and tap Paste, or if you received a file, tap Open file</li></ol></div>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Apple Intelligence</span>
+        <div class="spec-val">Available on supported devices. <ol><li>Tap Ask AI</li><li>Wait while it’s created on this device</li></ol></div>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Claude / ChatGPT app</span>
+        <div class="spec-val">Follow the same steps for Claude as for ChatGPT. To receive replies automatically, turn on “Use a shortcut” and add the shortcut when prompted.</div>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">Ask AI to revise</p>
+      <p>Tap the bag icon in the pack list and choose “Ask AI to revise”. Ask for changes, such as adding rain gear. Check which items will be removed before tapping “Update original pack”.</p>
+      <p>The AI can’t change notes, packed quantities or checkmarks.</p>
     </div>
   </section>
 
-  <section class="content-section">
-    <h2>AI Generation (Chappy)<small style="font-size:0.65em; font-weight:normal; margin-left:8px;">Optional</small></h2>
-    <div class="callout">
-      Tell Chappy where you're going or what the occasion is, and the AI will suggest a complete pack for you. The suggested pack is saved directly and can be edited freely afterward. You can also hand an existing pack to Chappy and ask for revisions.<br><br>
-      <strong>Chappy is shown only while you have AI tickets left.</strong> AI tickets are no longer sold as of 3.5.0 (1 ticket per generation). We're considering a new AI service.
-    </div>
-
+  <section class="content-section" id="plans">
+    <h2>Usage plan</h2>
     <div class="spec-group">
-      <p class="spec-group-title">How to use</p>
+      <p class="spec-group-title">Settings → Usage plan</p>
       <div class="spec-row">
-        <span class="spec-key">Create new</span>
-        <span class="spec-val">Tap the + button in the pack list and choose "Let Chappy (AI) make it" from the menu.</span>
+        <span class="spec-key">Ad-free · Free</span>
+        <span class="spec-val">5 packs · 100 items total</span>
       </div>
       <div class="spec-row">
-        <span class="spec-key">Revise existing</span>
-        <span class="spec-val">In a pack using Groups, tap the "Chappy" button at the bottom of the group list. The current pack contents are passed to the AI for additions or edits.</span>
+        <span class="spec-key">With ads · Free</span>
+        <span class="spec-val">20 packs · 1000 items total<br>Only the With ads plan occasionally asks you to watch an ad when importing public packs.</span>
       </div>
       <div class="spec-row">
-        <span class="spec-key">Request text</span>
-        <span class="spec-val">Up to 1,000 characters. Describe the destination, duration, purpose, season, or anything else that helps.</span>
+        <span class="spec-key">Premium · One-time purchase</span>
+        <span class="spec-val">No ads · Unlimited packs and items</span>
       </div>
     </div>
-
     <div class="spec-group">
-      <p class="spec-group-title">How to send a request</p>
+      <p class="spec-group-title">PDF preview · Export PDF and print</p>
       <div class="spec-row">
-        <span class="spec-key">AI tickets</span>
-        <span class="spec-val">Use the AI tickets you have. The number left is shown on the Chappy screen. Tickets are no longer sold. Once you use them all, Chappy is no longer shown.</span>
+        <span class="spec-key">PDF preview</span>
+        <span class="spec-val"><strong>Pack list → Bag icon → PDF preview</strong><br>Choose A4 portrait or landscape and 1–4 columns. If the preview fails, tap Try Again.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Export PDF and print</span>
+        <span class="spec-val">Preview for free. Sharing and printing require Premium.<br>Pack list → Bag icon → Export PDF and print → Share / Print</span>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">Premium features</p>
+      <div class="spec-row">
+        <span class="spec-key">Combine packs</span>
+        <span class="spec-val"><strong>Pack list → ＋ → Combine packs</strong><br>Enter a new name, select at least two packs and tap Create. The new pack opens for editing. The originals stay unchanged.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Compare packs</span>
+        <span class="spec-val"><strong>Pack list → Bag icon → Compare packs</strong><br>The current pack is A. Select pack B to compare quantities needed. Tap + to copy a missing item into the other pack.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Search all packs</span>
+        <span class="spec-val"><strong>Pack list → Magnifying glass</strong><br>Search item names, notes and tags across all your saved packs. Tap a result to edit the item.</span>
       </div>
     </div>
   </section>
@@ -610,10 +665,6 @@
       <div class="spec-row">
         <span class="spec-key">Tags</span>
         <span class="spec-val">16 characters each, up to 20 per item</span>
-      </div>
-      <div class="spec-row">
-        <span class="spec-key">AI request text</span>
-        <span class="spec-val">1,000 characters</span>
       </div>
     </div>
 

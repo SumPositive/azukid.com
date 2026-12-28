@@ -19,7 +19,8 @@ DEVICE = "iPhone 17 Pro Max"
 LOCALES = {"ja": "jp", "en-US": "en", "de-DE": "de", "es-ES": "es",
            "fr-FR": "fr", "it": "it", "ko": "ko", "zh-Hant": "zh-Hant"}
 # 画面全体を使う写真
-SCREENS = {"01PackList": "packs", "02ItemBrowse": "tags", "05PublicGallery": "gallery"}
+SCREENS = {"01PackList": "packs", "02ItemBrowse": "tags",
+           "05PublicGallery": "gallery", "06AIRequest": "ai"}
 # 数量の吹き出しだけを切り抜く写真
 BUBBLES = {"03QuantityPanel": "quantity"}
 

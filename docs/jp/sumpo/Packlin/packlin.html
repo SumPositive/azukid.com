@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>モチメモ　取扱説明</title>
-  <meta name="description" content="モチメモ Packlin の取扱説明です。持ち物リスト、タグ式とグループ式、荷造り準備、共有、バックアップ、AI 提案機能などを案内します。">
+  <meta name="description" content="旅の予定から持ち物リストを作る方法、タグでの整理、荷造りのチェックとバックアップを紹介します。">
   <link rel="canonical" href="https://azukid.com/jp/sumpo/Packlin/packlin.html">
   <link rel="alternate" href="https://azukid.com/jp/sumpo/Packlin/packlin.html" hreflang="ja">
   <link rel="alternate" href="https://azukid.com/en/sumpo/Packlin/packlin.html" hreflang="en">
@@ -18,9 +18,9 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="モチメモ 取扱説明">
-  <meta property="og:description" content="持ち物リスト、荷造り準備、共有、バックアップ、AI 提案機能などモチメモ Packlin の使い方をまとめています。">
+  <meta property="og:description" content="旅の予定から持ち物リストを作る方法、タグでの整理、荷造りのチェックとバックアップを紹介します。">
   <meta property="og:url" content="https://azukid.com/jp/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261203b">
+  <link rel="stylesheet" href="../../../style.css?v=packlin360plans">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -90,6 +90,16 @@
         </div>
         <div class="pop-scene-view"><div class="pop-phone"><img src="images/gallery.webp" width="640" height="1391" alt="公開パックの一覧。ほかの人が公開したパックが人気順に並ぶ" loading="lazy"></div></div>
       </div>
+      <!-- 5枚目からAIの操作手順へ移動できるようにする -->
+      <div class="pop-scene pop-scene-ai" style="--tone: #087b85">
+        <div class="pop-scene-text">
+          <span class="pop-tab">AIで作成</span>
+          <h3>いつものAIに<wbr>作ってもらう</h3>
+          <p>旅の予定を伝えるだけ。<wbr>AIが考えた持ち物を確認して、<wbr>パックに保存できます</p>
+          <a href="#ai">使い方を見る →</a>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/ai.webp" width="640" height="1391" alt="AIに作ってもらう · ChatGPTアプリ" loading="lazy"></div></div>
+      </div>
     </div>
   </section>
 
@@ -124,7 +134,8 @@
       <div class="feature-item">パックを書き出し・読み込みできる<small>他の端末や友人と共有</small></div>
       <div class="feature-item">全パックを一括バックアップ・復元できる<small>機種変更やデータ保全に</small></div>
       <div class="feature-item">パックをクラウドに公開できる<small>他の利用者が公開したパックを取り込むことも可能</small></div>
-      <div class="feature-item">AI がパックを提案してくれる（オプション）<small>AI 利用券が残っている方のみ</small></div>
+      <div class="feature-item"><a href="#plans">利用プラン</a><small>広告なし · 広告付き · プレミアム</small></div>
+      <div class="feature-item"><a href="#ai">いつものAIに作ってもらう</a><small>ChatGPT · Claude · Apple Intelligence</small></div>
     </div>
     </details>
   </section>
@@ -411,46 +422,90 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">広告について</span>
-        <span class="spec-val">公開パックの取り込みは、一定回数ごとにリワード広告の視聴をお願いしています（運営支援のため）。</span>
+        <span class="spec-val">公開パックの取り込み時に、一定回数ごとに広告が表示されるのは「広告付き」プランだけです</span>
       </div>
     </div>
   </section>
 
   <section class="content-section">
     <h2>iCloud バックアップ</h2>
+    <div class="callout">公開パックを管理するためのIDをiCloudに保存します。パックの内容は「全パックを書き出す（バックアップ）」で別途保存してください。</div>
+  </section>
+
+  <section class="content-section" id="ai">
+    <h2>いつものAIに作ってもらう</h2>
     <div class="callout">
-      AI 利用券やパック公開用の ID を iCloud に自動でバックアップします。iCloud を有効にしていれば、端末を交換しても利用券や公開状態が復元されます。ログインや個人情報の登録は不要です。
+      パック一覧の「＋」から「AIに作ってもらう」を選び、行き先や日数、予定を入力します。<br>
+      <strong>「沖縄へ家族で3泊4日。海で遊ぶので、子どもの持ち物も入れて」</strong>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">「依頼方法」で「ChatGPTアプリ」を選んだ場合</p>
+      <ol><li>「コピーしてChatGPTを開く」をタップ</li><li>開いたチャットに貼り付けて送信</li><li>回答を全文コピーし、モチメモに戻って「ペースト」をタップ、またはファイルで受け取った場合は「ファイルを開く」をタップ</li></ol>
+      <p>持ち物と必要数を確認し、「新しいパックとして追加」をタップします。</p>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">依頼方法</p>
+      <div class="spec-row">
+        <span class="spec-key">手動（コピー＆ペースト）</span>
+        <div class="spec-val"><ol><li>「依頼文をコピー」をタップ（共有ボタンでAIアプリに送ることもできます）</li><li>いつものAIに貼り付けて送信</li><li>回答を全文コピーして「ペースト」をタップ、またはファイルで受け取った場合は「ファイルを開く」をタップ</li></ol></div>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Apple Intelligence</span>
+        <div class="spec-val">対応機種で選べます。 <ol><li>「AIに依頼する」をタップ</li><li>この端末で作成されるのを待つ</li></ol></div>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Claude／ChatGPTアプリ</span>
+        <div class="spec-val">Claudeも上のChatGPTと同じ手順で使えます。回答を自動で受け取るには、「ショートカットを使う」をオンにし、案内が表示されたらショートカットを追加します。</div>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">AIに直してもらう</p>
+      <p>パック一覧でバッグのアイコンをタップし、「AIに直してもらう」を選びます。「雨具も追加して」などと依頼し、削除される項目も確認してから「元のパックに反映」をタップします。</p>
+      <p>メモ・用意数・チェック状態を変えてもらうことはできません</p>
     </div>
   </section>
 
-  <section class="content-section">
-    <h2>AI 生成（チャッピー）<small style="font-size:0.65em; font-weight:normal; margin-left:8px;">オプション</small></h2>
-    <div class="callout">
-      旅行先やイベントの目的を伝えると、AI がパックの内容を提案してくれます。提案されたパックはそのまま保存でき、あとから自由に編集できます。既存パックを AI に渡して修正を依頼することもできます。<br><br>
-      <strong>AI 利用券が残っている方だけに表示されます。</strong>AI 利用券の販売は 3.5.0 で終了しました（1 回の生成につき 1 枚）。今後、新しい AI サービスを検討中です。
-    </div>
-
+  <section class="content-section" id="plans">
+    <h2>利用プラン</h2>
     <div class="spec-group">
-      <p class="spec-group-title">利用方法</p>
+      <p class="spec-group-title">設定 → 利用プラン</p>
       <div class="spec-row">
-        <span class="spec-key">新規作成</span>
-        <span class="spec-val">パック一覧の ＋ ボタンで開くメニューから「チャッピー(AI)に作ってもらう」を選びます。</span>
+        <span class="spec-key">広告なし · 無料</span>
+        <span class="spec-val">パック5個・全パック合計100アイテム</span>
       </div>
       <div class="spec-row">
-        <span class="spec-key">既存パック修正</span>
-        <span class="spec-val">グループ式のパックで、グループ一覧の下にある「チャッピー」ボタンを押します。現在のパック内容が AI に渡され、追記・修正の依頼ができます。</span>
+        <span class="spec-key">広告付き · 無料</span>
+        <span class="spec-val">パック20個・全パック合計1000アイテム<br>公開パックの取り込み時に、一定回数ごとに広告が表示されるのは「広告付き」プランだけです</span>
       </div>
       <div class="spec-row">
-        <span class="spec-key">要望テキスト</span>
-        <span class="spec-val">最大 1,000 文字。旅行先・日数・目的・季節など自由に記述してください。</span>
+        <span class="spec-key">プレミアム · 買い切り</span>
+        <span class="spec-val">広告なし・パック数とアイテム数は無制限</span>
       </div>
     </div>
-
     <div class="spec-group">
-      <p class="spec-group-title">依頼の方法</p>
+      <p class="spec-group-title">PDFプレビュー · PDF出力・印刷</p>
       <div class="spec-row">
-        <span class="spec-key">AI 利用券</span>
-        <span class="spec-val">お持ちの AI 利用券で依頼できます。残りの枚数はチャッピーの画面に表示されます。利用券の販売は終了しました。使い切るとチャッピーは表示されなくなります。</span>
+        <span class="spec-key">PDFプレビュー</span>
+        <span class="spec-val"><strong>パック一覧 → バッグのアイコン → PDFプレビュー</strong><br>A4の縦・横と1〜4列を選び、仕上がりを確認できます。作成に失敗したら「再試行」をタップします</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">PDF出力・印刷</span>
+        <span class="spec-val">プレビューは無料です。共有・印刷にはプレミアムが必要です<br>パック一覧 → バッグのアイコン → PDF出力・印刷 → 共有 / 印刷</span>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">プレミアム機能</p>
+      <div class="spec-row">
+        <span class="spec-key">パックを合成</span>
+        <span class="spec-val"><strong>パック一覧 → ＋ → パックを合成</strong><br>新しいパック名を入力し、2つ以上のパックを選んで「作成」をタップします。作成後に編集できます。元のパックは変わりません</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">パックを比較</span>
+        <span class="spec-val"><strong>パック一覧 → バッグのアイコン → パックを比較</strong><br>編集中のパックがAです。Bを選ぶと必要数を見比べられます。「＋」で片方にしかないアイテムをもう一方にコピーできます</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">全パック横断検索</span>
+        <span class="spec-val"><strong>パック一覧 → 虫眼鏡</strong><br>アイテム名・メモ・タグで全パックを検索します。結果はパック別に表示され、アイテムをタップすると編集できます</span>
       </div>
     </div>
   </section>
@@ -610,10 +665,6 @@
       <div class="spec-row">
         <span class="spec-key">タグ</span>
         <span class="spec-val">16 文字、1 アイテムに 20 個まで</span>
-      </div>
-      <div class="spec-row">
-        <span class="spec-key">AI 要望テキスト</span>
-        <span class="spec-val">1,000 文字</span>
       </div>
     </div>
 

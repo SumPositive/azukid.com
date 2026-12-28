@@ -2735,6 +2735,27 @@ p:last-child { margin-bottom: 0; }
   background: var(--check) center / 100%;
 }
 .pop-packlin .pop-scene p { color: var(--tag-ink-2); }
+/* 5枚目は中央に置き、手順へのリンクと依頼文を見せる */
+.pop-packlin .pop-scene-ai { grid-column: 1 / -1; width: min(100%, 540px); justify-self: center; }
+.pop-packlin .pop-scene-ai a { display: inline-block; padding: 8px 4px; color: var(--tone); font-weight: 700; text-decoration: underline; }
+.pop-packlin .pop-scene-ai .pop-scene-view { height: 400px; }
+/* 依頼手順はスマートフォンでも番号とボタン名を読みやすくする */
+/* 利用プランへの移動時も見出しを固定ヘッダーの下に表示する */
+.pop-packlin #plans,
+.pop-packlin #ai { scroll-margin-top: 5rem; }
+.pop-packlin #plans .spec-group,
+.pop-packlin #ai .spec-group { overflow-wrap: anywhere; }
+.pop-packlin #plans .spec-group-title,
+.pop-packlin #ai .spec-group-title { font-size: .875rem; text-transform: none; letter-spacing: normal; }
+.pop-packlin #ai ol { padding-inline-start: 1.6em; list-style: decimal; }
+.pop-packlin #ai li + li { margin-top: .45em; }
+.pop-packlin #ai li::marker { font-weight: 700; }
+.pop-packlin #ai .spec-group > ol,
+.pop-packlin #ai .spec-group > p:not(.spec-group-title) { margin: 12px 16px; font-size: .9375rem; line-height: 1.65; }
+@media (max-width: 600px) {
+  .pop-packlin #ai .spec-row { flex-direction: column; gap: 4px; align-items: stretch; }
+  .pop-packlin #ai .spec-key { width: auto; font-weight: 700; }
+}
 /* 端末のまわりの持ち物と点線（偶数の場面は左右を入れ替える） */
 .pop-packlin .pop-scene-view {
   height: 350px;

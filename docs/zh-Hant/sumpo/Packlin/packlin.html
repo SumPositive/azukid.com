@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Packlin 使用說明</title>
-  <meta name="description" content="Packlin 使用說明，包含物品列表、準備、分享、備份、公開行李包與 AI 建議。">
+  <meta name="description" content="瞭解如何請常用的 AI 建立行李清單、用標籤分類、逐項勾選並備份行李包。">
   <link rel="canonical" href="https://azukid.com/zh-Hant/sumpo/Packlin/packlin.html">
   <link rel="alternate" href="https://azukid.com/jp/sumpo/Packlin/packlin.html" hreflang="ja">
   <link rel="alternate" href="https://azukid.com/en/sumpo/Packlin/packlin.html" hreflang="en">
@@ -18,9 +18,9 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:title" content="Packlin 使用說明">
-  <meta property="og:description" content="Packlin 使用說明，包含物品列表、準備、分享、備份、公開行李包與 AI 建議。">
+  <meta property="og:description" content="瞭解如何請常用的 AI 建立行李清單、用標籤分類、逐項勾選並備份行李包。">
   <meta property="og:url" content="https://azukid.com/zh-Hant/sumpo/Packlin/packlin.html">
-  <link rel="stylesheet" href="../../../style.css?v=20261203b">
+  <link rel="stylesheet" href="../../../style.css?v=packlin360plans">
   <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -80,6 +80,16 @@
         </div>
         <div class="pop-scene-view"><div class="pop-phone"><img src="images/gallery.webp" width="640" height="1391" alt="依熱門程度排列的其他人公開的行李包" loading="lazy"></div></div>
       </div>
+      <!-- 5枚目からAIの操作手順へ移動できるようにする -->
+      <div class="pop-scene pop-scene-ai" style="--tone: #087b85">
+        <div class="pop-scene-text">
+          <span class="pop-tab">AI 製作</span>
+          <h3>交給常用的 AI<wbr>幫你列清單</h3>
+          <p>告訴 AI 你的旅行計畫，<wbr>確認建議的物品後，<wbr>就能存成行李包。</p>
+          <a href="#ai">查看使用步驟 →</a>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="images/ai.webp" width="640" height="1391" alt="請 AI 建立 · ChatGPT App" loading="lazy"></div></div>
+      </div>
     </div>
   </section>
 
@@ -103,7 +113,8 @@
       <div class="feature-item">瀏覽並排序行李包內所有物品</div>
       <div class="feature-item">匯出、匯入與完整備份</div>
       <div class="feature-item">公開到雲端並匯入公開行李包</div>
-      <div class="feature-item">使用 Chappy(AI) 建立或修改行李包</div>
+      <div class="feature-item"><a href="#plans">使用方案</a><small>無廣告 · 含廣告 · 進階版</small></div>
+      <div class="feature-item"><a href="#ai">交給常用的 AI 幫你列清單</a><small>ChatGPT · Claude · Apple Intelligence</small></div>
       <div class="feature-item">以標籤分類物品（每個物品可加多個標籤）</div>
       <div class="feature-item">批次操作：一次加上或移除標籤、複製到其他行李包或刪除</div></div>
     </details>
@@ -123,8 +134,84 @@
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">匯入備份時，相符的行李包會覆寫，新行李包會新增。</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">備份會依匯出時的順序還原，不受新增位置設定影響（3.5.1）。</span></div></div></section>
   <section class="content-section"><h2>公開行李包</h2><div class="callout">可將自己的行李包公開到雲端。公開行李包可被其他使用者查看與匯入。公開前請移除個人資訊。在公開行李包列表中開啟行李包，於「公開行李包分享連結」點選「複製」，再貼到電子郵件或社群貼文中傳送。收到的人點選連結，即可將該行李包匯入 Packlin。</div></section>
-  <section class="content-section"><h2>iCloud 備份</h2><div class="callout">AI 使用券與公開 ID 會備份到 iCloud。換機時可在不需要帳號或個人資訊的情況下恢復使用券與公開狀態。</div></section>
-  <section class="content-section"><h2>AI 生成（Chappy）<small style="font-size:0.65em; font-weight:normal; margin-left:8px;">選用</small></h2><div class="callout">輸入目的地、天數、目的或修改內容後，Chappy 會建議新的行李包或修改既有行李包。AI 使用券自 3.5.0 起停止販售。只有在還有使用券時才會顯示 Chappy（每次請求使用 1 張）。目前正在評估新的 AI 服務。</div></section>
+  <section class="content-section"><h2>iCloud 備份</h2><div class="callout">iCloud 會儲存管理公開行李包的 ID。請另外匯出所有行李包，備份其中的內容。</div></section>
+  <section class="content-section" id="ai">
+    <h2>交給常用的 AI 幫你列清單</h2>
+    <div class="callout">
+      在行李包列表點選「＋」，選擇「請 AI 建立」，輸入目的地、天數和行程。<br>
+      <strong>「全家去沖繩玩四天三夜，會去海邊，請把孩子玩水的用品也列進去。」</strong>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">在「請求方式」選擇「ChatGPT App」</p>
+      <ol><li>點一下「複製並開啟 ChatGPT」</li><li>貼到對話中並送出</li><li>複製完整回覆，回到 Packlin 點一下「貼上」；若收到的是檔案，點一下「開啟檔案」</li></ol>
+      <p>確認物品和數量後，點選「新增為行李包」。</p>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">請求方式</p>
+      <div class="spec-row">
+        <span class="spec-key">手動（拷貝並貼上）</span>
+        <div class="spec-val"><ol><li>點一下「複製提示詞」（也可以用分享按鈕傳送到 AI App）</li><li>貼到常用的 AI 並送出</li><li>複製完整回覆，點一下「貼上」；若收到的是檔案，點一下「開啟檔案」</li></ol></div>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Apple Intelligence</span>
+        <div class="spec-val">在支援的裝置上可使用。 <ol><li>點一下「詢問 AI」</li><li>等待在此裝置上建立</li></ol></div>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Claude／ChatGPT App</span>
+        <div class="spec-val">Claude 的操作步驟與上方的 ChatGPT 相同。若要自動接收回覆，請開啟「使用捷徑」，並在出現提示時加入捷徑。</div>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">請 AI 修改</p>
+      <p>在行李包列表點選提袋圖示，選擇「請 AI 修改」。例如請 AI 加入雨具，確認將移除的物品後再點選「更新原行李包」。</p>
+      <p>AI 無法變更備註、已準備數量或勾選狀態。</p>
+    </div>
+  </section>
+
+  <section class="content-section" id="plans">
+    <h2>使用方案</h2>
+    <div class="spec-group">
+      <p class="spec-group-title">設定 → 使用方案</p>
+      <div class="spec-row">
+        <span class="spec-key">無廣告 · 免費</span>
+        <span class="spec-val">5 個行李包・物品共 100 件</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">含廣告 · 免費</span>
+        <span class="spec-val">20 個行李包・物品共 1000 件<br>只有「含廣告」方案會在匯入公開行李包時，偶爾請你觀看廣告。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">進階版 · 一次買斷</span>
+        <span class="spec-val">無廣告・行李包與物品數量無上限</span>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">PDF 預覽 · PDF 輸出與列印</p>
+      <div class="spec-row">
+        <span class="spec-key">PDF 預覽</span>
+        <span class="spec-val"><strong>行李包列表 → 提袋圖示 → PDF 預覽</strong><br>選擇 A4 直向或橫向及 1 至 4 欄。若無法建立預覽，請點「再試一次」。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">PDF 輸出與列印</span>
+        <span class="spec-val">可免費預覽，分享和列印需使用進階版<br>行李包列表 → 提袋圖示 → PDF 輸出與列印 → 分享 / 列印</span>
+      </div>
+    </div>
+    <div class="spec-group">
+      <p class="spec-group-title">進階功能</p>
+      <div class="spec-row">
+        <span class="spec-key">合併打包清單</span>
+        <span class="spec-val"><strong>行李包列表 → ＋ → 合併打包清單</strong><br>輸入名稱，選擇至少兩份清單並點一下「建立」。新清單會開啟供您編輯，原清單保持不變</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">比較清單</span>
+        <span class="spec-val"><strong>行李包列表 → 提袋圖示 → 比較清單</strong><br>目前編輯的清單是 A。選擇清單 B 即可比較需求數量。點選「＋」可將缺少的物品複製到另一份清單</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">搜尋所有清單</span>
+        <span class="spec-val"><strong>行李包列表 → 放大鏡</strong><br>透過物品名稱、備註或標籤搜尋所有已儲存的清單。點選搜尋結果即可編輯物品</span>
+      </div>
+    </div>
+  </section>
   <section class="content-section"><h2>設定</h2><div class="spec-group">      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">顯示模式：初學者顯示提示，達人更精簡</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">外觀：系統、淺色或深色</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">文字大小：自動、標準、大、特大</span></div>
@@ -138,7 +225,7 @@
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">結構：行李包 → 群組 → 物品</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">參考值：30個行李包、30個群組、每群組100個物品</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">最大值：重量999,999g、庫存999、需要數999</span></div>
-      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">名稱：50字，備註：200字，AI需求：1,000字</span></div>
+      <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">名稱：50字，備註：200字</span></div>
       <div class="spec-row"><span class="spec-key">•</span><span class="spec-val">標籤：每個物品最多 20 個，每個 16 字。使用標籤的行李包在內部仍維持三層結構</span></div></div></section>
   <section class="content-section"><h2>版本記錄</h2><div class="table-wrap"><table><thead><tr><th>版本</th><th>日期</th><th>說明</th></tr></thead><tbody>          <tr><td>3.0</td><td>2025/12/8</td><td>以 SwiftUI / SwiftData 全面重寫</td></tr>
           <tr><td>3.1.0</td><td>2026/2/3</td><td>支援 iOS 26 並更新介面</td></tr>
