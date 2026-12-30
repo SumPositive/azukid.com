@@ -111,10 +111,10 @@
       <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">⚖️</span><strong>総重量を自動集計</strong><small>1,000gから<wbr>kg表示にも</small></div>
       <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🎛️</span><strong>ステッパとダイアル</strong><small>計算できる<wbr>テンキーも</small></div>
       <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">☑️</span><strong>まとめて操作</strong><small>タグの付け外し・<wbr>コピー・削除を<wbr>一度に</small></div>
-      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📤</span><strong>共有とバックアップ</strong><small>.packlin ファイルで<wbr>AirDrop やメールへ</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📤</span><strong>共有とバックアップ</strong><small>ファイルで送る、<wbr>一覧から選んで<wbr>復元する</small></div>
     </div>
     <details class="pop-all">
-      <summary>すべての機能を見る<span class="pop-count">19</span></summary>
+      <summary>すべての機能を見る<span class="pop-count">20</span></summary>
     <div class="feature-grid">
       <div class="feature-item">アイテムごとにチェックできる<small>全体の完了状況もひと目で確認</small></div>
       <div class="feature-item">タグで分類できる<small>1 つのアイテムに複数のタグ。タグ式とグループ式をパックごとに選べる</small></div>
@@ -132,7 +132,7 @@
       <div class="feature-item">Undo：最大 10 回前の状態に戻せる</div>
       <div class="feature-item">Redo：最大 10 回 Undo 前の状態に進める</div>
       <div class="feature-item">パックを書き出し・読み込みできる<small>他の端末や友人と共有</small></div>
-      <div class="feature-item">全パックを一括バックアップ・復元できる<small>機種変更やデータ保全に</small></div>
+      <div class="feature-item">全パックを一括バックアップ・復元できる<small>一覧から選んで復元。別の保存先にも同時に保存</small></div>
       <div class="feature-item">パックをクラウドに公開できる<small>他の利用者が公開したパックを取り込むことも可能</small></div>
       <div class="feature-item"><a href="#plans">利用プラン</a><small>広告なし · 広告付き · プレミアム</small></div>
       <div class="feature-item"><a href="#ai">いつものAIに作ってもらう</a><small>ChatGPT · Claude · Apple Intelligence</small></div>
@@ -152,7 +152,7 @@
   <section class="content-section">
     <h2>Undo について</h2>
     <div class="callout">
-      操作手間の最小化を目指しました。よくある <strong>「確認」ダイアログはなく</strong>、編集後の <strong>「保存」ボタンもありません</strong>。「削除」は確認なしに即削除します。<br><br>
+      操作手間の最小化を目指しました。編集後の <strong>「保存」ボタンはなく</strong>、変更はそのまま残ります。グループやアイテムの「削除」も確認なしですぐに行います。中身ごと消える <strong>パックの削除だけは、先に確認します</strong>（3.6.0）。<br><br>
       間違えたときは <strong>「Undo ↩︎」</strong> ボタンで前の状態に戻せます。最大 10 回前まで戻れます。Redo で取り消しを戻すことも可能です。
     </div>
   </section>
@@ -353,36 +353,60 @@
 
   <section class="content-section">
     <h2>パック共有・バックアップ</h2>
-
     <div class="spec-group">
-      <p class="spec-group-title">書き出し</p>
+      <p class="spec-group-title">パックを送る</p>
       <div class="spec-row">
         <span class="spec-key">パック単体</span>
-        <span class="spec-val">パック画面のメニューから「書き出す」を選ぶと、そのパック 1 件を <code>.packlin</code> ファイルとして書き出せます。AirDrop・メール・メモアプリなど任意の方法で共有できます。</span>
-      </div>
-      <div class="spec-row">
-        <span class="spec-key">全パックまとめて</span>
-        <span class="spec-val">設定画面の「全パックを書き出す（バックアップ）」から、全パックを 1 つの <code>.packlin</code> ファイルとして書き出せます。機種変更やデータ保全にご利用ください。</span>
+        <span class="spec-val">パック一覧でバッグのアイコンをタップして「パック編集」を開き、<strong>ファイルで送る</strong> を選ぶと、そのパック 1 件を <code>.packlin</code> ファイルとして共有できます。AirDrop・メール・メモアプリなどに送れます。</span>
       </div>
     </div>
 
     <div class="spec-group">
-      <p class="spec-group-title">読み込み</p>
+      <p class="spec-group-title">バックアップする（3.6.0）</p>
       <div class="spec-row">
-        <span class="spec-key">操作</span>
-        <span class="spec-val">設定画面の「パックを読み込む」からファイルを選択します。単体パックとバックアップのどちらも同じ操作で読み込めます。</span>
+        <span class="spec-key">全パックをバックアップ</span>
+        <span class="spec-val">設定の <strong>全パックをバックアップ</strong> で、すべてのパックを 1 つのファイル（<code>Packlin_日時.json</code>）に書き出し、アプリ内に保存します。外部からは見えません。</span>
       </div>
       <div class="spec-row">
-        <span class="spec-key">重複の扱い</span>
-        <span class="spec-val">バックアップ復元では ID が一致するパックを上書きします。単体パックの共有では名前が一致するパックを上書きします。一致しない場合は新規追加されます。</span>
+        <span class="spec-key">残す数</span>
+        <span class="spec-val">アプリ内には新しい 5 個まで残し、古いものは自動で削除します。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">別の保存先</span>
+        <span class="spec-val"><strong>別の保存先</strong> でフォルダを選んでおくと、バックアップのたびにそこにも同じファイルを保存します。iCloud Drive や USB ドライブなど、ファイルアプリに表示される場所から選べます。別の保存先のファイルは自動では消えません。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">別の場所にコピーする</span>
+        <span class="spec-val">別の保存先を選んでいないときは、バックアップ直後の知らせから、アプリの外にコピーできます。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">含まれないもの</span>
+        <span class="spec-val">外観や文字サイズなどの設定は含まれません。</span>
+      </div>
+    </div>
+    <div class="callout">⚠️ アプリを削除すると、アプリ内のバックアップも消えます。機種変更や故障に備えて、<strong>別の保存先</strong> か <strong>別の場所にコピーする</strong> でアプリの外にも保存してください。</div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">復元する（3.6.0）</p>
+      <div class="spec-row">
+        <span class="spec-key">バックアップから復元</span>
+        <span class="spec-val">設定の <strong>バックアップから復元</strong> を開き、一覧からファイルを選びます。別の保存先にだけあるファイルも一覧に出ます。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">ほかの場所から選ぶ</span>
+        <span class="spec-val">アプリの外にコピーしたファイルや、共有で受け取ったパック、以前の <code>.packlin</code> のバックアップは <strong>ほかの場所から選ぶ</strong> で選べます。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">復元後のパック</span>
+        <span class="spec-val">バックアップしたパックは、そのときの内容に戻ります。バックアップの後に追加したパックは変わりません。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">共有で受け取ったパック</span>
+        <span class="spec-val">単体パックは、名前が一致するパックを上書きします。一致しない場合は新しく追加します。</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">並び順</span>
-        <span class="spec-val">バックアップは、設定の「新規追加位置」にかかわらず、書き出したときの順に復元されます（3.5.1）。</span>
-      </div>
-      <div class="spec-row">
-        <span class="spec-key">ファイル判別</span>
-        <span class="spec-val">拡張子ではなく JSON の内容で単体／バックアップを自動判別します。</span>
+        <span class="spec-val">設定の「新規追加位置」にかかわらず、バックアップしたときの順に復元します（3.5.1）。</span>
       </div>
     </div>
   </section>
@@ -398,7 +422,7 @@
       <p class="spec-group-title">公開する</p>
       <div class="spec-row">
         <span class="spec-key">操作</span>
-        <span class="spec-val">パック編集画面のメニューから「公開する」を選ぶと、そのパックをクラウドに保存して公開できます。公開時に表示する作者ニックネームを設定できます（空欄の場合は「匿名」で公開されます）。</span>
+        <span class="spec-val">パック編集で「みんなに公開」を選ぶと、そのパックをクラウドに保存して公開できます。公開時に表示する作者ニックネームを設定できます（空欄の場合は「匿名」で公開されます）。</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">再公開・取り消し</span>
@@ -429,7 +453,7 @@
 
   <section class="content-section">
     <h2>iCloud バックアップ</h2>
-    <div class="callout">公開パックを管理するためのIDをiCloudに保存します。パックの内容は「全パックを書き出す（バックアップ）」で別途保存してください。</div>
+    <div class="callout">公開パックを管理するためのIDをiCloudに保存します。パックの内容は含まれないので、「全パックをバックアップ」で別に保存してください。</div>
   </section>
 
   <section class="content-section" id="ai">
@@ -471,15 +495,19 @@
       <p class="spec-group-title">設定 → 利用プラン</p>
       <div class="spec-row">
         <span class="spec-key">広告なし · 無料</span>
-        <span class="spec-val">パック5個・全パック合計100アイテム</span>
+        <span class="spec-val">パック 5 個・全パック合計 100 アイテムまで</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">広告付き · 無料</span>
-        <span class="spec-val">パック20個・全パック合計1000アイテム<br>公開パックの取り込み時に、一定回数ごとに広告が表示されるのは「広告付き」プランだけです</span>
+        <span class="spec-val">パック 20 個・全パック合計 1,000 アイテムまで<br>公開パックの取り込み時に、一定回数ごとに広告が表示されるのは「広告付き」プランだけです</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">プレミアム · 買い切り</span>
         <span class="spec-val">広告なし・パック数とアイテム数は無制限</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">上限を超えているとき</span>
+        <span class="spec-val">これまでのデータは消えません。閲覧・チェック・編集・削除はそのままできます。パック数とアイテム数のどちらかが上限を超えている間は、パックもアイテムも追加できません。</span>
       </div>
     </div>
     <div class="spec-group">
@@ -516,12 +544,12 @@
     <div class="spec-group">
       <p class="spec-group-title">表示</p>
       <div class="spec-row">
-        <span class="spec-key">表示モード</span>
-        <span class="spec-val"><strong>初心者</strong>：ヘッダーに操作説明を表示します。<strong>達人</strong>：説明を省いてコンパクトに表示します。</span>
+        <span class="spec-key">操作の説明</span>
+        <span class="spec-val">各画面の <strong>？</strong> をタップすると、その画面の操作説明を開きます。以前の「初心者・達人」の切り替えは無くなりました（3.6.0）。</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">外観モード</span>
-        <span class="spec-val"><strong>システム</strong>：端末の設定に従います。<strong>ライト</strong>：常にライトモード。<strong>ダーク</strong>：常にダークモード。</span>
+        <span class="spec-val"><strong>自動</strong>：端末の設定に従います。<strong>ライト</strong>・<strong>ダーク</strong> のほかに、<strong>ライト（ミント／ピーチ／ラムネ）</strong> と <strong>ダーク（ハードボイルド）</strong> の配色も選べます（3.6.0）。</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">明細表示</span>
@@ -529,7 +557,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">文字サイズ</span>
-        <span class="spec-val">ローガンフリー！　<strong>自動</strong>：システム設定の文字サイズに追従　<strong>標準</strong>／<strong>大</strong>／<strong>特大</strong> から選択できます。</span>
+        <span class="spec-val">ローガンフリー！　端末の設定の文字サイズに合わせて変わります。以前に <strong>標準</strong>／<strong>大</strong>／<strong>特大</strong> を選んだ方は、設定でそのまま使うことも、<strong>自動</strong> に切り替えることもできます。</span>
       </div>
     </div>
 
@@ -628,19 +656,19 @@
       <p class="spec-group-title">数量制限（最大）</p>
       <div class="spec-row">
         <span class="spec-key">補足</span>
-        <span class="spec-val">機能上はほぼ無制限ですが、動作検証のため制限しています。拡張が必要な活用法があればお知らせください。</span>
+        <span class="spec-val">パックとアイテムの上限は <a href="#plans">利用プラン</a> で決まります。ほかは動作検証のための制限です。拡張が必要な活用法があればお知らせください。</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">パック</span>
-        <span class="spec-val">30</span>
+        <span class="spec-val">広告なし 5／広告付き 20／プレミアム 無制限</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">グループ</span>
-        <span class="spec-val">30</span>
+        <span class="spec-val">1 パックに 30</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">アイテム</span>
-        <span class="spec-val">100</span>
+        <span class="spec-val">全パック合計で 広告なし 100／広告付き 1,000／プレミアム 無制限</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">個重量</span>
@@ -705,7 +733,7 @@
           <tr><td>3.4.0</td><td>2026/7/14</td><td>パック公開機能、AI利用券・公開IDのiCloudバックアップ、アプリアイコン刷新</td></tr>
           <tr><td>3.5.0</td><td>2026/11/2</td><td>Xcode 27.1, iOS 27、タグ式（タグで分類・絞り込み）、アイテム縦覧の昇順・降順と合計重量、まとめて操作、ステッパ／ダイアル切り替え、テンキーの計算機能、公開パックの共有リンク、8 言語対応、AI 利用券の販売終了</td></tr>
           <tr><td>3.5.1</td><td>2026/12/4</td><td>Xcode 27.2, iOS 27、バックアップ復元でパックの並び順が逆になる不具合を修正、以前のバージョンのデータを移せなかったときに案内して次回起動時に再試行</td></tr>
-          <tr><td>3.6.0</td><td>準備中</td><td>Xcode 27.2, iOS 27、続けて追加、名前の候補、新しい編集画面（設定で旧デザインと切り替え）、充足にする／不足にする、全部チェック、行の進み具合バー、未チェック・不足だけの表示、在庫数の呼び方を選択（初期設定は用意数）、複製・削除の結果表示、アイテム名の全表示、名前は 50 文字まで</td></tr>
+          <tr><td>3.6.0</td><td>準備中</td><td>Xcode 27.2, iOS 27、いつものAIに作ってもらう・直してもらう（内蔵の「チャッピー」は終了）、利用プラン（広告なし／広告付き／プレミアム）、パックの合成・比較・PDF出力と印刷・全パック横断検索、バックアップをアプリ内に保存して一覧から復元（新しい 5 個まで。別の保存先にも同時に保存）、続けて追加、名前の候補、新しい編集画面（設定で旧デザインと切り替え）、充足にする／不足にする、全部チェック、行の進み具合バー、未チェック・不足だけの表示、在庫数の呼び方を選択（初期設定は用意数）、外観に新しい配色、各画面の「？」ヘルプ（初心者・達人の切り替えは終了）、パック削除の確認、複製・削除の結果表示、アイテム名の全表示、名前は 50 文字まで</td></tr>
         </tbody>
       </table>
     </div>

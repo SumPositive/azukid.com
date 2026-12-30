@@ -114,7 +114,7 @@
       <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📤</span><strong>Share and back up</strong><small>Send .packlin files by AirDrop or mail</small></div>
     </div>
     <details class="pop-all">
-      <summary>See all features<span class="pop-count">19</span></summary>
+      <summary>See all features<span class="pop-count">20</span></summary>
     <div class="feature-grid">
       <div class="feature-item">Check items one by one<small>See overall completion at a glance</small></div>
       <div class="feature-item">Sort items with tags<small>Several tags per item. Choose Tags or Groups for each pack</small></div>
@@ -132,7 +132,7 @@
       <div class="feature-item">Undo: revert up to 10 steps</div>
       <div class="feature-item">Redo: restore up to 10 steps</div>
       <div class="feature-item">Export and import packs<small>Share with other devices or friends</small></div>
-      <div class="feature-item">Full backup and restore<small>For device migration or data safety</small></div>
+      <div class="feature-item">Full backup and restore<small>Restore from a list, and save to another folder at the same time</small></div>
       <div class="feature-item">Publish packs to the cloud<small>You can also import packs published by other users</small></div>
       <div class="feature-item"><a href="#plans">Usage plan</a><small>Ad-free · With ads · Premium</small></div>
       <div class="feature-item"><a href="#ai">Ask your favorite AI</a><small>ChatGPT · Claude · Apple Intelligence</small></div>
@@ -152,8 +152,8 @@
   <section class="content-section">
     <h2>About Undo</h2>
     <div class="callout">
-      The goal is to minimize extra steps. There are <strong>no confirmation prompts</strong> and <strong>no Save button</strong> after editing. "Delete" removes items immediately without confirmation.<br><br>
-      If you make a mistake, tap <strong>"Undo ↩︎"</strong> to revert to the previous state — up to 10 steps back. Redo lets you step forward again.
+      Packlin keeps extra steps to a minimum. There is <strong>no "Save" button</strong>: your changes are kept as you make them. Deleting a group or an item also happens right away. <strong>Only deleting a pack asks you first</strong>, because everything inside it goes too (3.6.0).<br><br>
+      If you make a mistake, tap <strong>"Undo ↩︎"</strong> to go back, up to 10 steps. Redo brings back what you undid.
     </div>
   </section>
 
@@ -353,36 +353,60 @@
 
   <section class="content-section">
     <h2>Pack Sharing &amp; Backup</h2>
-
     <div class="spec-group">
-      <p class="spec-group-title">Export</p>
+      <p class="spec-group-title">Send a pack</p>
       <div class="spec-row">
         <span class="spec-key">Single pack</span>
-        <span class="spec-val">Choose "Export" from the pack menu to export one pack as a <code>.packlin</code> file. Share it via AirDrop, email, Notes, or any other method.</span>
-      </div>
-      <div class="spec-row">
-        <span class="spec-key">All packs (backup)</span>
-        <span class="spec-val">Use "Export All Packs (Backup)" in Settings to save all packs as a single <code>.packlin</code> file. Useful for device migration and data safety.</span>
+        <span class="spec-val">In the pack list, tap the bag icon to open "Edit pack", then choose <strong>Send file</strong> to share that pack as a <code>.packlin</code> file via AirDrop, email, Notes, and more.</span>
       </div>
     </div>
 
     <div class="spec-group">
-      <p class="spec-group-title">Import</p>
+      <p class="spec-group-title">Back up (3.6.0)</p>
       <div class="spec-row">
-        <span class="spec-key">How to import</span>
-        <span class="spec-val">Tap "Load Pack" in Settings and select a file. Both single-pack and backup files are imported the same way.</span>
+        <span class="spec-key">Back Up All Packs</span>
+        <span class="spec-val"><strong>Back Up All Packs</strong> in Settings writes all packs to one file (<code>Packlin_date_time.json</code>) and saves it inside the app. It can’t be seen from outside the app.</span>
       </div>
       <div class="spec-row">
-        <span class="spec-key">Duplicate handling</span>
-        <span class="spec-val">When restoring a backup, packs with matching IDs are overwritten. For single-pack imports, packs with the same name are overwritten. Non-matching packs are added as new.</span>
+        <span class="spec-key">How many are kept</span>
+        <span class="spec-val">The app keeps the 5 most recent backups. Older ones are deleted automatically.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Also Save To</span>
+        <span class="spec-val">Choose a folder in <strong>Also Save To</strong> and the same file is saved there with every backup. You can choose any location shown in the Files app, such as iCloud Drive or a USB drive. Files saved there are not deleted automatically.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Copy to Another Location</span>
+        <span class="spec-val">If you haven’t chosen an extra folder, you can copy the file outside the app from the message shown right after a backup.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Not included</span>
+        <span class="spec-val">Settings such as appearance and text size are not included.</span>
+      </div>
+    </div>
+    <div class="callout">⚠️ Deleting the app also deletes the backups inside it. In case you change devices or your device fails, keep a copy outside the app with <strong>Also Save To</strong> or <strong>Copy to Another Location</strong>.</div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Restore (3.6.0)</p>
+      <div class="spec-row">
+        <span class="spec-key">Restore from Backup</span>
+        <span class="spec-val">Open <strong>Restore from Backup</strong> in Settings and pick a file from the list. Files that are only in your extra folder are listed too.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Choose from Another Location</span>
+        <span class="spec-val">Use <strong>Choose from Another Location</strong> for files copied outside the app, packs shared with you, and older <code>.packlin</code> backups.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Packs after restoring</span>
+        <span class="spec-val">Packs in the backup return to how they were when it was made. Packs you added later are not changed.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Packs shared with you</span>
+        <span class="spec-val">A single pack overwrites a pack with the same name. If there is none, it is added as new.</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Order</span>
-        <span class="spec-val">A backup is restored in the order it was exported, regardless of the "Add position" setting (3.5.1).</span>
-      </div>
-      <div class="spec-row">
-        <span class="spec-key">File detection</span>
-        <span class="spec-val">The app detects whether a file is a single pack or a backup by reading the JSON content, not the file extension.</span>
+        <span class="spec-val">Packs are restored in the order they had in the backup, regardless of the "Add position" setting (3.5.1).</span>
       </div>
     </div>
   </section>
@@ -398,7 +422,7 @@
       <p class="spec-group-title">Publishing</p>
       <div class="spec-row">
         <span class="spec-key">How to publish</span>
-        <span class="spec-val">Choose "Publish" from the pack edit menu to save the pack to the cloud and make it public. You can set an author nickname to display (if left blank, it is published as "Anonymous").</span>
+        <span class="spec-val">Choose "Publish" in "Edit pack" to save the pack to the cloud and make it public. You can set an author nickname to display (if left blank, it is published as "Anonymous").</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Re-publish / Unpublish</span>
@@ -429,7 +453,7 @@
 
   <section class="content-section">
     <h2>iCloud Backup</h2>
-    <div class="callout">iCloud stores the ID you use to manage published packs. Export a backup of all packs separately to keep a copy of their contents.</div>
+    <div class="callout">iCloud stores the ID you use to manage published packs. The contents of your packs are not included, so save them separately with "Back Up All Packs".</div>
   </section>
 
   <section class="content-section" id="ai">
@@ -475,11 +499,15 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">With ads · Free</span>
-        <span class="spec-val">20 packs · 1000 items total<br>Only the With ads plan occasionally asks you to watch an ad when importing public packs.</span>
+        <span class="spec-val">20 packs · 1,000 items total<br>Only the With ads plan occasionally asks you to watch an ad when importing public packs.</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Premium · One-time purchase</span>
         <span class="spec-val">No ads · Unlimited packs and items</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">When you are over the limit</span>
+        <span class="spec-val">Your existing data stays. You can still view, check, edit, and delete. While either your packs or your items are over the limit, you can’t add packs or items.</span>
       </div>
     </div>
     <div class="spec-group">
@@ -516,12 +544,12 @@
     <div class="spec-group">
       <p class="spec-group-title">Display</p>
       <div class="spec-row">
-        <span class="spec-key">Display mode</span>
-        <span class="spec-val"><strong>Beginner</strong>: shows operation hints in the header. <strong>Expert</strong>: hides hints for a compact layout.</span>
+        <span class="spec-key">Help</span>
+        <span class="spec-val">Tap <strong>?</strong> on any screen to open help for that screen. The earlier Beginner / Expert switch has been removed (3.6.0).</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Appearance</span>
-        <span class="spec-val"><strong>System</strong>: follows the device setting. <strong>Light</strong>: always light mode. <strong>Dark</strong>: always dark mode.</span>
+        <span class="spec-val"><strong>Auto</strong>: follows the device setting. Besides <strong>Light</strong> and <strong>Dark</strong>, you can choose the <strong>Light (Mint / Peach / Ramune)</strong> and <strong>Dark (Hard-Boiled)</strong> color themes (3.6.0).</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Row detail</span>
@@ -529,7 +557,7 @@
       </div>
       <div class="spec-row">
         <span class="spec-key">Text size</span>
-        <span class="spec-val">Easy-on-the-eyes! <strong>Auto</strong>: follows the system Dynamic Type setting. Or choose <strong>Standard</strong> / <strong>Large</strong> / <strong>Extra Large</strong>.</span>
+        <span class="spec-val">Easy on the eyes! Text follows the text size set on your device. If you chose <strong>Standard</strong> / <strong>Large</strong> / <strong>Extra Large</strong> before, you can keep it or switch to <strong>Auto</strong> in Settings.</span>
       </div>
     </div>
 
@@ -628,19 +656,19 @@
       <p class="spec-group-title">Quantity Limits (Maximum)</p>
       <div class="spec-row">
         <span class="spec-key">Note</span>
-        <span class="spec-val">Functionally almost unlimited, but restricted for validation purposes. Let us know if you need larger limits for your use case.</span>
+        <span class="spec-val">The limits on packs and items depend on your <a href="#plans">usage plan</a>. The others are there for testing purposes. Let us know if you have a use that needs more.</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Packs</span>
-        <span class="spec-val">30</span>
+        <span class="spec-val">Ad-free 5 / With ads 20 / Premium unlimited</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Groups</span>
-        <span class="spec-val">30</span>
+        <span class="spec-val">30 per pack</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Items</span>
-        <span class="spec-val">100</span>
+        <span class="spec-val">Total across all packs: Ad-free 100 / With ads 1,000 / Premium unlimited</span>
       </div>
       <div class="spec-row">
         <span class="spec-key">Item weight</span>
@@ -705,7 +733,7 @@
           <tr><td>3.4.0</td><td>2026/7/14</td><td>Pack publishing, iCloud backup of AI tickets and publishing ID, refreshed app icon</td></tr>
           <tr><td>3.5.0</td><td>2026/11/2</td><td>Xcode 27.1, iOS 27, Tags (sort and filter by tag), ascending/descending order and total weight in Item browse, Bulk edit, stepper/dial switch, calculator on the keypad, share links for public packs, 8 languages, AI tickets no longer sold</td></tr>
           <tr><td>3.5.1</td><td>2026/12/4</td><td>Xcode 27.2, iOS 27, fixed restored backups reversing the pack order, and the app now tells you when data from an earlier version can’t be moved and tries again at the next launch</td></tr>
-          <tr><td>3.6.0</td><td>In Preparation</td><td>Xcode 27.2, iOS 27, keep adding with Return, name suggestions, new edit screens (switchable with the classic design in Settings), Fill / Empty, Check all, progress bars on rows, show only unchecked or short items, choose the name for the stock count (Ready count by default), copy and delete results shown at the top, item names shown in full, names up to 50 characters</td></tr>
+          <tr><td>3.6.0</td><td>In Preparation</td><td>Xcode 27.2, iOS 27, ask your favorite AI to create or edit packs (the built-in AI “Chappy” has ended), usage plans (Ad-free / With ads / Premium), combine and compare packs, PDF export and printing, search across all packs, backups saved in the app and restored from a list (5 most recent, plus an extra folder), keep adding with Return, name suggestions, new edit screens (switchable with the classic design in Settings), Fill / Empty, Check all, progress bars on rows, show only unchecked or short items, choose the name for the stock count (Ready count by default), new color themes, ? help on each screen (replaces Beginner / Expert), confirmation before deleting a pack, copy and delete results shown at the top, item names shown in full, names up to 50 characters</td></tr>
         </tbody>
       </table>
     </div>
