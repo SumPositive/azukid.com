@@ -18,9 +18,9 @@ DEVICE = "iPhone 17 Pro Max"
 # fastlane の言語フォルダ → サイトの言語フォルダ
 LOCALES = {"ja": "jp", "en-US": "en", "ko": "ko", "zh-Hant": "zh-Hant"}
 # 画面全体を使う写真
-SCREENS = {"01Records": "records", "02Graph": "trends", "04Symptoms": "symptoms"}
+SCREENS = {"01Records": "records", "02BloodPressure": "trends", "03Weight": "weight", "04Symptoms": "symptoms"}
 # 図表パネルだけを切り抜く写真（何番目のパネルか。-1 は最後）
-PANELS = {"03Statistics": ("stats", 0), "05SymptomFactors": ("factors", -1)}
+PANELS = {"05SymptomFactors": ("factors", -1)}
 
 
 def panel_box(im, index):
