@@ -118,7 +118,7 @@
       <div class="feature-item">Set personal goals<small>Target values for BP, weight, and other metrics</small></div>
       <div class="feature-item">Export to PDF, CSV, or JSON<small>Preview PDFs, then share or print · open CSV in Excel · do what you like with JSON</small></div>
       <div class="feature-item">Customize displayed fields and order<small>Configure separately for the record form and graphs</small></div>
-      <div class="feature-item">Text size follows the system setting<small>There is no text size setting in the app; the whole app follows the text size in iPhone Settings</small></div>
+      <div class="feature-item">Use larger text<small>By default, Vitalin follows the text size on your iPhone or iPad. If you previously chose a fixed size in the app, select Auto in Settings to follow the device again.</small></div>
       <div class="feature-item">Tune display and controls<small>Set appearance mode and adjust the dial feel</small></div>
       <div class="feature-item">Record multiple measurements and save the average<small>Enter up to 5 consecutive readings, then save or edit one record while checking the average, standard deviation, and the blood pressure and BMI class the average falls into. Location / Device and notes are entered in one sheet</small></div>
       <div class="feature-item">Record the blood pressure site (left/right)<small>Specify the left/right arm or wrist as “L・R” (tap again to clear); stats calculate differences from left/right measurement pairs</small></div>
@@ -148,6 +148,33 @@
     <a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">Privacy Policy</a>
     <a class="pill-link" href="../index.html">Author Bio: sumpo</a>
   </div>
+
+  <!-- 記録一覧から測定値の保存まで、画面の順に案内する -->
+  <section class="content-section" id="measurement-entry">
+    <h2>Enter a measurement</h2>
+    <div class="spec-group">
+      <div class="spec-row">
+        <span class="spec-key">Records</span>
+        <span class="spec-val">Tap Measure at the top right. To log a headache or another symptom, tap Symptom to its left. Both appear in the same timeline.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Date and category</span>
+        <span class="spec-val">If the record time differs from the current time by 30 minutes or more, it appears in orange. Check the date, time and category when adding an earlier reading.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Table</span>
+        <span class="spec-val">Before entering a value, choose Table at the top right. Tap a field, enter a number and tap Next. To add another reading, tap the plus sign at the top left of the table.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Dial</span>
+        <span class="spec-val">In Dial, turn the dial or use − and + to adjust the value. Tap Measure again for another reading. Tap a reading number to review or correct it.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Save and help</span>
+        <span class="spec-val">Enter up to five readings and tap Save to record their average as one entry. Your last input method opens next time. The question mark by the title explains the screen. The one by an item explains that item.</span>
+      </div>
+    </div>
+  </section>
 
   <section class="content-section" id="plans">
     <h2>Usage plan</h2>
@@ -605,7 +632,7 @@
           <tr><td>2.9.0</td><td>2026/10/4</td><td>Symptom notes (record onset and end times, weather such as temperature and pressure, and what happened just before, then analyze them), weather for measurements too (fetched automatically in Japan), graphs and statistics combined into three analysis tabs with freely placed charts (renamable tabs, shared or separate periods), updated default categories, "Add Symptom" added to the launch screen options, faster launch, app settings included in backups, and fixed pressing Return in a note confirming the input</td></tr>
           <tr><td>2.9.1</td><td>2026/10/6</td><td>Fixed dates not showing correctly when the system calendar is set to Japanese, the symptom calendar and date entry now follow the "First Day of Week" setting, and dates are easier to read</td></tr>
           <tr><td>2.10.0</td><td>2026/11/26</td><td>Xcode 27.2, iOS 27. Sleep recording (time you fell asleep and sleep time for Category 1 “Wake”, taken from the Health app, analyzed against blood pressure), measurement reminders for each category (tap to open the measurement screen), and in Measurement, new rows show the average so far as a guide, with notes (Location / Device, Note 1, Note 2, and Caution Flag) gathered into one sheet</td></tr>
-          <tr><td>2.11.0</td><td>In preparation</td><td>Usage plans (Ad-free / With ads / Premium), doctor visit report (one-page PDF) and period comparison (Premium), blood pressure and BMI classes based on the guidelines where you live (guideline list from (?) next to a class), easier measurement entry (separate Symptom and Measure buttons, Table or Dial chosen on the entry screen, the class your average falls into, and record times 30 minutes or more away from now shown in orange), merging of separate records replaced by taking up to 5 readings in one record, backups saved in the app and restored from a list (5 most recent, plus a folder you choose), PDF preview before sharing or printing, indoor pressure measured automatically, more help, and a new default analysis layout of BP, Weight, and Symptoms (your current layout does not change)</td></tr>
+          <tr><td>2.11.0</td><td>In preparation</td><td>Added Spanish, German and French. Unified measurement colors, enlarged table digits, adjusted columns and improved larger text and help. Fixed a date and time reset when returning to a table entry. Usage plans (Ad-free / With ads / Premium), doctor visit report (one-page PDF) and period comparison (Premium), blood pressure and BMI classes based on the guidelines where you live (guideline list from (?) next to a class), easier measurement entry (separate Symptom and Measure buttons, Table or Dial chosen on the entry screen, the class your average falls into, and record times 30 minutes or more away from now shown in orange), merging of separate records replaced by taking up to 5 readings in one record, backups saved in the app and restored from a list (5 most recent, plus a folder you choose), PDF preview before sharing or printing, indoor pressure measured automatically, more help, and a new default analysis layout of BP, Weight, and Symptoms (your current layout does not change)</td></tr>
         </tbody>
       </table>
     </div>

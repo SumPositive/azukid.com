@@ -11,12 +11,12 @@ from pathlib import Path
 
 from PIL import Image
 
-SRC = Path(sys.argv[1] if 1 < len(sys.argv)
-           else "/Volumes/usb256/GitWork/Condition/fastlane/screenshots")
 DOCS = Path(__file__).resolve().parent.parent / "docs"
+SRC = Path(sys.argv[1]) if 1 < len(sys.argv) else DOCS.parent.parent / "Condition/fastlane/screenshots"
 DEVICE = "iPhone 17 Pro Max"
-# fastlane の言語フォルダ → サイトの言語フォルダ
-LOCALES = {"ja": "jp", "en-US": "en", "ko": "ko", "zh-Hant": "zh-Hant"}
+# サイトのスペイン語ページには es-ES の撮影結果を使う
+LOCALES = {"ja": "jp", "en-US": "en", "ko": "ko", "zh-Hant": "zh-Hant",
+           "es-ES": "es", "de-DE": "de", "fr-FR": "fr"}
 # 画面全体を使う写真
 SCREENS = {"01Records": "records", "02BloodPressure": "trends", "03Weight": "weight", "04Symptoms": "symptoms"}
 # 図表パネルだけを切り抜く写真（何番目のパネルか。-1 は最後）
@@ -54,6 +54,13 @@ def save(im, dst, width):
                         tmp.name, "-o", str(dst)], check=True)
     dst.chmod(0o644)
 
+
+# 一部の言語だけが更新されないよう、変換前に全言語分の原画像を確認する
+for locale in LOCALES:
+    for shot in (*SCREENS, *PANELS):
+        path = SRC / locale / f"{DEVICE}-{shot}.png"
+        if not path.is_file():
+            sys.exit(f"撮影画像がありません: {path}")
 
 for src_loc, dst_loc in LOCALES.items():
     out = DOCS / dst_loc / "sumpo/Condition/images"

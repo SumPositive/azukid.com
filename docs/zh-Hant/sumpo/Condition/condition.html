@@ -118,7 +118,7 @@
       <div class="feature-item">設定個人目標<small>血壓、體重等的目標值</small></div>
       <div class="feature-item">匯出為 PDF·CSV·JSON<small>PDF 預覽後分享或列印 · CSV 於 Excel 開啟 · JSON 自由運用</small></div>
       <div class="feature-item">自訂顯示項目與順序<small>記錄畫面與圖表可分別設定</small></div>
-      <div class="feature-item">文字大小依系統設定<small>App 內沒有文字大小設定，整個 App 的顯示會隨 iPhone「設定」中的文字大小改變</small></div>
+      <div class="feature-item">放大文字<small>預設會依照 iPhone 或 iPad 的文字大小顯示。若曾在 App 內指定大小，可在設定選擇「自動」，重新套用裝置設定。</small></div>
       <div class="feature-item">調整顯示與操作<small>設定外觀模式並調整轉盤操作感</small></div>
       <div class="feature-item">多次測量並儲存平均<small>最多連續輸入 5 次，確認平均、標準差及平均值所屬的血壓與BMI分級後，存為一筆記錄並可編輯。測量地點・裝置與備註可在同一張工作表輸入</small></div>
       <div class="feature-item">以左右記錄血壓測量部位<small>以「L・R」指定左右手臂或手腕（再按一次即可取消指定），記錄列表顯示，統計檢視左右差</small></div>
@@ -148,6 +148,33 @@
     <a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">隱私權政策</a>
     <a class="pill-link" href="../index.html">作者簡介：sumpo</a>
   </div>
+
+  <!-- 記録一覧から測定値の保存まで、画面の順に案内する -->
+  <section class="content-section" id="measurement-entry">
+    <h2>輸入測量值</h2>
+    <div class="spec-group">
+      <div class="spec-row">
+        <span class="spec-key">記錄清單</span>
+        <span class="spec-val">點選右上方的「測量」。若要記錄頭痛等症狀，點選左邊的「症狀」。兩者會依時間順序出現在同一份清單中。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">日期時間與類別</span>
+        <span class="spec-val">記錄時間與現在相差 30 分鐘以上時，日期時間會顯示為橘色。補登資料時，請確認日期、時間和類別。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">表格式</span>
+        <span class="spec-val">輸入前在右上方選擇「表格式」。點選欄位輸入數字，再點「下一步」。若再次測量，請點表格左上方的「＋」新增一列。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">轉盤式</span>
+        <span class="spec-val">選擇「轉盤式」後，轉動刻度或使用「−」和「＋」調整數值。連續測量時點「再量一次」，點選次數編號即可查看或修改該次數值。</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">儲存與說明</span>
+        <span class="spec-val">最多可輸入 5 次，點選「儲存」將平均值存成一筆記錄。下次會沿用上次的輸入方式。標題旁的問號說明整個畫面，項目旁的問號只說明該項目。</span>
+      </div>
+    </div>
+  </section>
 
   <section class="content-section" id="plans">
     <h2>使用方案</h2>
@@ -600,7 +627,7 @@
           <tr><td>2.9.0</td><td>2026/10/4</td><td>症狀記錄（記錄開始與結束時間、氣溫與氣壓等環境、發作前的狀況並加以分析）、測量也能記錄環境（日本境內自動取得）、圖表與統計整合為 3 個分析分頁並可自由配置圖表（可變更分頁名稱、同步期間）、重新調整類別預設值、啟動時開啟新增「新增症狀」、加快啟動速度、備份包含 App 設定、修正輸入備註時換行會直接確定輸入的問題</td></tr>
           <tr><td>2.9.1</td><td>2026/10/6</td><td>修正系統曆法設為日本曆時日期無法正確顯示的問題、症狀月曆與日期輸入改為依照系統的每週起始日設定、改善日期顯示使其更易讀</td></tr>
           <tr><td>2.10.0</td><td>2026/11/26</td><td>Xcode 27.2, iOS 27、睡眠記錄（類別 1〈起床〉的入睡時間與睡眠時間、從健康App取得、分析與血壓的關係）、依類別的測量時間通知（點選即開啟測量畫面）、新增測量：多列輸入時，新的一列顯示目前為止的平均值作為參考、新增測量：備註（測量地點・裝置／備註 1／備註 2／注意標記）的輸入整合至同一張工作表</td></tr>
-          <tr><td>2.11.0</td><td>準備中</td><td>使用方案（無廣告／含廣告／進階版），就診報告（一頁 A4 的 PDF）與期間比較（進階版），血壓與BMI分級改依所在地區的標準顯示（從分級旁的（?）查看標準），改良測量輸入（「症狀」「測量」兩個按鈕、在輸入畫面選擇表格式或轉盤式、顯示平均值所屬的分級、時間相差30分鐘以上時以橘色顯示），取消合併記錄並統一為在一筆記錄中最多測量5次，備份儲存在App內並從列表還原（保留最新5個，也可同時儲存到您選擇的資料夾），PDF可先預覽再分享或列印，自動測量室內氣壓，充實說明，分析頁面的預設配置改為「血壓」「體重」「症狀」（既有的配置不會改變）</td></tr>
+          <tr><td>2.11.0</td><td>準備中</td><td>新增西班牙文、德文和法文。統一測量項目配色、放大表格數字並調整欄寬，改善大字顯示與說明。修正返回 App 時表格中已修改的日期時間被重設的問題。 使用方案（無廣告／含廣告／進階版），就診報告（一頁 A4 的 PDF）與期間比較（進階版），血壓與BMI分級改依所在地區的標準顯示（從分級旁的（?）查看標準），改良測量輸入（「症狀」「測量」兩個按鈕、在輸入畫面選擇表格式或轉盤式、顯示平均值所屬的分級、時間相差30分鐘以上時以橘色顯示），取消合併記錄並統一為在一筆記錄中最多測量5次，備份儲存在App內並從列表還原（保留最新5個，也可同時儲存到您選擇的資料夾），PDF可先預覽再分享或列印，自動測量室內氣壓，充實說明，分析頁面的預設配置改為「血壓」「體重」「症狀」（既有的配置不會改變）</td></tr>
         </tbody>
       </table>
     </div>
