@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía de usuario de Vitalin</title>
+  <meta name="description" content="Aprende a registrar y consultar tus mediciones, síntomas y datos de sueño en Vitalin.">
+  <link rel="canonical" href="https://azukid.com/es/sumpo/Condition/condition.html">
+  <link rel="alternate" href="https://azukid.com/jp/sumpo/Condition/condition.html" hreflang="ja">
+  <link rel="alternate" href="https://azukid.com/en/sumpo/Condition/condition.html" hreflang="en">
+  <link rel="alternate" href="https://azukid.com/ko/sumpo/Condition/condition.html" hreflang="ko">
+  <link rel="alternate" href="https://azukid.com/zh-Hant/sumpo/Condition/condition.html" hreflang="zh-Hant">
+  <link rel="alternate" href="https://azukid.com/es/sumpo/Condition/condition.html" hreflang="es">
+  <link rel="alternate" href="https://azukid.com/de/sumpo/Condition/condition.html" hreflang="de">
+  <link rel="alternate" href="https://azukid.com/fr/sumpo/Condition/condition.html" hreflang="fr">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Guía de usuario de Vitalin">
+  <meta property="og:description" content="Aprende a registrar y consultar tus mediciones, síntomas y datos de sueño en Vitalin.">
+  <meta property="og:url" content="https://azukid.com/es/sumpo/Condition/condition.html">
+  <link rel="stylesheet" href="../../../style.css?v=20261203b">
+  <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
+  <style>
+    /* 長い欧文の見出しも、狭い画面や大きな文字で折り返す */
+    .vitalin-guide { overflow-wrap: anywhere; }
+    .vitalin-guide .spec-key, .vitalin-guide h1, .vitalin-guide h3, .vitalin-guide .pop-catch {
+      word-break: normal;
+      -webkit-hyphens: auto;
+      hyphens: auto;
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="header-back" href="../../index.html">Inicio</a>
+    <span class="header-sep">/</span>
+    <span class="site-logo">Vitalin</span>
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Cambiar modo oscuro"></button>
+  </div>
+</header>
+
+<main class="page vitalin-guide">
+
+  <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は fastlane screenshots から縮小） -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-condition.png" alt="Vitalin">
+        <h1>Guía de usuario de Vitalin</h1>
+      </div>
+      <p class="pop-catch">Mide. Registra. <wbr>Observa.</p>
+      <p class="pop-sub">Presión arterial, pulso, temperatura, peso, dolor de cabeza o tensión en los hombros.<br>Consulta cómo te sientes cada día en un solo lugar.</p>
+      <a class="pop-store" href="https://apps.apple.com/app/id472914799">Ver en el App Store</a>
+    </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="../../../en/sumpo/Condition/images/trends.webp" width="640" height="1391" alt="Medias y evolución de la presión arterial"></div>
+      <div class="pop-phone pop-phone-right"><img src="../../../en/sumpo/Condition/images/symptoms.webp" width="640" height="1391" alt="Número de episodios y calendario de síntomas"></div>
+      <div class="pop-phone pop-phone-center"><img src="../../../en/sumpo/Condition/images/records.webp" width="640" height="1391" alt="Registros de Vitalin con presión, pulso, peso y síntomas como el dolor de cabeza"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Para qué sirve cada pestaña</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene pop-scene-records">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Registros</span>
+          <h3>Registra en segundos</h3>
+          <p>Toca «Medir» e introduce los valores. Los síntomas, como el dolor de cabeza, aparecen en la misma lista.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="../../../en/sumpo/Condition/images/records.webp" width="640" height="1391" alt="Registros de Vitalin con presión, pulso, peso y síntomas como el dolor de cabeza" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-trends">
+        <div class="pop-scene-text">
+          <span class="pop-tab">PA</span>
+          <h3>Cambios de un vistazo</h3>
+          <p>Consulta las medias y la evolución de tu presión arterial durante una semana o hasta un año.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="../../../en/sumpo/Condition/images/trends.webp" width="640" height="1391" alt="Medias y evolución de la presión arterial" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-stats">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Peso</span>
+          <h3>Sigue tu evolución</h3>
+          <p>Consulta tu peso, su evolución y tu IMC en una sola pantalla.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="../../../en/sumpo/Condition/images/weight.webp" width="640" height="1391" alt="Medias y cambios de peso con gráficos de peso e IMC" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-factors">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Síntomas</span>
+          <h3>Revisa tus síntomas</h3>
+          <p>Comprueba cuándo aparecieron, la temperatura, la presión atmosférica y qué ocurrió antes.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel"><img src="../../../en/sumpo/Condition/images/factors.webp" width="640" height="782" alt="Episodios por circunstancias previas e intensidad en un gráfico de barras" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Más funciones</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">😴</span><strong>Sueño y presión arterial</strong><small>Añade datos de sueño al despertar para ver la relación</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔔</span><strong>Recordatorios de medición</strong><small>Aviso silencioso a tu hora habitual</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🌡️</span><strong>Temperatura y presión</strong><small>Añade el entorno a cualquier registro</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">❤️</span><strong>Sincronización con Salud</strong><small>Solo escritura, solo lectura o ambas</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧩</span><strong>Diseño personalizable</strong><small>Elige qué gráficos ver en cada pestaña</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📄</span><strong>PDF, CSV, JSON</strong><small>Para imprimir, usar hojas de cálculo o compartir datos</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🩺</span><strong>Informe para la consulta</strong><small>Una página para tu médico</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">⚖️</span><strong>Comparar períodos</strong><small>Antes y después de cambiar de medicación o hábitos</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💾</span><strong>Copia de seguridad</strong><small>En la app y en la carpeta que elijas</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>Ver todas las funciones<span class="pop-count">29</span></summary>
+    <div class="feature-grid">
+      <div class="feature-item">Registra 6 tipos de datos de salud<small>Presión arterial, frecuencia cardíaca, temperatura corporal, peso, porcentaje de grasa y de músculo esquelético</small></div>
+      <div class="feature-item">Clasificación automática por hora<small>Al despertar, en reposo, antes de dormir, etc., según la hora del registro</small></div>
+      <div class="feature-item">Consulta la evolución en gráficos<small>Elige períodos de una semana a un año</small></div>
+      <div class="feature-item">Análisis estadístico<small>Distribución de la presión arterial, proporción por categoría según las guías locales, análisis de la presión de pulso y más</small></div>
+      <div class="feature-item">Organiza los gráficos a tu gusto<small>Distribuye gráficos, estadísticas y síntomas entre las páginas de análisis 1 a 3, cambia el orden u ocúltalos</small></div>
+      <div class="feature-item">Guarda el entorno con las mediciones<small>Añade temperatura, humedad, presión atmosférica y otros datos a tus mediciones</small></div>
+      <div class="feature-item">Sincroniza con Salud de Apple<small>Elige solo escritura, solo lectura o sincronización bidireccional</small></div>
+      <div class="feature-item">Define objetivos personales<small>Valores objetivo de presión arterial, peso y otros indicadores</small></div>
+      <div class="feature-item">Exporta en PDF, CSV o JSON<small>Previsualiza el PDF antes de compartirlo o imprimirlo, abre el CSV en Excel o procesa los datos JSON como prefieras</small></div>
+      <div class="feature-item">Personaliza los campos y su orden<small>Configura por separado el formulario y los gráficos</small></div>
+      <div class="feature-item">Tamaño de texto del sistema<small>Toda la app usa el tamaño de texto de los ajustes del iPhone. No hay un ajuste independiente en la app.</small></div>
+      <div class="feature-item">Ajusta la pantalla y los controles<small>Elige el aspecto y ajusta la respuesta del dial</small></div>
+      <div class="feature-item">Guarda la media de varias mediciones<small>Introduce hasta 5 mediciones seguidas. Al guardar o editar el registro, puedes consultar la media, la desviación estándar y las categorías de presión arterial e IMC correspondientes a la media. El lugar, el dispositivo y las notas se reúnen en una hoja.</small></div>
+      <div class="feature-item">Indica el lado de la medición de presión<small>Toca L o R para indicar brazo o muñeca izquierdos o derechos. Vuelve a tocar para borrar. Las diferencias se calculan solo con pares de mediciones izquierda-derecha.</small></div>
+      <div class="feature-item">Elige la pantalla de inicio<small>Sin acción, añadir medición, añadir síntoma o lista de registros</small></div>
+      <div class="feature-item">Ajusta el tamaño de gráficos y estadísticas<small>Arrastra el tirador inferior hacia arriba o abajo</small></div>
+      <div class="feature-item">Elige lugar o dispositivo de las sugerencias<small>Toca una opción predefinida o del historial para rellenar el campo</small></div>
+      <div class="feature-item">Vuelve a tocar Registros para añadir<small>En el iPhone, vuelve a tocar la pestaña abierta para elegir entre añadir un síntoma o una medición</small></div>
+      <div class="feature-item">Registra síntomas<small>Inicio, fin, intensidad (ninguna, leve, moderada o intensa) y nota</small></div>
+      <div class="feature-item">Anota el entorno al inicio<small>Temperatura, humedad, presión, cambio de presión en 24 h y temperatura, humedad y presión interiores</small></div>
+      <div class="feature-item">Etiqueta lo que ocurrió antes y lo que hiciste<small>Elige varias opciones predefinidas o escribe un nombre para añadir otra</small></div>
+      <div class="feature-item">Analiza los síntomas<small>Calendario, periodicidad, entorno y circunstancias previas a la aparición de los síntomas</small></div>
+      <div class="feature-item">Registra el sueño y su relación con la presión arterial<small>Añade la hora de inicio y la duración del sueño al registro del despertar. Puedes importarlas desde Salud.</small></div>
+      <div class="feature-item">Recibe recordatorios de medición<small>Aviso sin sonido ni vibración a la hora habitual de cada tipo de medición</small></div>
+      <div class="feature-item">Elige cómo introducir las mediciones<small>Cambia entre Tabla y Dial en la pantalla de entrada. La próxima vez se abrirá el último modo elegido.</small></div>
+      <div class="feature-item">Elige un plan de uso<small>Sin anuncios, con anuncios o Premium (pago único)</small></div>
+      <div class="feature-item">Crea un informe para la consulta (Premium)<small>PDF de una página con medias de presión, frecuencia de cumplimiento del objetivo, cambios de peso y temperatura y síntomas</small></div>
+      <div class="feature-item">Compara dos períodos (Premium)<small>Compara medias y días con síntomas con el período anterior, el mismo período del año pasado o antes y después de una fecha</small></div>
+      <div class="feature-item">Guarda todos los registros y ajustes<small>Conserva las 5 últimas copias en la app, restaura desde una lista y guarda otra copia en la carpeta que elijas</small></div>
+    </div>
+    </details>
+  </section>
+
+  <div class="callout">⚠️ Los datos no están cifrados. No guardes información personal ni confidencial.</div>
+
+  <div class="pill-link-row">
+    <a class="pill-link" href="https://info.engineer.co.jp/EULA_en.html">Contrato de licencia de usuario final</a>
+    <a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">Política de privacidad</a>
+    <a class="pill-link" href="../index.html">Acerca del autor, sumpo</a>
+  </div>
+
+  <section class="content-section" id="plans">
+    <h2>Plan de uso</h2>
+    <div class="spec-group">
+      <p class="spec-group-title">Ajustes → Plan de uso</p>
+      <div class="spec-row">
+        <span class="spec-key">Sin anuncios · Gratis</span>
+        <span class="spec-val">Muestra los últimos 30 días. Los registros anteriores se conservan y vuelven a aparecer al cambiar de plan.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Con anuncios · Gratis</span>
+        <span class="spec-val">Muestra todo el historial y un anuncio en la parte superior de la pantalla.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Premium · Pago único</span>
+        <span class="spec-val">Todo el historial sin anuncios. Incluye el informe para la consulta, la comparación de períodos y los datos meteorológicos automáticos en Japón.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Plan inicial</span>
+        <span class="spec-val">Si ya usabas la app antes de la versión 2.11.0, empiezas con anuncios. Los nuevos usuarios empiezan sin anuncios. Todos los planes permiten añadir registros y hacer copias de seguridad sin restricciones.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Funciones Premium</p>
+      <div class="spec-row">
+        <span class="spec-key">Informe para la consulta</span>
+        <span class="spec-val"><strong>Registros → Exportar → Informe para la consulta</strong><br>Elige el período e introduce tu nombre y las notas para tu médico. El PDF de una página muestra las medias y los intervalos de presión por la mañana (4:00–11:59), durante el día (12:00–17:59) y por la noche (18:00–3:59), así como la frecuencia con la que cumpliste el objetivo. Incluye hasta 5 síntomas, empezando por los que duraron más días.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Comparar períodos</span>
+        <span class="spec-val"><strong>Análisis → Comparar</strong><br>Consulta las medias, la frecuencia de cumplimiento del objetivo, los días con síntomas y las diferencias entre dos períodos de igual duración. Compara con el período anterior, el mismo período del año pasado o antes y después de una fecha.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Nota</span>
+        <span class="spec-val">Ambos resumen tus propios registros y no constituyen un diagnóstico.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <h2>Especificaciones</h2>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Mediciones e intervalos de entrada</p>
+      <div class="spec-row">
+        <span class="spec-key">Presión sistólica</span>
+        <span class="spec-val">30–300 mmHg</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Presión diastólica</span>
+        <span class="spec-val">20–200 mmHg</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Frecuencia cardíaca</span>
+        <span class="spec-val">10–200 lpm</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Temperatura corporal</span>
+        <span class="spec-val">31,0–42,9 °C</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Peso corporal</span>
+        <span class="spec-val">0,0–200,0 kg</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Grasa corporal (%)</span>
+        <span class="spec-val">0,0–100,0 %</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Músculo esquelético (%)</span>
+        <span class="spec-val">0,0–100,0 %</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Momento de medición y clasificación automática</p>
+      <div class="spec-row">
+        <span class="spec-key">Método</span>
+        <span class="spec-val">El tipo se asigna según la hora del registro. En Ajustes puedes cambiar las franjas horarias y personalizar los nombres, iconos, colores y el orden de hasta 8 tipos.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Tipos</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Al despertar — durante la primera hora, después de ir al baño y antes de desayunar o tomar medicamentos</li>
+            <li>En reposo — en posición sentada y en calma, fuera de la mañana y la noche</li>
+            <li>Antes de dormir — justo antes de acostarte</li>
+            <li>Malestar — cuando no te sientes bien</li>
+            <li>Antes del ejercicio — antes de empezar la actividad física</li>
+          </ul>
+          Si usabas la app antes de la versión 2.9.0, conservas tus tipos anteriores, incluidos Durante el sueño y Después del ejercicio.
+        </span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Horario predeterminado</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>0:00–2:59 · Antes de dormir</li>
+            <li>3:00–7:59 · Al despertar</li>
+            <li>8:00–19:59 · En reposo</li>
+            <li>20:00–23:59 · Antes de dormir</li>
+          </ul>
+          Malestar y Antes del ejercicio se eligen al registrar la medición, sin asignación horaria.
+        </span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Sueño</p>
+      <div class="spec-row">
+        <span class="spec-key">Datos registrados</span>
+        <span class="spec-val">Hora de inicio y duración del sueño, solo en registros del tipo 1 (al despertar)</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Entrada</span>
+        <span class="spec-val">Elige en intervalos de 30 minutos. La hora de inicio puede estar entre 18 horas antes del registro y la hora del registro. La duración va de «Sin dormir» a «Más de 10 h».</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Desde Salud</span>
+        <span class="spec-val">«Obtener datos de sueño» importa el sueño de Salud en modo de solo lectura. Activa «Obtener automáticamente» para importarlo, por ejemplo, al abrir un nuevo registro del tipo 1.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Análisis</span>
+        <span class="spec-val">Las estadísticas de presión arterial frente a la hora de inicio y la duración del sueño muestran el coeficiente de correlación (r) de los registros del tipo 1.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Recordatorios de medición</p>
+      <div class="spec-row">
+        <span class="spec-key">Configuración</span>
+        <span class="spec-val">En Ajustes, edita cada tipo y activa «Avisar».</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Hora</span>
+        <span class="spec-val">La hora habitual de inicio de cada tipo se estima por día de la semana a partir de tus registros. Si no puede estimarse para un día, no habrá aviso ese día.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Notificación</span>
+        <span class="spec-val">Sin sonido ni vibración. Toca el aviso para abrir la pantalla de medición.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Gráficos</p>
+      <div class="spec-row">
+        <span class="spec-key">Períodos disponibles</span>
+        <span class="spec-val">1 semana, 1, 3 o 6 meses o 1 año. Activa el período común para las páginas de análisis 1 a 3 o desactívalo para elegir un período por página. Si usabas la app antes de la versión 2.9.0, empieza desactivado.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Tipos de gráficos</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Presión arterial (sistólica y diastólica)</li>
+            <li>Presión de pulso (sistólica − diastólica)</li>
+            <li>Frecuencia cardíaca</li>
+            <li>Temperatura corporal</li>
+            <li>Peso corporal</li>
+            <li>Cambio de peso</li>
+            <li>Grasa corporal (%)</li>
+            <li>Músculo esquelético (%)</li>
+            <li>IMC (requiere la estatura y muestra las franjas según las guías locales)</li>
+          </ul>
+        </span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Línea objetivo</span>
+        <span class="spec-val">Al definir un objetivo, aparece en el gráfico una línea con su etiqueta.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Personalización</span>
+        <span class="spec-val">Abre «Diseño» arriba a la derecha en Análisis o en Ajustes → Análisis → Diseño. Distribuye los gráficos entre las páginas 1 a 3, ocúltalos o cambia el orden. En «Detalles», arriba a la derecha de Diseño o en Ajustes → Análisis → Detalles, activa por separado la presión media y la media móvil del peso. Al elegir «Ocultos» en Diseño aparece «Restaurar diseño» al final.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Análisis estadístico</p>
+      <div class="spec-row">
+        <span class="spec-key">Período de análisis</span>
+        <span class="spec-val">1 semana, 1, 3 o 6 meses o 1 año</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Secciones</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Resumen de presión arterial</li>
+            <li>Distribución de la presión arterial</li>
+            <li>Proporción por categoría de presión arterial según las guías locales (Japón JSH 2019, EE. UU. ACC/AHA 2017, Corea KSH 2022, Taiwán TSOC/THS 2022, otras regiones ESH 2023)</li>
+            <li>Relación entre presión arterial y momento de medición</li>
+            <li>Diferencia de presión entre izquierda y derecha (solo pares de mediciones)</li>
+            <li>Distribución de la presión arterial en 24 h</li>
+            <li>Diagrama de dispersión de peso y presión arterial con coeficiente de correlación de Pearson</li>
+            <li>Presión arterial y hora de inicio del sueño (tipo 1)</li>
+            <li>Presión arterial y duración del sueño (tipo 1)</li>
+            <li>Resumen estadístico del peso</li>
+            <li>Resumen de temperatura</li>
+            <li>Distribución de temperatura en 24 h</li>
+            <li>Distribución de frecuencias de temperatura</li>
+          </ul>
+        </span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Personalización</span>
+        <span class="spec-val">Como en los gráficos, usa «Diseño» para asignar secciones a las páginas 1 a 3, ocultarlas o reordenarlas.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Notas de síntomas</p>
+      <div class="spec-row">
+        <span class="spec-key">Datos registrados</span>
+        <span class="spec-val">Síntoma, inicio, fin, intensidad, entorno, circunstancias previas, medidas tomadas y nota</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Intensidad</span>
+        <span class="spec-val">Ninguna, leve, moderada o intensa. «Ninguna» indica que el síntoma no apareció y no se cuenta como episodio.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Fin</span>
+        <span class="spec-val">Guarda el registro al inicio con «Finalizado» desactivado. Cuando termine el síntoma, toca el reloj de arena de la lista e indica la hora de fin para ver la duración.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Síntomas predefinidos</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Tensión en los hombros</li>
+            <li>Dolor lumbar</li>
+            <li>Dolor de cabeza</li>
+            <li>Fatiga</li>
+            <li>Mareo</li>
+            <li>Dolor abdominal</li>
+            <li>Secreción o congestión nasal</li>
+            <li>Tos</li>
+            <li>Fiebre</li>
+            <li>Insomnio</li>
+          </ul>
+        </span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Opciones de «Antes del inicio»</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Falta de sueño</li>
+            <li>Exceso de trabajo</li>
+            <li>Estrés</li>
+            <li>Demasiado tiempo de pantalla</li>
+            <li>Misma postura demasiado tiempo</li>
+            <li>Pasé frío</li>
+            <li>Alcohol</li>
+            <li>Comí demasiado</li>
+            <li>Me salté una comida</li>
+            <li>Menstruación</li>
+          </ul>
+        Puedes elegir varias opciones. Si no eliges ninguna, se considera que no hubo nada en particular.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Opciones de «Qué hiciste»</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Analgésico y antipirético</li>
+            <li>Dormir</li>
+            <li>Descanso</li>
+            <li>Aplicación de calor</li>
+            <li>Aplicación de frío</li>
+            <li>Medicamento digestivo</li>
+            <li>Antialérgico</li>
+            <li>Baño</li>
+            <li>Estiramientos</li>
+            <li>Consulta médica</li>
+          </ul>
+        Puedes elegir varias opciones.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Añadir y editar etiquetas</span>
+        <span class="spec-val">Escribe un nombre para añadir síntomas, situaciones o medidas que no figuren en la lista. Mantén pulsada una etiqueta para cambiarle el nombre. Las más usadas aparecen primero.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Entorno exterior</span>
+        <span class="spec-val">Temperatura, humedad, presión atmosférica y variación en 24 h. En Japón puedes obtener datos de la Agencia Meteorológica de Japón (AMeDAS) si la hora del registro no difiere más de 3 horas de la actual. Se publican unos 9 días de datos. En otros casos, introdúcelos a mano. Si ha pasado menos de una hora desde la última consulta, con el plan Sin anuncios hay que esperar, con el plan «Con anuncios» puedes ver un vídeo y con Premium puedes consultar en cualquier momento. En Premium, activa «Obtener automáticamente» para consultar los datos al abrir el entorno.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Entorno interior</span>
+        <span class="spec-val">Introduce a mano la temperatura y la humedad interiores. Si el dispositivo tiene barómetro y la hora del registro no difiere más de 3 horas de la actual, la presión local se mide al abrir la pantalla de entorno. También puedes introducirla a mano.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Límites</span>
+        <span class="spec-val">Hasta 10 etiquetas de «Antes del inicio» y 10 de «Qué hiciste» por registro, 20 caracteres por etiqueta y 200 por nota</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Análisis de síntomas</p>
+      <div class="spec-row">
+        <span class="spec-key">Ubicación</span>
+        <span class="spec-val">Por defecto, los gráficos aparecen en la tercera página de análisis, «Síntomas». Puedes moverlos.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Período</span>
+        <span class="spec-val">1 semana, 1, 3 o 6 meses o 1 año. El calendario de episodios se consulta por año, mes y día, independientemente del período.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Gráficos</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Calendario de episodios — número de episodios e intensidad máxima por año, mes y día. Toca un día para ver los detalles.</li>
+            <li>Periodicidad — muestra el intervalo entre episodios de cada síntoma y estima el ciclo a partir de 4 episodios.</li>
+            <li>Episodios y entorno — muestra el número de episodios por intervalo de valores de cada factor registrado, apilados por intensidad.</li>
+            <li>Circunstancias previas — episodios por situación e intensidad. Una barra blanca indica que no se eligió ninguna situación.</li>
+          </ul>
+        </span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Recuento</span>
+        <span class="spec-val">Cada episodio se cuenta una vez al inicio, aunque termine otro día. Los registros de intensidad «Ninguna» no se cuentan.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Nota</span>
+        <span class="spec-val">Los recuentos resumen tus registros. No indican causas ni correlaciones.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Integración con Salud de Apple</p>
+      <div class="spec-row">
+        <span class="spec-key">Dirección de sincronización</span>
+        <span class="spec-val">Solo escritura, solo lectura o ambas direcciones</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Cuándo sincronizar</span>
+        <span class="spec-val">Automáticamente al guardar o consultar, o manualmente con un botón</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Sincronización bidireccional</span>
+        <span class="spec-val">También se sincronizan las eliminaciones para evitar volver a importar los registros borrados en la app.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Datos compatibles</span>
+        <span class="spec-val">Presión arterial, frecuencia cardíaca, temperatura corporal, peso y grasa corporal (%). El porcentaje de músculo esquelético no es compatible. El sueño es de solo lectura.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Exportación de datos</p>
+      <div class="spec-row">
+        <span class="spec-key">Formatos</span>
+        <span class="spec-val">PDF, CSV (UTF-8 con BOM, compatible con Excel) y JSON. Puedes previsualizar el PDF antes de compartirlo o imprimirlo.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Notas de síntomas</span>
+        <span class="spec-val">Se incluyen en PDF, CSV y JSON según los filtros de la lista (clase de registro, tipo de medición y síntoma). «Copiar todos los registros» en Ajustes incluye todo el historial.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Copia de seguridad y restauración</p>
+      <div class="spec-row">
+        <span class="spec-key">Copiar todos los registros</span>
+        <span class="spec-val">Guarda en la app todos los registros y ajustes de pantalla, entrada, gráficos, estadísticas, diseño del análisis, estatura y objetivos. Se conservan las 5 últimas copias y se borran automáticamente las anteriores. No se incluyen ajustes propios del dispositivo, como la conexión con Salud.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Guardar también en</span>
+        <span class="spec-val">Elige una carpeta para guardar allí el mismo archivo en cada copia de seguridad. Estos archivos no se borran automáticamente.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Restaurar copia</span>
+        <span class="spec-val">Elige un archivo de la lista. Los registros con la misma fecha y hora recuperan el contenido de la copia. Se conservan los añadidos después. Puedes restaurar también los ajustes y elegir archivos externos a la app.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Limpiar registros</span>
+        <span class="spec-val">Si activas esta opción, tras una copia correcta se te pide confirmación para eliminar de la app los registros de más de 5 años. Puedes recuperarlos desde la copia «Antes de la limpieza».</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Nota</span>
+        <span class="spec-val">Al eliminar la app también se eliminan sus copias internas. Por si cambias de dispositivo o se avería, usa «Copiar a otra ubicación» o «Guardar también en» para conservar una copia externa.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Pantalla y controles</p>
+      <div class="spec-row">
+        <span class="spec-key">Aspecto</span>
+        <span class="spec-val">Automático, claro u oscuro</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Tamaño del texto</span>
+        <span class="spec-val">Se usa el tamaño del sistema (Dynamic Type). Cámbialo en Ajustes → Pantalla y brillo → Tamaño del texto. Para ampliarlo más, ve a Ajustes → Accesibilidad → Pantalla y tamaño del texto → Texto más grande.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Fechas</span>
+        <span class="spec-val">Se respetan el idioma y la región del dispositivo. Los años siempre siguen el calendario gregoriano para que ni los años ni los totales cambien al usar el calendario japonés u otro. El calendario de síntomas y la entrada de fechas respetan el primer día de la semana configurado.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Ajustes del dial</span>
+        <span class="spec-val">Ajusta el estilo, la sensibilidad al arrastre y la respuesta del dial.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Base de datos y migración</p>
+      <div class="spec-row">
+        <span class="spec-key">Base de datos</span>
+        <span class="spec-val">SwiftData (sqlite3)</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Fecha máxima de registro</span>
+        <span class="spec-val">31/12/2090</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Migración de datos</span>
+        <span class="spec-val">Migración automática desde la versión anterior (Core Data)</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Información de la app</p>
+      <div class="spec-row">
+        <span class="spec-key">Versión x.y.z</span>
+        <span class="spec-val">x indica una renovación completa, y indica funciones nuevas o modificadas y z indica ajustes menores o correcciones.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">ID de soporte</span>
+        <span class="spec-val">Código alfanumérico de 8 a 12 caracteres para investigar los registros del servidor cuando sea necesario. No permite identificar a una persona.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <h2>Historial de versiones</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Versión</th><th>Fecha de publicación</th><th>Entorno de desarrollo</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>0.8</td><td>14/01/2012</td><td>Xcode 4, iOS 5, Objective-C, Core Data, AZDial</td></tr>
+          <tr><td>1.0</td><td>17/07/2012</td><td>Xcode 4, iOS 5, Objective-C, Core Data, AZDial</td></tr>
+          <tr><td>1.1</td><td>06/05/2017</td><td>Xcode 8, iOS 10, Objective-C, Core Data, AZDial</td></tr>
+          <tr><td>1.2</td><td>01/10/2017</td><td>Xcode 9, iOS 11, Objective-C, Core Data, AZDial</td></tr>
+          <tr><td>1.2.1</td><td>23/10/2017</td><td>Xcode 9, iOS 11, Objective-C, Core Data, AZDial</td></tr>
+          <tr><td>2.0.0</td><td>01/04/2026</td><td>Xcode 26, iOS 26, Swift 6, SwiftUI, SwiftData, HealthKit</td></tr>
+          <tr><td>2.1.0</td><td>22/04/2026</td><td>Modo de pantalla, ajustes del dial y de los gráficos, mejoras de traducción</td></tr>
+          <tr><td>2.2.0</td><td>13/05/2026</td><td>Compatibilidad con Dynamic Type y diagrama de dispersión de peso y presión</td></tr>
+          <tr><td>2.3.0</td><td>19/05/2026</td><td>Compatibilidad con iOS 26.5 y agrupación de registros consecutivos (ambos, anterior, nuevo o media)</td></tr>
+          <tr><td>2.4.0</td><td>27/05/2026</td><td>Nueva opción para añadir mediciones y calcular la media de hasta 5 valores. «Dispositivo» pasa a «Lugar/dispositivo» con opciones de casa, hospital, gimnasio e historial.</td></tr>
+          <tr><td>2.5.0</td><td>03/06/2026</td><td>Estimación del tipo por día y hora, iconos, nombres y colores personalizables, tipos 7 y 8, opción de deshacer la última medición, filtros de tipo en gráficos de presión, pulso y presión de pulso y en la distribución de presión. Mejoras en la ayuda inicial.</td></tr>
+          <tr><td>2.6.0</td><td>20/06/2026</td><td>Xcode 26.5. Tabla de mediciones sucesivas con la media en un registro. Gráficos y estadísticas ajustables desde el borde inferior.</td></tr>
+          <tr><td>2.7.0</td><td>06/07/2026</td><td>Orden de tipos personalizable en selectores y gráficos, ayuda para gráficos de pulso y presión de pulso y filtro por tipo en la lista y el PDF.</td></tr>
+          <tr><td>2.7.1</td><td>08/07/2026</td><td>Nuevos idiomas coreano y chino tradicional. Nombre en inglés cambiado a Vitalin.</td></tr>
+          <tr><td>2.7.2</td><td>12/07/2026</td><td>Confirmación automática y avance al siguiente campo del teclado numérico. Nuevo icono.</td></tr>
+          <tr><td>2.8.0</td><td>25/07/2026</td><td>Varias mediciones editables en un registro, lado L/R en la lista y diferencias en estadísticas, pantalla inicial configurable y paso mínimo común para el dial y los botones +/−.</td></tr>
+          <tr><td>2.8.1</td><td>28/07/2026</td><td>Diferencias entre lados solo con mediciones emparejadas. Actualización de fecha, hora y tipo al reiniciar con un registro nuevo abierto. Mejor gestión de eliminaciones al sincronizar con Salud y correcciones.</td></tr>
+          <tr><td>2.8.2</td><td>11/08/2026</td><td>Notas en la tabla (lugar/dispositivo, dos notas y aviso). Con desviación alta, se resalta en rojo el valor que más contribuye a la variación. Eliminación de filas vacías al guardar y correcciones.</td></tr>
+          <tr><td>2.8.3</td><td>13/09/2026</td><td>Sugerencias de lugar y dispositivo, nuevo registro al volver a tocar Registros, menús desplegables en Ajustes, mejoras en iPad, un solo anuncio superior y corrección del cierre del teclado al escribir notas.</td></tr>
+          <tr><td>2.9.0</td><td>04/10/2026</td><td>Notas y análisis de síntomas con inicio, fin, entorno y circunstancias previas. Datos meteorológicos para mediciones con consulta automática en Japón. Tres pestañas de análisis personalizables con períodos comunes o independientes. Nuevos tipos predeterminados, acceso inicial a síntomas, apertura más rápida, ajustes en las copias y corrección de la tecla Intro en las notas.</td></tr>
+          <tr><td>2.9.1</td><td>06/10/2026</td><td>Corrección de fechas con el calendario japonés. El calendario de síntomas y la entrada de fechas respetan el primer día de la semana. Fechas más legibles.</td></tr>
+          <tr><td>2.10.0</td><td>26/11/2026</td><td>Xcode 27.2, iOS 27. Registro del inicio y duración del sueño al despertar (tipo 1), importación desde Salud y análisis con la presión. Recordatorios por tipo que abren la medición. Las filas nuevas muestran la media como referencia. Lugar, dispositivo, notas y aviso en una hoja.</td></tr>
+          <tr><td>2.11.0</td><td>En preparación</td><td>Planes sin anuncios, con anuncios y Premium. Informe de una página y comparación de períodos en Premium. Categorías de presión e IMC según las guías locales, accesibles con (?). Botones separados para síntomas y mediciones, tabla o dial, categoría de la media y hora en naranja si difiere al menos 30 minutos de la actual. Hasta 5 mediciones por registro en lugar de fusionar registros. Restauración de las últimas 5 copias y carpeta adicional. Vista previa de PDF, medición automática de presión interior y más ayuda. Diseño inicial de presión, peso y síntomas sin cambiar el actual.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+</main>
+<script src="../../../theme.js?v=20260928"></script>
+</body>
+</html>

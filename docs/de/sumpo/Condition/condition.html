@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitalin-Bedienungsanleitung</title>
+  <meta name="description" content="So erfassen und prüfen Sie Messwerte, Symptome und Schlafdaten in Vitalin.">
+  <link rel="canonical" href="https://azukid.com/de/sumpo/Condition/condition.html">
+  <link rel="alternate" href="https://azukid.com/jp/sumpo/Condition/condition.html" hreflang="ja">
+  <link rel="alternate" href="https://azukid.com/en/sumpo/Condition/condition.html" hreflang="en">
+  <link rel="alternate" href="https://azukid.com/ko/sumpo/Condition/condition.html" hreflang="ko">
+  <link rel="alternate" href="https://azukid.com/zh-Hant/sumpo/Condition/condition.html" hreflang="zh-Hant">
+  <link rel="alternate" href="https://azukid.com/es/sumpo/Condition/condition.html" hreflang="es">
+  <link rel="alternate" href="https://azukid.com/de/sumpo/Condition/condition.html" hreflang="de">
+  <link rel="alternate" href="https://azukid.com/fr/sumpo/Condition/condition.html" hreflang="fr">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Vitalin-Bedienungsanleitung">
+  <meta property="og:description" content="So erfassen und prüfen Sie Messwerte, Symptome und Schlafdaten in Vitalin.">
+  <meta property="og:url" content="https://azukid.com/de/sumpo/Condition/condition.html">
+  <link rel="stylesheet" href="../../../style.css?v=20261203b">
+  <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
+  <style>
+    /* 長い欧文の見出しも、狭い画面や大きな文字で折り返す */
+    .vitalin-guide { overflow-wrap: anywhere; }
+    .vitalin-guide .spec-key, .vitalin-guide h1, .vitalin-guide h3, .vitalin-guide .pop-catch {
+      word-break: normal;
+      -webkit-hyphens: auto;
+      hyphens: auto;
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="header-back" href="../../index.html">Startseite</a>
+    <span class="header-sep">/</span>
+    <span class="site-logo">Vitalin</span>
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Dunkelmodus umschalten"></button>
+  </div>
+</header>
+
+<main class="page vitalin-guide">
+
+  <!-- 前段：アプリの魅力を画面写真でひと目で伝える（画像は fastlane screenshots から縮小） -->
+  <section class="pop-hero">
+    <div class="pop-hero-text">
+      <div class="pop-hero-title">
+        <img class="pop-hero-icon" src="../../../images/icon-condition.png" alt="Vitalin">
+        <h1>Vitalin-Bedienungsanleitung</h1>
+      </div>
+      <p class="pop-catch">Messen. Festhalten. <wbr>Veränderungen erkennen.</p>
+      <p class="pop-sub">Blutdruck, Puls, Temperatur, Gewicht, Kopfschmerzen oder verspannte Schultern.<br>Behalten Sie Ihre Gesundheit Tag für Tag im Blick.</p>
+      <a class="pop-store" href="https://apps.apple.com/app/id472914799">Im App Store ansehen</a>
+    </div>
+    <div class="pop-stage">
+      <div class="pop-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pop-phone pop-phone-left"><img src="../../../en/sumpo/Condition/images/trends.webp" width="640" height="1391" alt="Blutdruckmittelwerte und Verlauf"></div>
+      <div class="pop-phone pop-phone-right"><img src="../../../en/sumpo/Condition/images/symptoms.webp" width="640" height="1391" alt="Häufigkeit und Kalender der Symptome"></div>
+      <div class="pop-phone pop-phone-center"><img src="../../../en/sumpo/Condition/images/records.webp" width="640" height="1391" alt="Vitalin-Einträge mit Blutdruck, Puls, Gewicht und Symptomen wie Kopfschmerzen"></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Die Tabs im Überblick</h2>
+    <div class="pop-scenes">
+      <div class="pop-scene pop-scene-records">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Einträge</span>
+          <h3>Schnell erfasst</h3>
+          <p>Tippen Sie auf „Messen“ und geben Sie Ihre Werte ein. Symptome wie Kopfschmerzen erscheinen in derselben Liste.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="../../../en/sumpo/Condition/images/records.webp" width="640" height="1391" alt="Vitalin-Einträge mit Blutdruck, Puls, Gewicht und Symptomen wie Kopfschmerzen" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-trends">
+        <div class="pop-scene-text">
+          <span class="pop-tab">RR</span>
+          <h3>Änderungen auf einen Blick</h3>
+          <p>Betrachten Sie Mittelwerte und Verlauf Ihres Blutdrucks über eine Woche bis zu einem Jahr.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="../../../en/sumpo/Condition/images/trends.webp" width="640" height="1391" alt="Blutdruckmittelwerte und Verlauf" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-stats">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Gewicht</span>
+          <h3>Gewicht im Blick</h3>
+          <p>Sehen Sie Gewicht, Gewichtsverlauf und BMI auf einem Bildschirm.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-phone"><img src="../../../en/sumpo/Condition/images/weight.webp" width="640" height="1391" alt="Gewichtsmittelwerte und Veränderungen mit Gewichts- und BMI-Diagrammen" loading="lazy"></div></div>
+      </div>
+      <div class="pop-scene pop-scene-factors">
+        <div class="pop-scene-text">
+          <span class="pop-tab">Symptome</span>
+          <h3>Symptome im Rückblick</h3>
+          <p>Sehen Sie, wann Symptome auftraten, wie Temperatur und Luftdruck waren und was zuvor geschah.</p>
+        </div>
+        <div class="pop-scene-view"><div class="pop-panel"><img src="../../../en/sumpo/Condition/images/factors.webp" width="640" height="782" alt="Balkendiagramm der Symptome nach vorherigen Umständen und Stärke" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <h2>Weitere Funktionen</h2>
+    <div class="pop-more">
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">😴</span><strong>Schlaf und Blutdruck</strong><small>Ergänzen Sie morgens Schlafdaten und prüfen Sie den Zusammenhang</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🔔</span><strong>Messerinnerungen</strong><small>Stiller Hinweis zur gewohnten Zeit</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🌡️</span><strong>Temperatur und Luftdruck</strong><small>Umgebungsdaten zu jedem Eintrag erfassen</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">❤️</span><strong>Abgleich mit Apple Health</strong><small>Nur schreiben, nur lesen oder beides</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧩</span><strong>Eigene Anordnung</strong><small>Legen Sie fest, welche Diagramme auf welchem Tab erscheinen</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📄</span><strong>PDF, CSV, JSON</strong><small>Zum Drucken, für Tabellen und zum Teilen von Daten</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🩺</span><strong>Arztbericht</strong><small>Eine Seite für den Arztbesuch</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">⚖️</span><strong>Zeiträume vergleichen</strong><small>Vor und nach Änderungen bei Medikamenten oder Gewohnheiten</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">💾</span><strong>Datensicherung</strong><small>In der App und in einem Ordner Ihrer Wahl</small></div>
+    </div>
+    <details class="pop-all">
+      <summary>Alle Funktionen anzeigen<span class="pop-count">29</span></summary>
+    <div class="feature-grid">
+      <div class="feature-item">Sechs Gesundheitswerte erfassen<small>Blutdruck, Herzfrequenz, Körpertemperatur, Gewicht, Körperfett- und Skelettmuskelanteil</small></div>
+      <div class="feature-item">Automatische Zuordnung nach Uhrzeit<small>Je nach Uhrzeit des Eintrags, etwa beim Aufwachen, in Ruhe oder vor dem Schlafen</small></div>
+      <div class="feature-item">Verläufe in Diagrammen ansehen<small>Zeiträume von einer Woche bis zu einem Jahr wählen</small></div>
+      <div class="feature-item">Statistische Auswertung<small>Blutdruckverteilung, Anteile je Klasse nach regionalen Leitlinien, Pulsdruckanalyse und mehr</small></div>
+      <div class="feature-item">Diagramme frei anordnen<small>Verteilen Sie Diagramme, Statistiken und Symptome auf die Analyseseiten 1 bis 3, ändern Sie die Reihenfolge oder blenden Sie Elemente aus</small></div>
+      <div class="feature-item">Umgebung bei der Messung erfassen<small>Ergänzen Sie Messungen um Temperatur, Luftfeuchtigkeit, Luftdruck und weitere Angaben</small></div>
+      <div class="feature-item">Mit Apple Health synchronisieren<small>Nur schreiben, nur lesen oder in beide Richtungen abgleichen</small></div>
+      <div class="feature-item">Persönliche Ziele setzen<small>Zielwerte für Blutdruck, Gewicht und weitere Messgrößen</small></div>
+      <div class="feature-item">Als PDF, CSV oder JSON exportieren<small>PDFs vor dem Teilen oder Drucken prüfen, CSV in Excel öffnen oder JSON frei weiterverarbeiten</small></div>
+      <div class="feature-item">Felder und Reihenfolge anpassen<small>Eingabeformular und Diagramme getrennt konfigurieren</small></div>
+      <div class="feature-item">Textgröße des Systems<small>Die gesamte App übernimmt die Textgröße aus den iPhone-Einstellungen. Sie hat keine eigene Einstellung dafür.</small></div>
+      <div class="feature-item">Anzeige und Bedienung anpassen<small>Erscheinungsbild und Verhalten des Drehreglers einstellen</small></div>
+      <div class="feature-item">Mehrfach messen und Mittelwert speichern<small>Erfassen Sie bis zu 5 Messungen hintereinander als einen Eintrag. Beim Speichern oder Bearbeiten sehen Sie Mittelwert, Standardabweichung sowie Blutdruck- und BMI-Klasse des Mittelwerts. Ort, Gerät und Notizen stehen in einer gemeinsamen Ansicht.</small></div>
+      <div class="feature-item">Messseite für den Blutdruck angeben<small>Wählen Sie L oder R für den linken oder rechten Arm bzw. das Handgelenk. Erneutes Tippen hebt die Auswahl auf. Die Statistik vergleicht nur Messpaare von links und rechts.</small></div>
+      <div class="feature-item">Startansicht wählen<small>Keine Aktion, Messung hinzufügen, Symptom hinzufügen oder Eintragsliste</small></div>
+      <div class="feature-item">Diagramme und Statistikfelder skalieren<small>Ziehen Sie den Griff am unteren Rand nach oben oder unten</small></div>
+      <div class="feature-item">Ort oder Gerät aus Vorschlägen auswählen<small>Tippen Sie auf eine Vorgabe oder einen früheren Eintrag, um das Feld auszufüllen</small></div>
+      <div class="feature-item">Zum Hinzufügen erneut auf „Einträge“ tippen<small>Tippen Sie auf dem iPhone im geöffneten Tab erneut darauf und wählen Sie zwischen Symptom und Messung</small></div>
+      <div class="feature-item">Symptome erfassen<small>Beginn, Ende, Stärke (keine, leicht, mittel, stark) und Notiz</small></div>
+      <div class="feature-item">Umgebung bei Symptombeginn erfassen<small>Temperatur, Luftfeuchtigkeit, Luftdruck, Luftdruckänderung in 24 Stunden sowie Temperatur, Luftfeuchtigkeit und Luftdruck im Raum</small></div>
+      <div class="feature-item">Vorherige Umstände und Maßnahmen markieren<small>Mehrere Vorgaben auswählen oder eigene Bezeichnungen eingeben</small></div>
+      <div class="feature-item">Symptome auswerten<small>Kalender, Abstände zwischen Symptombeginnen, Umgebung und vorherige Umstände</small></div>
+      <div class="feature-item">Schlaf und Zusammenhang mit dem Blutdruck erfassen<small>Ergänzen Sie beim Aufwachen Einschlafzeit und Schlafdauer. Die Daten können aus Health übernommen werden.</small></div>
+      <div class="feature-item">An Messungen erinnern lassen<small>Hinweis zur üblichen Messzeit je Kategorie, ohne Ton oder Vibration</small></div>
+      <div class="feature-item">Eingabeart wählen<small>Wechseln Sie bei der Eingabe zwischen Tabelle und Drehregler. Die letzte Auswahl wird beim nächsten Öffnen übernommen.</small></div>
+      <div class="feature-item">Nutzungsmodell wählen<small>Werbefrei, mit Werbung oder Premium (Einmalkauf)</small></div>
+      <div class="feature-item">Arztbericht erstellen (Premium)<small>Einseitiges PDF mit Blutdruckmittelwerten, Häufigkeit der Zielerreichung, Gewichts- und Temperaturverlauf sowie Symptomen</small></div>
+      <div class="feature-item">Zwei Zeiträume vergleichen (Premium)<small>Vergleichen Sie Mittelwerte und Tage mit Symptomen mit dem Vorzeitraum, dem Vorjahreszeitraum oder vor und nach einem Stichtag</small></div>
+      <div class="feature-item">Alle Einträge und Einstellungen sichern<small>Die letzten 5 Sicherungen in der App behalten, aus einer Liste wiederherstellen und zusätzlich in einem Ordner Ihrer Wahl speichern</small></div>
+    </div>
+    </details>
+  </section>
+
+  <div class="callout">⚠️ Die Daten sind nicht verschlüsselt. Speichern Sie keine persönlichen oder vertraulichen Informationen.</div>
+
+  <div class="pill-link-row">
+    <a class="pill-link" href="https://info.engineer.co.jp/EULA_en.html">Endbenutzer-Lizenzvertrag</a>
+    <a class="pill-link" href="https://info.engineer.co.jp/PrivacyPolicy_en.html">Datenschutzerklärung</a>
+    <a class="pill-link" href="../index.html">Über den Autor sumpo</a>
+  </div>
+
+  <section class="content-section" id="plans">
+    <h2>Tarif</h2>
+    <div class="spec-group">
+      <p class="spec-group-title">Einstellungen → Tarif</p>
+      <div class="spec-row">
+        <span class="spec-key">Werbefrei · Kostenlos</span>
+        <span class="spec-val">Zeigt die letzten 30 Tage. Ältere Einträge bleiben gespeichert und werden bei einem Tarifwechsel wieder sichtbar.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Mit Werbung · Kostenlos</span>
+        <span class="spec-val">Zeigt alle Einträge und oben auf dem Bildschirm eine Anzeige.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Premium · Einmalkauf</span>
+        <span class="spec-val">Alle Einträge ohne Werbung. Enthält Arztbericht, Zeitraumvergleich und automatische Wetterdaten in Japan.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Tarif beim Einstieg</span>
+        <span class="spec-val">Wer die App schon vor Version 2.11.0 nutzte, startet mit Werbung. Neue Nutzer starten werbefrei. Einträge und Sicherungen lassen sich in allen Tarifen uneingeschränkt erstellen.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Premium-Funktionen</p>
+      <div class="spec-row">
+        <span class="spec-key">Arztbericht</span>
+        <span class="spec-val"><strong>Einträge → Exportieren → Arztbericht</strong><br>Geben Sie Zeitraum, Namen und Hinweise für die Arztpraxis ein. Das einseitige PDF zeigt Blutdruckmittelwerte und Spannweiten morgens (4:00–11:59 Uhr), tagsüber (12:00–17:59 Uhr) und abends bzw. nachts (18:00–3:59 Uhr) sowie die Häufigkeit der Zielerreichung. Es listet bis zu 5 Symptome auf, beginnend mit denen, die die meisten Tage anhielten.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Zeiträume vergleichen</span>
+        <span class="spec-val"><strong>Analyse → Vergleichen</strong><br>Sehen Sie Mittelwerte, Häufigkeit der Zielerreichung, Tage mit Symptomen und Unterschiede für zwei gleich lange Zeiträume. Vergleichen Sie mit dem Vorzeitraum, dem Vorjahreszeitraum oder vor und nach einem Stichtag.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Notiz</span>
+        <span class="spec-val">Beide Funktionen fassen Ihre Einträge zusammen und stellen keine Diagnose dar.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <h2>Technische Angaben</h2>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Messwerte und Eingabebereiche</p>
+      <div class="spec-row">
+        <span class="spec-key">Systolischer Blutdruck</span>
+        <span class="spec-val">30–300 mmHg</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Diastolischer Blutdruck</span>
+        <span class="spec-val">20–200 mmHg</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Herzfrequenz</span>
+        <span class="spec-val">10–200 bpm</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Körpertemperatur</span>
+        <span class="spec-val">31,0–42,9 °C</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Körpergewicht</span>
+        <span class="spec-val">0,0–200,0 kg</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Körperfett (%)</span>
+        <span class="spec-val">0,0–100,0 %</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Skelettmuskulatur (%)</span>
+        <span class="spec-val">0,0–100,0 %</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Messzeit und automatische Zuordnung</p>
+      <div class="spec-row">
+        <span class="spec-key">Verfahren</span>
+        <span class="spec-val">Die Zuordnung erfolgt nach der Uhrzeit des Eintrags. In den Einstellungen können Sie Zeitfenster sowie Namen, Symbole, Farben und Reihenfolge von bis zu 8 Kategorien ändern.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Kategorien</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Beim Aufwachen — innerhalb einer Stunde nach dem Aufwachen, nach dem Toilettengang und vor dem Frühstück oder der Medikamenteneinnahme</li>
+            <li>In Ruhe — ruhig sitzend, außerhalb der Morgen- und Abendstunden</li>
+            <li>Vor dem Schlafen — unmittelbar vor dem Zubettgehen</li>
+            <li>Unwohlsein — wenn Sie sich nicht wohlfühlen</li>
+            <li>Vor dem Sport — vor Beginn der körperlichen Aktivität</li>
+          </ul>
+          Bei Nutzung vor Version 2.9.0 bleiben die bisherigen Kategorien einschließlich „Im Schlaf“ und „Nach dem Sport“ erhalten.
+        </span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Standardzeiten</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>0–2 Uhr · Vor dem Schlafen</li>
+            <li>3–7 Uhr · Beim Aufwachen</li>
+            <li>8–19 Uhr · In Ruhe</li>
+            <li>20–23 Uhr · Vor dem Schlafen</li>
+          </ul>
+          „Unwohlsein“ und „Vor dem Sport“ wählen Sie beim Erfassen selbst aus. Sie haben keine feste Uhrzeit.
+        </span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Schlaf</p>
+      <div class="spec-row">
+        <span class="spec-key">Erfasste Angaben</span>
+        <span class="spec-val">Einschlafzeit und Schlafdauer, nur für Einträge der Kategorie 1 (beim Aufwachen)</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Eingabe</span>
+        <span class="spec-val">Wählen Sie in Schritten von 30 Minuten. Die Einschlafzeit liegt zwischen 18 Stunden vor dem Eintrag und dem Eintragszeitpunkt. Die Schlafdauer reicht von „Kein Schlaf“ bis „Über 10 Std.“.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Aus der Health-App</span>
+        <span class="spec-val">„Schlafdaten abrufen“ übernimmt Schlafdaten aus Health mit reinem Lesezugriff. Mit „Automatisch abrufen“ geschieht dies etwa beim Öffnen eines neuen Eintrags der Kategorie 1.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Analyse</span>
+        <span class="spec-val">Die Statistiken zum Blutdruck im Verhältnis zu Einschlafzeit und Schlafdauer zeigen den Korrelationskoeffizienten (r) aus Einträgen der Kategorie 1.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Messerinnerungen</p>
+      <div class="spec-row">
+        <span class="spec-key">Einrichtung</span>
+        <span class="spec-val">Aktivieren Sie in den Einstellungen beim Bearbeiten jeder Kategorie „Erinnern“.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Uhrzeit</span>
+        <span class="spec-val">Die übliche Anfangszeit der Kategorie wird für jeden Wochentag aus Ihren Einträgen geschätzt. Ist keine Schätzung möglich, entfällt die Erinnerung an diesem Tag.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Mitteilung</span>
+        <span class="spec-val">Ohne Ton oder Vibration. Tippen Sie auf die Mitteilung, um die Messansicht zu öffnen.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Diagramme</p>
+      <div class="spec-row">
+        <span class="spec-key">Anzeigezeiträume</span>
+        <span class="spec-val">1 Woche, 1, 3 oder 6 Monate oder 1 Jahr. Aktivieren Sie den gemeinsamen Zeitraum für die Analyseseiten 1 bis 3 oder wählen Sie für jede Seite einen eigenen Zeitraum. Bei Nutzung vor Version 2.9.0 ist die Option anfangs aus.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Diagrammtypen</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Blutdruck (systolisch und diastolisch)</li>
+            <li>Pulsdruck (systolisch − diastolisch)</li>
+            <li>Herzfrequenz</li>
+            <li>Körpertemperatur</li>
+            <li>Körpergewicht</li>
+            <li>Gewichtsänderung</li>
+            <li>Körperfett (%)</li>
+            <li>Skelettmuskulatur (%)</li>
+            <li>BMI (Körpergröße erforderlich, Klassen nach regionalen Leitlinien)</li>
+          </ul>
+        </span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Ziellinie</span>
+        <span class="spec-val">Bei gesetztem Ziel erscheint eine beschriftete Ziellinie im Diagramm.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Anpassung</span>
+        <span class="spec-val">Öffnen Sie „Anordnung“ oben rechts in der Analyse oder unter Einstellungen → Analyse → Anordnung. Verteilen Sie Diagramme auf die Seiten 1 bis 3, blenden Sie sie aus oder ändern Sie die Reihenfolge. Unter „Details“ oben rechts in der Anordnung oder unter Einstellungen → Analyse → Details schalten Sie mittleren Blutdruck und gleitenden Gewichtsmittelwert einzeln ein. Wählen Sie „Ausgeblendet“, um unten „Anordnung zurücksetzen“ zu sehen.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Statistische Auswertung</p>
+      <div class="spec-row">
+        <span class="spec-key">Analysezeitraum</span>
+        <span class="spec-val">1 Woche, 1, 3 oder 6 Monate oder 1 Jahr</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Abschnitte</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Blutdruckübersicht</li>
+            <li>Blutdruckverteilung</li>
+            <li>Anteile der Blutdruckklassen nach regionalen Leitlinien (Japan JSH 2019, USA ACC/AHA 2017, Korea KSH 2022, Taiwan TSOC/THS 2022, sonst ESH 2023)</li>
+            <li>Zusammenhang zwischen Blutdruck und Messzeit</li>
+            <li>Blutdruckdifferenz links und rechts (nur Messpaare)</li>
+            <li>Blutdruckverteilung über 24 Stunden</li>
+            <li>Streudiagramm Gewicht und Blutdruck mit Pearson-Korrelationskoeffizient</li>
+            <li>Blutdruck und Einschlafzeit (Kategorie 1)</li>
+            <li>Blutdruck und Schlafdauer (Kategorie 1)</li>
+            <li>Gewichtsstatistik</li>
+            <li>Temperaturübersicht</li>
+            <li>Temperaturverteilung über 24 Stunden</li>
+            <li>Häufigkeitsverteilung der Temperatur</li>
+          </ul>
+        </span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Anpassung</span>
+        <span class="spec-val">Wie bei Diagrammen können Sie unter „Anordnung“ Abschnitte auf die Seiten 1 bis 3 verteilen, ausblenden oder umsortieren.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Symptomnotizen</p>
+      <div class="spec-row">
+        <span class="spec-key">Erfasste Angaben</span>
+        <span class="spec-val">Symptom, Beginn, Ende, Stärke, Umgebung, vorherige Umstände, Maßnahmen und Notiz</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Stärke</span>
+        <span class="spec-val">Keine, leicht, mittel oder stark. „Keine“ dokumentiert, dass das Symptom ausblieb, und zählt nicht als Auftreten.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Ende</span>
+        <span class="spec-val">Speichern Sie den Beginn mit ausgeschaltetem „Beendet“. Tippen Sie nach Abklingen auf die Sanduhr in der Liste und tragen Sie die Endzeit ein, um die Dauer zu sehen.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Vorgegebene Symptome</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Verspannte Schultern</li>
+            <li>Kreuzschmerzen</li>
+            <li>Kopfschmerzen</li>
+            <li>Erschöpfung</li>
+            <li>Schwindel</li>
+            <li>Bauchschmerzen</li>
+            <li>Laufende oder verstopfte Nase</li>
+            <li>Husten</li>
+            <li>Fieber</li>
+            <li>Schlaflosigkeit</li>
+          </ul>
+        </span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Vorgaben für „Vor Beginn“</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Schlafmangel</li>
+            <li>Überarbeitung</li>
+            <li>Stress</li>
+            <li>Zu viel Bildschirmzeit</li>
+            <li>Zu lange in derselben Haltung</li>
+            <li>Gefroren</li>
+            <li>Alkohol</li>
+            <li>Zu viel gegessen</li>
+            <li>Mahlzeit ausgelassen</li>
+            <li>Menstruation</li>
+          </ul>
+        Mehrfachauswahl ist möglich. Keine Auswahl bedeutet „nichts Besonderes“.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Vorgaben für „Maßnahmen“</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Schmerz- und Fiebermittel</li>
+            <li>Geschlafen</li>
+            <li>Ausgeruht</li>
+            <li>Gewärmt</li>
+            <li>Gekühlt</li>
+            <li>Magenmittel</li>
+            <li>Allergiemittel</li>
+            <li>Gebadet</li>
+            <li>Gedehnt</li>
+            <li>Arztbesuch</li>
+          </ul>
+        Mehrfachauswahl ist möglich.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Tags hinzufügen und bearbeiten</span>
+        <span class="spec-val">Geben Sie einen Namen ein, um fehlende Symptome, Situationen oder Maßnahmen hinzuzufügen. Halten Sie ein Tag gedrückt, um es umzubenennen. Häufig genutzte Tags stehen oben.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Umgebung im Freien</span>
+        <span class="spec-val">Temperatur, Luftfeuchtigkeit, Luftdruck und Änderung in 24 Stunden. In Japan können Sie Daten der japanischen Wetterbehörde (AMeDAS) abrufen, wenn die Eintragszeit höchstens 3 Stunden von der aktuellen Uhrzeit abweicht. Veröffentlicht werden etwa 9 Tage. Andernfalls geben Sie die Werte manuell ein. Innerhalb einer Stunde nach dem letzten Abruf warten Sie im werbefreien Tarif, sehen im Tarif mit Werbung ein Werbevideo an oder rufen mit Premium jederzeit erneut ab. Aktivieren Sie mit Premium „Automatisch abrufen“, um die Daten beim Öffnen der Umgebungsansicht zu laden.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Umgebung im Innenraum</span>
+        <span class="spec-val">Raumtemperatur und Luftfeuchtigkeit geben Sie manuell ein. Geräte mit Barometer messen beim Öffnen der Umgebungsansicht den örtlichen Luftdruck, wenn die Eintragszeit höchstens 3 Stunden von der aktuellen Uhrzeit abweicht. Auch eine manuelle Eingabe ist möglich.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Grenzen</span>
+        <span class="spec-val">Je Eintrag bis zu 10 Tags für „Vor Beginn“ und 10 für „Maßnahmen“, 20 Zeichen je Tag und 200 je Notiz</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Symptomanalyse</p>
+      <div class="spec-row">
+        <span class="spec-key">Anordnung</span>
+        <span class="spec-val">Die Diagramme stehen zunächst auf der dritten Analyseseite „Symptome“. Sie können sie verschieben.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Zeitraum</span>
+        <span class="spec-val">1 Woche, 1, 3 oder 6 Monate oder 1 Jahr. Im Symptomkalender blättern Sie unabhängig davon nach Jahr, Monat und Tag.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Diagramme</span>
+        <span class="spec-val">
+          <ul class="option-list">
+            <li>Symptomkalender — Anzahl und höchste Stärke nach Jahr, Monat und Tag. Tippen Sie für Einzelheiten auf einen Tag.</li>
+            <li>Häufigkeit — zeigt die Abstände zwischen den einzelnen Symptombeginnen und schätzt ab 4 Ereignissen einen ungefähren Zyklus.</li>
+            <li>Symptome und Umgebung — zeigt die Anzahl je Wertebereich jedes erfassten Umweltfaktors, nach Stärke gestapelt.</li>
+            <li>Vorherige Umstände — Anzahl je Situation nach Stärke. Ein weißer Balken steht für Ereignisse ohne Auswahl.</li>
+          </ul>
+        </span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Zählweise</span>
+        <span class="spec-val">Jeder Eintrag zählt einmal am Tag des Beginns, auch wenn er später endet. Einträge mit Stärke „Keine“ zählen nicht.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Notiz</span>
+        <span class="spec-val">Die Zahlen fassen Ihre Einträge zusammen. Sie zeigen keine Ursachen oder Korrelationen.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Anbindung an Apple Health</p>
+      <div class="spec-row">
+        <span class="spec-key">Sync-Richtung</span>
+        <span class="spec-val">Nur schreiben, nur lesen oder beide Richtungen</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Zeitpunkt des Abgleichs</span>
+        <span class="spec-val">Automatisch beim Speichern oder Anzeigen oder manuell per Taste</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Abgleich in beide Richtungen</span>
+        <span class="spec-val">Auch der Löschstatus wird abgeglichen, damit in der App gelöschte Einträge nicht erneut importiert werden.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Unterstützte Daten</span>
+        <span class="spec-val">Blutdruck, Herzfrequenz, Körpertemperatur, Gewicht und Körperfettanteil. Der Skelettmuskelanteil wird nicht unterstützt. Schlafdaten werden nur gelesen.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Datenexport</p>
+      <div class="spec-row">
+        <span class="spec-key">Formate</span>
+        <span class="spec-val">PDF, CSV (UTF-8 mit BOM, Excel-kompatibel) und JSON. PDFs lassen sich vor dem Teilen oder Drucken in der Vorschau prüfen.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Symptomnotizen</span>
+        <span class="spec-val">PDF, CSV und JSON enthalten die nach Eintragsart, Kategorie und Symptom gefilterten Einträge. „Alle Einträge sichern“ in den Einstellungen umfasst alle Einträge.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Sichern und Wiederherstellen</p>
+      <div class="spec-row">
+        <span class="spec-key">Alle Einträge sichern</span>
+        <span class="spec-val">Sichert alle Einträge und Einstellungen für Anzeige, Eingabe, Diagramme, Statistiken, Analyseanordnung, Körpergröße und Ziele in der App. Die letzten 5 Sicherungen bleiben erhalten, ältere werden automatisch gelöscht. Gerätespezifische Einstellungen wie die Health-Anbindung sind ausgenommen.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Auch speichern unter</span>
+        <span class="spec-val">Wählen Sie einen Ordner, in dem bei jeder Sicherung dieselbe Datei zusätzlich gespeichert wird. Dort werden Dateien nicht automatisch gelöscht.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Sicherung wiederherstellen</span>
+        <span class="spec-val">Wählen Sie eine Datei aus der Liste. Einträge mit gleichem Datum und gleicher Uhrzeit werden auf den Stand der Sicherung zurückgesetzt. Später hinzugefügte Einträge bleiben erhalten. Sie können auch die Einstellungen wiederherstellen und externe Dateien auswählen.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Einträge bereinigen</span>
+        <span class="spec-val">Bei aktivierter Option werden nach erfolgreicher Sicherung und Ihrer Bestätigung Einträge gelöscht, die älter als 5 Jahre sind. Sie können sie aus der Sicherung „Vor Bereinigung“ wiederherstellen.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Notiz</span>
+        <span class="spec-val">Beim Löschen der App gehen auch die internen Sicherungen verloren. Bewahren Sie für einen Gerätewechsel oder Defekt mit „An anderen Ort kopieren“ oder „Auch speichern unter“ eine externe Kopie auf.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Anzeige und Bedienung</p>
+      <div class="spec-row">
+        <span class="spec-key">Erscheinungsbild</span>
+        <span class="spec-val">Automatisch, hell oder dunkel</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Textgröße</span>
+        <span class="spec-val">Die App nutzt die Systemschriftgröße (Dynamic Type). Ändern Sie sie unter Einstellungen → Anzeige &amp; Helligkeit → Textgröße. Für größere Schrift wählen Sie Einstellungen → Bedienungshilfen → Anzeige &amp; Textgröße → Größerer Text.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Datumsanzeige</span>
+        <span class="spec-val">Die Anzeige richtet sich nach Sprache und Region des Geräts. Die Jahreszahlen bleiben gregorianisch, damit Jahre und Summen auch bei japanischem oder anderem Kalender gleich bleiben. Symptomkalender und Datumseingabe beachten den eingestellten Wochenbeginn.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Drehregler</span>
+        <span class="spec-val">Passen Sie Stil, Ziehverhalten und Reaktion des Drehreglers an.</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">Datenbank und Migration</p>
+      <div class="spec-row">
+        <span class="spec-key">Datenbank</span>
+        <span class="spec-val">SwiftData (sqlite3)</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Spätestes Eintragsdatum</span>
+        <span class="spec-val">31.12.2090</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Datenmigration</span>
+        <span class="spec-val">Automatische Migration aus der Vorgängerversion (Core Data)</span>
+      </div>
+    </div>
+
+    <div class="spec-group">
+      <p class="spec-group-title">App-Informationen</p>
+      <div class="spec-row">
+        <span class="spec-key">Version x.y.z</span>
+        <span class="spec-val">x steht für eine umfassende Neugestaltung, y für neue oder geänderte Funktionen und z für kleinere Anpassungen oder Fehlerkorrekturen.</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">Support-ID</span>
+        <span class="spec-val">Eine 8 bis 12 Zeichen lange Folge aus Buchstaben und Ziffern zur Prüfung der Serverprotokolle bei Bedarf. Sie identifiziert keine Person.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <h2>Versionsverlauf</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Version</th><th>Veröffentlichung</th><th>Entwicklungsumgebung</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>0.8</td><td>14.01.2012</td><td>Xcode 4, iOS 5, Objective-C, Core Data, AZDial</td></tr>
+          <tr><td>1.0</td><td>17.07.2012</td><td>Xcode 4, iOS 5, Objective-C, Core Data, AZDial</td></tr>
+          <tr><td>1.1</td><td>06.05.2017</td><td>Xcode 8, iOS 10, Objective-C, Core Data, AZDial</td></tr>
+          <tr><td>1.2</td><td>01.10.2017</td><td>Xcode 9, iOS 11, Objective-C, Core Data, AZDial</td></tr>
+          <tr><td>1.2.1</td><td>23.10.2017</td><td>Xcode 9, iOS 11, Objective-C, Core Data, AZDial</td></tr>
+          <tr><td>2.0.0</td><td>01.04.2026</td><td>Xcode 26, iOS 26, Swift 6, SwiftUI, SwiftData, HealthKit</td></tr>
+          <tr><td>2.1.0</td><td>22.04.2026</td><td>Erscheinungsbild, Drehregler- und Diagrammeinstellungen, aktualisierte Übersetzungen</td></tr>
+          <tr><td>2.2.0</td><td>13.05.2026</td><td>Dynamic Type und Streudiagramm für Gewicht und Blutdruck</td></tr>
+          <tr><td>2.3.0</td><td>19.05.2026</td><td>iOS 26.5 und Gruppierung aufeinanderfolgender Einträge (beide, vorheriger, neuer oder Mittelwert)</td></tr>
+          <tr><td>2.4.0</td><td>27.05.2026</td><td>Neue Messungen mit Mittelwert aus bis zu 5 Werten. „Gerät“ heißt jetzt „Ort/Gerät“ mit Auswahl aus Zuhause, Krankenhaus, Fitnessstudio und Verlauf.</td></tr>
+          <tr><td>2.5.0</td><td>03.06.2026</td><td>Kategorie nach Wochentag und Uhrzeit schätzen, Symbol, Namen und Farbe ändern, Kategorien 7 und 8, letzte Messung rückgängig machen. Kategoriefilter für Blutdruck-, Puls- und Pulsdruckdiagramme sowie Blutdruckverteilung. Verbesserte Einstiegshilfe.</td></tr>
+          <tr><td>2.6.0</td><td>20.06.2026</td><td>Xcode 26.5. Tabellarische Mehrfachmessung mit Mittelwert als Eintrag. Diagramme und Statistiken am unteren Griff skalierbar.</td></tr>
+          <tr><td>2.7.0</td><td>06.07.2026</td><td>Kategorien in Auswahl und Diagrammen umsortieren, Hilfe für Herzfrequenz und Pulsdruck sowie Kategoriefilter für Liste und PDF.</td></tr>
+          <tr><td>2.7.1</td><td>08.07.2026</td><td>Koreanisch und traditionelles Chinesisch hinzugefügt. Englischer Name in Vitalin geändert.</td></tr>
+          <tr><td>2.7.2</td><td>12.07.2026</td><td>Automatische Bestätigung und Wechsel zum nächsten Feld bei Zahleneingabe. Neues App-Symbol.</td></tr>
+          <tr><td>2.8.0</td><td>25.07.2026</td><td>Mehrere Messungen je Eintrag bearbeiten, Messseite L/R in der Liste und Seitenvergleich in der Statistik, Startansicht wählen und kleinste Schrittweite für Drehregler und Plus-/Minustasten.</td></tr>
+          <tr><td>2.8.1</td><td>28.07.2026</td><td>Seitenvergleich nur für Messpaare. Datum, Uhrzeit und Kategorie beim Neustart mit offenem neuen Eintrag aktualisiert. Löschabgleich mit Health verbessert und Fehler behoben.</td></tr>
+          <tr><td>2.8.2</td><td>11.08.2026</td><td>Notizen in der Tabelle (Ort/Gerät, zwei Notizen und Warnmarkierung). Bei hoher Standardabweichung wird der größte Beitrag rot markiert. Leere Zeilen beim Speichern entfernt und Fehler behoben.</td></tr>
+          <tr><td>2.8.3</td><td>13.09.2026</td><td>Vorschläge für Ort und Gerät, neuer Eintrag durch erneutes Tippen auf „Einträge“, einheitliche Auswahlmenüs, optimierte iPad-Ansicht, nur ein Werbebanner oben und Fehlerbehebung beim Schließen der Tastatur während der Notizeingabe.</td></tr>
+          <tr><td>2.9.0</td><td>04.10.2026</td><td>Symptomnotizen und Analyse mit Beginn, Ende, Wetter und vorherigen Umständen. Wetter auch bei Messungen, in Japan automatisch. Drei frei benennbare Analyseseiten mit flexibler Anordnung und gemeinsamen oder getrennten Zeiträumen. Neue Standardkategorien, Symptome beim Start hinzufügen, schnellerer Start, Einstellungen in Sicherungen und korrigierte Eingabetaste in Notizen.</td></tr>
+          <tr><td>2.9.1</td><td>06.10.2026</td><td>Datumsanzeige beim japanischen Kalender korrigiert. Symptomkalender und Datumseingabe beachten den Wochenbeginn. Besser lesbare Datumsangaben.</td></tr>
+          <tr><td>2.10.0</td><td>26.11.2026</td><td>Xcode 27.2, iOS 27. Einschlafzeit und Schlafdauer beim Aufwachen (Kategorie 1), Import aus Health und Blutdruckanalyse. Erinnerungen je Kategorie öffnen die Messansicht. Neue Zeilen zeigen den bisherigen Mittelwert. Ort, Gerät, Notizen und Warnmarkierung in einer Ansicht.</td></tr>
+          <tr><td>2.11.0</td><td>In Vorbereitung</td><td>Tarife Werbefrei, Mit Werbung und Premium. Einseitiger Arztbericht und Zeitraumvergleich mit Premium. Blutdruck- und BMI-Klassen nach regionalen Leitlinien, abrufbar über (?). Separate Tasten für Symptome und Messungen, Tabelle oder Drehregler, Klasse des Mittelwerts und orange Uhrzeit ab 30 Minuten Abweichung. Bis zu 5 Messungen je Eintrag ersetzen das Zusammenführen. Wiederherstellung aus den letzten 5 Sicherungen und zusätzlicher Ordner. PDF-Vorschau, automatische Luftdruckmessung im Raum und mehr Hilfe. Neue Standardanordnung für Blutdruck, Gewicht und Symptome ohne Änderung Ihrer bisherigen Ansicht.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+</main>
+<script src="../../../theme.js?v=20260928"></script>
+</body>
+</html>
