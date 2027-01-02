@@ -20,7 +20,7 @@ STORE_URL = "https://apps.apple.com/jp/app/id6844071227"
 EXTRAS = [
     ("🏷️", "タグで分類", "商品に複数のタグを付けて<wbr>絞り込めます", "Tags", "Filter products using multiple tags"),
     ("🧮", "値引きと消費税", "店頭表示から<wbr>税込価格を計算", "Discounts and tax", "Calculate the tax-inclusive price"),
-    ("⚖️", "容量で比較", "容量を入れると<wbr>1gあたりの金額も表示", "Compare by size", "Enter the package size to see the price per gram or per item"),
+    ("⚖️", "容量で比較", "容量が違っても<wbr>同じ量に換算して比較", "Compare by size", "Compare past prices converted to the same package size"),
     ("📍", "店舗の自動選択", "位置情報の許可があれば<wbr>保存履歴から候補を選択", "Store suggestions", "Use saved history when location access is allowed"),
     ("🌙", "ダークモード", "設定でライト・ダーク・自動を<wbr>選べて、夜も目にやさしい", "Dark Mode", "Choose Light, Dark or Automatic in Settings for comfortable viewing at night"),
     ("📦", "バックアップ", "記録を書き出して<wbr>別の端末でも読み込めます。<wbr>プレミアムではiCloud Driveに自動保存", "Backup", "Export and restore your records. Premium adds automatic backups to iCloud Drive"),

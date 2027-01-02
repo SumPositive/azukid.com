@@ -54,8 +54,8 @@
       <article class="pop-scene pop-scene-products" style="--tone: #365f9d">
         <div class="pop-scene-text">
           <span class="pop-tab">Product list</span>
-          <h3>Your usual prices at a glance</h3>
-          <p>Filter the products you buy often by tag and check their latest purchase prices.</p>
+          <h3>See good prices at a glance</h3>
+          <p>Your list shows the price to aim for and what you paid last time.</p>
         </div>
         <div class="pop-scene-view"><div class="pop-phone"><img src="images/showcase-products.webp" width="640" height="1391" alt="Product list" loading="lazy"></div></div>
       </article>
@@ -65,7 +65,7 @@
           <h3>See how prices change</h3>
           <p>See the prices you checked and paid, and spot the good-price range on the chart.</p>
         </div>
-        <div class="pop-scene-view"><div class="pop-panel"><img src="images/showcase-history-panel.webp" width="640" height="528" alt="Price history" loading="lazy"></div></div>
+        <div class="pop-scene-view"><div class="pop-panel"><img src="images/showcase-history-panel.webp" width="640" height="568" alt="Price history" loading="lazy"></div></div>
       </article>
       <article class="pop-scene pop-scene-buy-time" style="--tone: #246e55">
         <div class="pop-scene-text">
@@ -73,7 +73,7 @@
           <h3>Is today a good time to buy?</h3>
           <p>Enter the tax-inclusive price. The orange line shows how it compares with your past prices.</p>
         </div>
-        <div class="pop-scene-view"><div class="pop-panel"><img src="images/showcase-buy-time-panel.webp" width="640" height="430" alt="New record" loading="lazy"></div></div>
+        <div class="pop-scene-view"><div class="pop-panel"><img src="images/showcase-buy-time-panel.webp" width="640" height="370" alt="New record" loading="lazy"></div></div>
       </article>
     </div>
   </section>
@@ -82,7 +82,7 @@
     <div class="pop-more">
       <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🏷️</span><strong>Tags</strong><small>Filter products using multiple tags</small></div>
       <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🧮</span><strong>Discounts and tax</strong><small>Calculate the tax-inclusive price</small></div>
-      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">⚖️</span><strong>Compare by size</strong><small>Enter the package size to see the price per gram or per item</small></div>
+      <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">⚖️</span><strong>Compare by size</strong><small>Compare past prices converted to the same package size</small></div>
       <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📍</span><strong>Store suggestions</strong><small>Use saved history when location access is allowed</small></div>
       <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">🌙</span><strong>Dark Mode</strong><small>Choose Light, Dark or Automatic in Settings for comfortable viewing at night</small></div>
       <div class="pop-more-item"><span class="pop-emoji" aria-hidden="true">📦</span><strong>Backup</strong><small>Export and restore your records. Premium adds automatic backups to iCloud Drive</small></div>
@@ -100,40 +100,40 @@
           <h3 id="catalog-heading">Product list</h3>
         </div>
         <div class="shot-frame">
-          <img src="images/catalog-en.png" width="720" height="1564" alt="Product list with tags and recent prices" loading="lazy">
-          <div class="hotspot-anchor" style="left: 30.3%; top: 27.0%;">
+          <img src="images/catalog-en.png" width="720" height="1564" alt="Product list with tags, good-price thresholds and latest purchases" loading="lazy">
+          <div class="hotspot-anchor" style="left: 30.3%; top: 21.1%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Filter by tag" aria-expanded="false" aria-controls="catalog-filter"></button>
             <div class="hotspot-popover is-bottom" id="catalog-filter">
               <strong>Filter by tag</strong>
-              <small>Tap a tag to filter the list. Tap すべて (All) to clear the filter</small>
+              <small>Tap a tag to filter the list. Tap すべて (All) to clear the filter. Use the handle below to show more tags</small>
             </div>
           </div>
           <div class="hotspot-anchor" style="left: 40%; top: 14.8%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Find a product" aria-expanded="false" aria-controls="catalog-search"></button>
             <div class="hotspot-popover is-bottom" id="catalog-search">
               <strong>Find a product</strong>
-              <small>Enter part of the product name or its note to narrow down the list</small>
+              <small>Enter part of the product name or its note. Search covers all products, even while a tag filter is on</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 89.0%; top: 14.8%;">
+          <div class="hotspot-anchor" style="left: 89%; top: 14.8%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Add a product" aria-expanded="false" aria-controls="catalog-add"></button>
             <div class="hotspot-popover is-bottom" id="catalog-add">
               <strong>Add a product</strong>
               <small>Tap + to add a product, even if the search field is empty. Add a name and, optionally, notes and tags</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 50%; top: 45.8%;">
+          <div class="hotspot-anchor" style="left: 84.5%; top: 31.0%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Sort products" aria-expanded="false" aria-controls="catalog-order"></button>
             <div class="hotspot-popover is-bottom" id="catalog-order">
               <strong>Sort products</strong>
-              <small>Sort by custom order, purchase frequency, or record date. Tap the active frequency or date sort again to reverse the order</small>
+              <small>Use the menu beside 商品一覧 (Products) to sort by custom order, purchase frequency, or record date. In custom order, choose 商品を移動する (Move Products) to rearrange the list</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 81.1%; top: 53.8%;">
+          <div class="hotspot-anchor" style="left: 80%; top: 37.5%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Open price history" aria-expanded="false" aria-controls="catalog-price"></button>
             <div class="hotspot-popover is-bottom" id="catalog-price">
               <strong>Open price history</strong>
-              <small>Tap anywhere in the row to open price history. The amount is your latest purchase price and shows 購入履歴なし (No purchases yet) until you record a purchase</small>
+              <small>Tap a row to open price history. The green amount is the good-price threshold. Below it are the size and price of your latest purchase, or 購入履歴なし (No purchases yet)</small>
             </div>
           </div>
         </div>
@@ -144,46 +144,46 @@
         </div>
         <div class="shot-frame">
           <img src="images/price-history-en.png" width="720" height="1564" alt="Coffee price chart and price records" loading="lazy">
-          <div class="hotspot-anchor" style="left: 31.8%; top: 25.2%;">
+          <div class="hotspot-anchor" style="left: 31.8%; top: 25.6%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Enter today’s price" aria-expanded="false" aria-controls="price-history-record"></button>
             <div class="hotspot-popover is-bottom" id="price-history-record">
               <strong>Enter today’s price</strong>
               <small>Tap 今日の価格を記録する (Record today’s price) to start. If the product is at its record limit and needs your attention, Sokone shows the options before opening the keypad</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 81.2%; top: 37.4%;">
+          <div class="hotspot-anchor" style="left: 60%; top: 39.5%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Check the good-price threshold" aria-expanded="false" aria-controls="price-history-buy-time"></button>
             <div class="hotspot-popover is-bottom" id="price-history-buy-time">
               <strong>Check the good-price threshold</strong>
-              <small>Sokone uses recent purchase records to set this threshold. The mint band shows prices at or below it</small>
+              <small>Sokone sets this threshold from recent purchases. If you enter sizes, prices are converted to the size of your latest purchase. The green band shows prices at or below the threshold</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 63.9%; top: 55.8%;">
+          <div class="hotspot-anchor" style="left: 63.8%; top: 61.6%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Inspect a chart point" aria-expanded="false" aria-controls="price-history-chart"></button>
             <div class="hotspot-popover is-bottom" id="price-history-chart">
               <strong>Inspect a chart point</strong>
               <small>Checkmarks identify prices you paid. Tap a point to see that day’s records from lowest to highest price</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 87.5%; top: 72.0%;">
-            <button class="hotspot hotspot-toggle" type="button" aria-label="Check the record count" aria-expanded="false" aria-controls="price-history-count"></button>
-            <div class="hotspot-popover is-bottom" id="price-history-count">
-              <strong>Check the record count</strong>
-              <small>The number on the right counts all records for this product. On a limited plan it shows the current count and the limit</small>
+          <div class="hotspot-anchor" style="left: 80.5%; top: 45.0%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="See your latest purchase" aria-expanded="false" aria-controls="price-history-latest"></button>
+            <div class="hotspot-popover is-bottom" id="price-history-latest">
+              <strong>See your latest purchase</strong>
+              <small>This is the final price you paid last time. If you entered a size for that record, it appears beside the price</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 30%; top: 78.5%;">
+          <div class="hotspot-anchor" style="left: 30%; top: 80.8%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Sort price records" aria-expanded="false" aria-controls="price-history-sort"></button>
             <div class="hotspot-popover is-bottom" id="price-history-sort">
               <strong>Sort price records</strong>
-              <small>Sort by date or price. Tap the selected option again to reverse the order. Use the control at the bottom to show more records</small>
+              <small>Sort by date or price. Tap the selected option again to reverse the order. More records and the record count appear at the end of the list</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 80.3%; top: 85.4%;">
+          <div class="hotspot-anchor" style="left: 78.5%; top: 87.0%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Edit a saved record" aria-expanded="false" aria-controls="price-history-edit"></button>
             <div class="hotspot-popover is-bottom" id="price-history-edit">
               <strong>Edit a saved record</strong>
-              <small>Tap a row in the record list to edit that entry</small>
+              <small>Tap a row to edit the record. Tap its blue capsule to enter or change only the size. Converted prices are purple, and the lowest converted price is marked 底値 (Lowest)</small>
             </div>
           </div>
         </div>
@@ -194,53 +194,53 @@
         </div>
         <div class="shot-frame">
           <img src="images/new-record-en.png" width="720" height="1564" alt="New record showing ¥608 in the good-price range" loading="lazy">
-          <div class="hotspot-anchor" style="left: 84.8%; top: 33.1%;">
+          <div class="hotspot-anchor" style="left: 89.7%; top: 33.7%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Open the price keypad" aria-expanded="false" aria-controls="new-record-input"></button>
             <div class="hotspot-popover is-bottom" id="new-record-input">
               <strong>Open the price keypad</strong>
-              <small>The keypad opens when the price is empty. Enter the shelf price, discounts and tax, or enter the final tax-inclusive price directly. Add the package size to also see the price divided by it</small>
+              <small>The keypad opens when the price is empty. Enter the shelf price, discounts and tax, or the final tax-inclusive price. Add the size to compare past prices converted to the same size</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 86.7%; top: 44.1%;">
+          <div class="hotspot-anchor" style="left: 86.8%; top: 56.6%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Attach a photo" aria-expanded="false" aria-controls="new-record-photo"></button>
             <div class="hotspot-popover is-bottom" id="new-record-photo">
               <strong>Attach a photo</strong>
               <small>Tap + to take a photo of a price tag or pick one from Photos. Premium lets you attach up to five photos per record</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 16.4%; top: 50.3%;">
+          <div class="hotspot-anchor" style="left: 14.3%; top: 40.2%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Read the price comparison" aria-expanded="false" aria-controls="new-record-verdict"></button>
             <div class="hotspot-popover is-bottom" id="new-record-verdict">
               <strong>Read the price comparison</strong>
-              <small>買いどき (Good time to buy) means the price is within your purchase-based threshold. 底値だよ (Lowest price) marks a price at or below the low from your 10 most recent recorded days</small>
+              <small>See how far today’s price is from the good-price threshold or the lowest price. The lowest price comes from your 10 most recent recorded days, including days you did not buy</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 42.4%; top: 65.4%;">
+          <div class="hotspot-anchor" style="left: 42.4%; top: 73.7%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Compare today’s price with the chart" aria-expanded="false" aria-controls="new-record-line"></button>
             <div class="hotspot-popover is-bottom" id="new-record-line">
               <strong>Compare today’s price with the chart</strong>
               <small>The orange line shows today’s price. Tap a point to see that day’s records below the chart</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 83.3%; top: 50.3%;">
-            <button class="hotspot hotspot-toggle" type="button" aria-label="Mark a purchase" aria-expanded="false" aria-controls="new-record-purchased"></button>
+          <div class="hotspot-anchor" style="left: 26%; top: 93.0%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Save without buying" aria-expanded="false" aria-controls="new-record-purchased"></button>
             <div class="hotspot-popover is-bottom" id="new-record-purchased">
-              <strong>Mark a purchase</strong>
-              <small>If you bought the product, tap 買った (Bought) to check the circle</small>
+              <strong>Save without buying</strong>
+              <small>Tap 記録だけ (Record only) to save a price you did not pay. You can edit the record later and mark it as 買った (Bought)</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 81.8%; top: 27.8%;">
+          <div class="hotspot-anchor" style="left: 81.8%; top: 27.7%;">
             <button class="hotspot hotspot-toggle" type="button" aria-label="Choose a store" aria-expanded="false" aria-controls="new-record-store"></button>
             <div class="hotspot-popover is-bottom" id="new-record-store">
               <strong>Choose a store</strong>
               <small>Tap 店舗 (Store) below the date to choose a store. You can save a record with 未選択 (Unselected)</small>
             </div>
           </div>
-          <div class="hotspot-anchor" style="left: 87.9%; top: 8.8%;">
-            <button class="hotspot hotspot-toggle" type="button" aria-label="Save the record" aria-expanded="false" aria-controls="new-record-save"></button>
+          <div class="hotspot-anchor" style="left: 74%; top: 93.0%;">
+            <button class="hotspot hotspot-toggle" type="button" aria-label="Save a purchase" aria-expanded="false" aria-controls="new-record-save"></button>
             <div class="hotspot-popover is-bottom" id="new-record-save">
-              <strong>Save the record</strong>
-              <small>Check the date, price, and store, add a note if needed, then tap 保存 (Save)</small>
+              <strong>Save a purchase</strong>
+              <small>Check the date, price and store, add a note if needed, then tap 買った (Bought) to save the price as a purchase</small>
             </div>
           </div>
         </div>
@@ -261,9 +261,10 @@
   </section>
   <section class="section">
     <h2>How prices are compared</h2>
-    <p class="guide-note">The chart and 買いどき (Good time to buy) compare tax-inclusive prices per package.</p>
-    <p class="guide-note">When you enter a number in 容量 (Size) on the price keypad, such as the weight or the number of items, Sokone shows the tax-inclusive price divided by it below the price, for example “÷ 250 = 2.16円”. This makes it easy to compare when the package size changes, including when a package shrinks but the price stays the same. Units are not entered, so use the same unit (such as grams or items) each time for the same product.</p>
-    <p class="guide-note">New records carry over the size from the last time you bought that product. Size is optional, and the divided price is for comparison only; the chart and 買いどき do not use it.</p>
+    <p class="guide-note">When you enter a size, Sokone converts prices to the same size in the chart, 買いどき (Good time to buy) and the record list. For example, a past price of ¥280 for 4 items is shown as ¥420 when you compare 6 items. Converted prices are purple.</p>
+    <p class="guide-note">In a new record, past prices are converted to the size you enter now. The product list and price history use the size of your latest purchase. If that is unknown, Sokone uses the newest record with a size, including prices you recorded without buying.</p>
+    <p class="guide-note">Size is optional. If there is no size to compare with, Sokone compares the final tax-inclusive prices as they are. When comparing by size, past records without one cannot be converted, so they are left out of the chart line and 買いどき and appear as ◇ in the chart. You can add a size later from 容量入力 (Enter size) in the record list.</p>
+    <p class="guide-note">The price keypad also shows the price per gram or per item. Units are not entered, so use the same unit each time for the same product. New records carry over the size from the newest record for that product, whether or not you bought it.</p>
   </section>
   <section class="section">
     <h2>Plans and record limits</h2>
@@ -294,7 +295,8 @@
     <div class="table-wrap">
       <table>
         <thead><tr><th scope="col">Version</th><th scope="col">Released</th><th scope="col">Details</th></tr></thead>
-        <tbody><tr><td>1.0.0</td><td>2026/12/25</td><td>First release with tax-inclusive price comparisons, price per unit of size, purchase-based guidance, photo attachments, backups, and automatic backups with Premium</td></tr></tbody>
+        <tbody><tr><td>1.1.0</td><td>In preparation</td><td>Past prices are converted to the same size in the chart, good-price threshold and record list. The product list shows the threshold, and comparisons show the price difference. Adds separate save buttons for purchases and price checks, search across all products, and a sort menu. Fixes automatic backup cleanup, store selection and keypad input. Supports Xcode 27.3 and iOS 27.3</td></tr>
+        <tr><td>1.0.0</td><td>2026/12/25</td><td>First release with tax-inclusive price comparisons, price per unit of size, purchase-based guidance, photo attachments, backups, and automatic backups with Premium</td></tr></tbody>
       </table>
     </div>
   </section>
