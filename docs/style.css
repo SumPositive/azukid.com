@@ -138,6 +138,68 @@ body {
   line-height: 1.5;
 }
 
+/* ── ヘッドラインニュース（内容は news.js） ── */
+.news {
+  display: flex;
+  gap: 4px 20px;
+  padding: 10px 20px;
+  margin-bottom: 32px;
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* 新年のあいさつの直下では間隔を詰めて、ひとまとまりに見せる */
+.hero .ny:has(~ .news) { margin-bottom: 12px; }
+
+.news-title {
+  flex: none;
+  margin: 0;
+  padding: 6px 0;
+  font-size: .8125rem;
+  line-height: 1.5rem;
+  font-weight: 700;
+  color: var(--azuki);
+}
+
+.news-list { flex: 1; min-width: 0; list-style: none; }
+.news-list li + li { border-top: 1px solid var(--border-light); }
+
+.news-item {
+  display: flex;
+  gap: 12px;
+  padding: 6px 0;
+  font-size: .9375rem;
+  line-height: 1.5rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+a.news-item:hover { color: var(--accent); text-decoration: none; }
+
+.news-date {
+  flex: none;
+  min-width: 3.25em;
+  font-size: .8125rem;
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.news-text { min-width: 0; overflow-wrap: anywhere; }
+
+/* ダーク時は小豆色が沈むので明るくする */
+[data-theme="dark"] .news-title { color: #e08a87; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .news-title { color: #e08a87; }
+}
+
+/* 狭い画面では見出しを上に置く */
+@media (max-width: 600px) {
+  .news { flex-direction: column; padding: 10px 16px; margin-bottom: 24px; }
+  .news-title { padding: 0; }
+}
+
 /* ── Card ── */
 .card {
   background: var(--surface);
